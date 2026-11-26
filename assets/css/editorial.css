@@ -1,0 +1,87 @@
+/* DANOVA · gaya "Profesional & Elegan" (Dark & Light Editorial)
+   Dipakai semua post. Poppins only. Safe area 120px. Shadow kecil. */
+:root{--blue:#1E5BF6;--ink:#0E1A33;--muted:#4A5672;--line:#E3E7EE;--soft:#F4F6F9;--tint:#EAF0FF;--sky:#9DB8FF;
+  --red:#E5484D;--green:#16A34A;--orange:#F0652F;--sh:0 6px 18px -8px rgba(14,26,51,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#D9DEE8;font-family:'Poppins',sans-serif;color:var(--ink)}
+.slide{width:1080px;height:1350px;background:#fff;position:relative;overflow:hidden}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bg.gray{filter:grayscale(1)}
+.bg.blur{filter:blur(3px);transform:scale(1.03)}
+.bg.gray.blur{filter:grayscale(1) blur(3px)}
+.shade{position:absolute;inset:0;background:rgba(8,12,22,var(--o,.62))}
+.stage{position:absolute;left:120px;top:120px;width:840px;height:1110px}
+body.safe .stage{outline:2px dashed #F0652F}
+.ab{position:absolute}
+
+.hdr{position:absolute;left:0;right:0;top:0;height:44px;display:flex;justify-content:space-between;align-items:center}
+.hdr img{height:36px}
+.hdr .web{display:flex;align-items:center;gap:10px;font:500 21px 'Poppins';color:var(--blue)}
+.hdr svg{width:24px;height:24px}
+.dark .hdr .web{color:#fff}
+.ftr{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;font:500 23px 'Poppins';color:var(--muted);letter-spacing:.02em}
+.dark .ftr{color:rgba(255,255,255,.8)}
+.ftr .n{font-weight:600;color:var(--ink)} .dark .ftr .n{color:#fff}
+
+.lbl{font:600 27px 'Poppins';letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.dark .lbl{color:var(--sky)}
+h1{font:600 84px/1.06 'Poppins';letter-spacing:-.03em}
+h2{font:600 58px/1.1 'Poppins';letter-spacing:-.025em}
+h3{font:600 32px/1.2 'Poppins'}
+.dark h1,.dark h2,.dark h3{color:#fff}
+.hl{color:var(--blue)} .dark .hl{color:var(--sky)}
+p{font:400 26px/1.55 'Poppins';color:var(--muted)}
+.dark p{color:rgba(255,255,255,.88)}
+.dark .card,.dark .card h3{color:var(--ink)} .dark .card p{color:var(--muted)}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh)}
+.ic{width:60px;height:60px;border-radius:16px;background:var(--tint);display:grid;place-items:center;flex:none}
+.ic svg{width:30px;height:30px;stroke:var(--blue);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.row{display:flex;align-items:center;gap:20px}
+
+/* bubble chat */
+.bub{font:400 25px/1.4 'Poppins';padding:18px 24px;border-radius:22px;width:fit-content;max-width:560px;box-shadow:var(--sh)}
+.bub.in{background:#fff;color:var(--ink);border-bottom-left-radius:6px}
+.bub.in.g{background:var(--soft);box-shadow:none}
+.bub.out{background:var(--blue);color:#fff;border-bottom-right-radius:6px;margin-left:auto}
+.bub small{display:block;font-size:15px;opacity:.6;margin-top:4px;text-align:right}
+
+/* list editorial */
+.li{display:flex;gap:28px;padding:32px 0;border-top:1px solid var(--line)}
+.li:last-child{border-bottom:1px solid var(--line)}
+.li p{font-size:23px}
+.dark .li{border-color:rgba(255,255,255,.2)}
+.num{font:600 26px 'Poppins';color:var(--blue);width:44px;flex:none;padding-top:2px}
+.dark .num{color:var(--sky)}
+
+.tg{display:flex;align-items:center;gap:22px;padding:22px 30px;border-bottom:1px solid var(--line);font:500 26px 'Poppins'}
+.tg:last-child{border-bottom:none}
+.chk{width:34px;height:34px;border-radius:50%;background:var(--green);display:grid;place-items:center;flex:none}
+.chk svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+
+.btn{display:inline-flex;align-items:center;gap:14px;background:#fff;color:var(--ink);font:600 26px 'Poppins';padding:20px 34px;border-radius:999px}
+.btn.blue{background:var(--blue);color:#fff}
+.btn svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.btn.blue svg{stroke:#fff}
+.chip{display:inline-flex;align-items:center;gap:8px;font:500 21px 'Poppins';padding:9px 18px;border-radius:999px;background:var(--soft);color:var(--ink)}
+.chip.red{background:#FDECEC;color:#B42318}.chip.green{background:#E7F6EC;color:#0F7A36}
+
+/* quote besar */
+.quote{font:500 64px/1.2 'Poppins';letter-spacing:-.02em}
+.quote::before{content:"\201C";display:block;font:600 140px/0.6 'Poppins';color:var(--blue);margin-bottom:10px}
+
+/* mockup flat (tanpa miring) */
+.phone{width:320px;height:640px;background:var(--ink);border-radius:52px;padding:12px;box-shadow:var(--sh)}
+.phone .scr{width:100%;height:100%;background:#fff;border-radius:42px;overflow:hidden;position:relative;padding:52px 16px 16px}
+.phone .island{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:96px;height:26px;background:var(--ink);border-radius:20px}
+.browser{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--sh)}
+.browser .bar{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--soft)}
+.browser .bar i{width:12px;height:12px;border-radius:50%;background:#D5DAE3}
+.browser .bar span{margin-left:12px;font:500 17px 'Poppins';color:var(--muted);background:#fff;border-radius:999px;padding:4px 16px}
+.ph{background:var(--soft);border-radius:10px}
+
+body:not(.render){display:flex;flex-wrap:wrap;gap:28px;padding:28px;justify-content:center}
+body:not(.render) .slide{zoom:.42}
+body.render{background:#fff}
+body.render .slide{display:none}
+body.render .slide.on{display:block}
