@@ -1,0 +1,14 @@
+Baru muncul celah kritis PHP2Shell yang bikin website berisiko diambil alih tanpa login.
+
+Di Oktober dan November 2026, celah ini ditemukan di mesin PHP yang dipakai sekitar 70% website di dunia, termasuk WordPress. Karena yang bermasalah mesinnya, website dengan kode rapi tetap bisa kena kalau versi PHP di hosting telat di-update.
+
+Di sisi lain, makin banyak pemilik usaha bikin website pakai ChatGPT Sites atau AI Agent. Kalau cuma halaman katalog statis dengan tombol WhatsApp, risikonya kecil karena nggak pakai PHP atau database. Tapi kalau AI diminta bikin form, login, atau sistem PHP, riset Veracode mencatat kode buatan AI punya risiko celah 2,74x lebih tinggi.
+
+Cek dua hal ini hari ini: pastikan versi PHP hosting minimal 8.2.36, 8.3.37, 8.4.28, atau 8.5.13, dan minta review keamanan sebelum website AI dipakai menyimpan data pelanggan.
+
+Simpan atau kirim post ini ke teman yang punya website atau lagi bangun web pakai AI.
+
+#keamananweb #php2shell #websiteai #websiteumkm #tipswebsite
+
+---
+ALT TEXT: Tujuh slide edukasi keamanan website tentang ancaman PHP2Shell dan risiko website buatan AI. Menampilkan logo PHP, ilustrasi peringatan bahaya kritis skor 9.2, logo ChatGPT, perbandingan halaman statis dan web PHP dinamis, langkah update versi PHP, dan checklist keamanan untuk disimpan.

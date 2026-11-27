@@ -9,3 +9,4 @@ Catat setiap post. Dipakai untuk cek: porsi Sharing/Soft/Hard, dan komposisi yan
 | 3 | - | Carousel 7 | Soft (cerita) | Pertanyaan pembeli + katalog asli | logo WhatsApp dan Google, ilustrasi chat, screenshot katalog Bila | Masih jualan, Bil? (K12) | Butuh izin Bila |
 | 4 | - | Carousel 6 | Sharing | Skenario pesanan lewat DM | foto HP, logo Instagram, ilustrasi chat dan catatan | IG terkunci. Pesanan tadi gimana? (K2) | Siap posting |
 | 5 | - | Carousel 6 | Soft (cerita) | Cover polos, chat berulang + screenshot web | ilustrasi portofolio, foto studio, screenshot | Cerita Alineas Studio (K13) | Butuh izin Alineas |
+| 6 | - | Carousel 7 | Sharing | Edukasi isu PHP2Shell vs web buatan AI + langkah cek | ilustrasi server & perisai kode, logo ChatGPT | Website AI & PHP. Aman dipakai jualan? | Siap posting |
