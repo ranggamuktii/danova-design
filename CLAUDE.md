@@ -40,6 +40,20 @@ Target: **milenial & Gen Z** pemilik usaha / calon pemilik usaha. Santai, gaul, 
 - Tanpa em dash (—). Jalankan skill `ig-human` sebelum menyerahkan copy.
 - Tes: *"Kalau dibaca kakak/orang tua yang punya usaha, mereka paham & nggak risih?"*
 
+### 1.0 Spesifik, bukan generik (keluhan user: "keresahannya kurang dapet, AI generic")
+Setiap kalimat harus bisa dibayangkan sebagai kejadian nyata. Kalau pembaca bisa nanya
+"maksudnya apa?", kalimatnya gagal. Contoh yang ditolak user:
+- "jualan produk digital" → sebut barangnya: "jualan aplikasi premium".
+- "upload lagi dari nol, capek" → upload story itu gampang, bukan itu sakitnya. Sakitnya:
+  **yang lihat orangnya itu-itu aja** (status WA cuma ke kontak, story ke followers).
+- "ceritanya seadanya" → tulis apa yang dia bilang / minta, persisnya.
+Aturan:
+- Cari **sakit yang sebenarnya**, bukan yang kedengarannya sedih. Tanya: "kenapa itu masalah buat dia?" sampai ketemu akibat konkret (nggak dapet pembeli baru, ditanya hal sama terus, dll).
+- Ganti kata abstrak (seadanya, ribet, capek, jangkauan lebih luas, lebih profesional, solusi) dengan
+  benda, angka, kutipan, atau adegan.
+- Cerita klien: hanya fakta dari user. Detail yang belum ada → **tanya user**, jangan dikarang
+  supaya terdengar dramatis. Tandai *(cek)* kalau terpaksa.
+
 ### 1.1 Akurasi (jangan menyesatkan)
 Danova jualan keahlian, jadi satu klaim yang salah merusak kepercayaan.
 - Analogi harus tetap benar kalau dipikir sampai ujung. Contoh salah: "website itu rumah sendiri",
@@ -52,12 +66,10 @@ Danova jualan keahlian, jadi satu klaim yang salah merusak kepercayaan.
 ## 2. Aturan desain (WAJIB)
 
 ### 2.1 Background & kontras
-- **Dua jenis background saja** (putih polos saja terasa kurang profesional, kata user):
-  1. **Putih polos `#FFFFFF`**.
-  2. **Foto gelap full-bleed** (Unsplash/Pexels/foto asli) + **lapisan gelap solid**
-     `rgba(8,12,22, 0.35-0.85)`, cukup gelap sampai teks putih terbaca jelas. Logo pakai `DanovaWhite.png`.
-  Dalam satu carousel **selang-seling** (mis. gelap, putih, putih, gelap, putih, gelap). Cover sebaiknya foto gelap.
-  Tetap DILARANG: gradient terang/glow/aurora, polkadot/dot-grid, pattern.
+- Dalam beberapa post, selipkan satu atau dua latar foto saat produknya, tempatnya, atau tindakannya memang sedang dibahas. Pilih foto Unsplash, Pexels, atau koleksi sendiri yang jelas sumbernya, simpan lokal dan catat kreditnya.
+- Cover boleh polos atau memakai gambar. Pilih polos saat kalimat pembuka sudah membawa cerita. Pilih gambar saat pembaca perlu melihat subjek, tempat, atau hasil kerja untuk memahami pembuka.
+- Palet bidang polos mencakup putih, abu kertas `#F5F6F8`, dan navy Danova `#0E1A33`. Pada foto full-bleed, atur lapisan gelap sesuai foto dan gunakan logo putih. Pilih pergantian latar mengikuti babak cerita.
+- Hindari glow, aurora, dan pola dekoratif.
 - **Teks tidak boleh menyaru dengan latar.** Kontras minimal 4.5:1 (body), 3:1 (judul besar).
   Di slide gelap: teks putih / biru muda `#9DB8FF`. Kartu putih di slide gelap tetap pakai teks gelap
   (awas: CSS `.dark p` jangan ikut mewarnai teks di dalam kartu).
@@ -83,39 +95,60 @@ Setiap post harus punya **satu konsep visual / metafora** yang menyatukan semua 
 sekadar teks di kotak. Tulis konsepnya dalam 1 kalimat sebelum mendesain.
 **Gaya visual saat ini: "Profesional & Elegan" (Dark & Light Editorial)**, permintaan user.
 Acuan: `content/posts/01-bukan-penipu/slides.html`. Komponennya:
-- Foto gelap Unsplash full-bleed + lapisan gelap (lihat 2.1) di cover & beberapa slide.
-- Tipografi Poppins kalem: judul 600 (bukan 800-900), letter-spacing -0.025em; label UPPERCASE 27px semibold (0.1em),
-  TANPA garis/strip di depannya, jangan lebih kecil dari 26px; body 400.
+- Tentukan pusat perhatian tiap slide. Pakai satu aksen biru untuk frasa utama. Biarkan screenshot asli menjadi pusat perhatian pada slide bukti.
+- Gunakan Poppins 600 untuk judul dan 400 untuk isi. Label konteks boleh memakai huruf biasa. Kelompokkan judul dan penjelasan dengan jarak yang lebih dekat daripada jarak ke kelompok berikutnya.
 - Garis tipis 1px sebagai pemisah (gaya editorial), banyak ruang kosong.
 - Kartu putih: radius 20px, border 1px `#E3E7EE`, shadow kecil.
 - Ikon flat bergaris biru di kotak biru muda `#EAF0FF` (BUKAN ikon 3D "clay").
+- Saat slide memperkenalkan platform atau merek tertentu, tampilkan logonya di titik pembahasan. Utamakan aset 2D dengan proporsi dan warna asli. Untuk studi kasus, logo yang sudah tampak pada screenshot asli cukup.
+- Ilustrasi kecil boleh menandai satu benda atau tindakan dalam cerita. Contoh: paket dan nota saat membahas pesanan. Gunakan garis navy dan satu keluarga warna biru, sisakan ruang untuk judul.
 - UI sebagai visual data boleh, tapi kalem: toggle, meter tipis, bubble chat.
 Variasi tetap wajib (2.3): ganti foto, komposisi, dan metafora UI-nya di dalam gaya ini.
-DITOLAK user (jangan dipakai lagi): teks rapi polos tanpa visual; scrapbook/"Berkas Kasus";
-UI 3D "mainan" (mockup miring + ikon clay + shadow besar) karena kurang profesional; putih polos di semua slide.
+DITOLAK user (jangan dipakai lagi): scrapbook/"Berkas Kasus";
+UI 3D "mainan" (mockup miring + ikon clay + shadow besar) karena kurang profesional.
+**Foto harus menggambarkan kalimat di slide itu**, bukan sekadar "gelap dan estetik" (keluhan user:
+banyak foto nggak sesuai). Tes: foto ini cocok untuk kalimat ini, atau bisa dipasang di post mana aja?
+Contoh yang ditolak: meja + laptop + buku untuk "alamat tetap", kode biner hijau ala hacker untuk "AI bikin website",
+kamera HP malam untuk "website juga nyewa", jalan ramai untuk "gerobak di gang". Contoh yang pas: kursi kafe kosong
+untuk "website sepi", tangan pegang kunci untuk "nyewa", gang sempit untuk "di dalam gang". Hindari foto dengan tulisan/merek.
 Sumber foto: lihat 2.4. Simpan di `assets/photos/unsplash/<id>.jpg`, cantumkan kredit fotografer di caption.txt.
+Acuan sentuhan Apple untuk carousel Danova adalah ukuran dan bobot huruf untuk urutan baca, serta alignment dan ruang kosong untuk pengelompokan. [Typography](https://developer.apple.com/design/human-interface-guidelines/typography) · [Layout](https://developer.apple.com/design/human-interface-guidelines/layout)
+
 Tes konsep: kalau semua slide dijejer, orang bisa menebak tema post tanpa membaca teks kecilnya.
 
-### 2.3 VARIASI (wajib, ini yang paling sering dilanggar)
-Header & warna sama, **cara desainnya harus beda-beda**. Setiap post memilih SATU
-"design treatment" dari daftar di bawah, dan **tidak boleh sama dengan 2 post sebelumnya**
-(cek kolom treatment di `content/log.md`).
+Jumlah slide mengikuti kebutuhan cerita. Angka di planning dan template hanya contoh atau catatan hasil. Tambahkan langkah sampai pembaca bisa mencoba dan mengecek hasilnya sendiri.
 
-| Kode | Treatment | Cocok untuk |
-| --- | --- | --- |
-| T1 | **Big Type** - tipografi raksasa, tanpa gambar | opini, statement, hook kuat |
-| T2 | **Hands + Device** - foto tangan pegang HP/tablet, layar diisi konten | intro, before-after, demo |
-| T3 | **Cutout** - objek tanpa background di atas putih (kunci, struk, kalkulator), shadow tipis | analogi, metafora |
-| T4 | **Split Photo** - layar dibagi 2: foto kiri/atas, blok teks solid kanan/bawah | studi kasus, cerita |
-| T5 | **UI Annotated** - screenshot/mockup website + panah & label callout | tutorial, checklist, audit |
-| T6 | **Editorial List** - daftar bernomor dengan garis tebal, gaya majalah | tips, listicle |
-| T7 | **Chat / UI Meme** - bubble WhatsApp/DM, notifikasi, tampilan form | relate, humor, POV |
-| T8 | **Color Block** - setengah kanvas blok biru/hitam solid, teks putih | hard selling, pengumuman |
-| T9 | **Table / Comparison** - tabel bersih atau 2 kolom vs | perbandingan |
-| T12 | **Story Panel** - tiap slide satu "babak" (label BAB 1, 2...), kutipan besar, foto adegan yang berubah dari awal ke akhir (mis. gelap → terang) | cerita klien |
-| T11 | **Documentary Photo** - foto suasana kerja nyata, full-bleed di dalam frame, caption di blok putih | behind the scene |
+### 2.3 Menentukan desain dari isi
 
-Dalam satu carousel boleh campur treatment, tapi cover-nya harus beda dari cover 2 post sebelumnya.
+Di brief, tulis kejadian dan detail yang perlu dilihat. Contoh: “Pembeli mengetuk brownies, tapi nama kuenya kosong di WA. Perlihatkan isi pesan yang perlu diperbaiki.” Satu carousel bisa berpindah dari adegan, ke percakapan, ke bukti, lalu ke keputusan. Urutan mengikuti cerita. Di log cukup deskripsikan visual yang dipakai.
+
+**Siapa yang berbicara?**
+- Saat pembaca mengetik ke AI, letakkan prompt di kanan pada bidang biru muda. Gunakan Poppins 600/25 px untuk pengirim dan 400/32 px untuk instruksi. Untuk prompt panjang, kelompokkan tujuan, bahan, dan hasil yang diharapkan. Sediakan teks yang sama di caption jika perlu disalin.
+- Saat AI menjawab, taruh balasan di kiri pada bidang putih. Tampilkan logo aplikasi pada balasan pertama. Gunakan komponen .ai-thread, .ai-prompt dan .ai-response. Tandai respons rekaan sebagai contoh. Letakkan catatan Danova di luar percakapan.
+- Untuk chat pelanggan, pertahankan bahasa pengirim. Urutkan pertanyaan dan jawaban. Jika pengiriman file berulang menjadi masalahnya, tampilkan lampiran pada kedua percakapan. Waktu berguna jika jeda balasan memang penting.
+- Untuk kutipan klien, dekatkan atribusi dengan kalimat aslinya. Untuk parafrasa gunakan suara narator. Untuk kejadian hipotetis gunakan “Bayangin…” atau “Contoh balasan”.
+- Untuk notifikasi, tampilkan peristiwa serta pekerjaan spesifik yang tertunda. Salin bunyi pesan sistem persis hanya jika ada rujukannya.
+
+**Apa yang perlu dilihat atau dilakukan pembaca?**
+- Buka masalah sehari-hari dengan satu adegan: paket sudah dibungkus, alamat masih di DM. Pakai foto atau ilustrasi benda yang memang terlibat.
+- Untuk produk, pertahankan foto dan warna aslinya. Dekatkan nama, satuan, harga, serta cara pesan saat pembaca harus memilih. Pada katalog panjang, perbesar item yang sedang dibahas.
+- Untuk bukti hasil kerja, pilih screenshot asli. Pakai tampilan HP saat yang diuji adalah pemesanan lewat HP. Potong ke tombol atau bagian yang jadi bukti; dekatkan keterangannya.
+- Untuk langkah berurutan, gunakan nomor dan kata kerja, lalu hasil yang bisa diamati. Untuk pemeriksaan bebas urutan, gunakan daftar cek. Satu tindakan saja cukup punya satu fokus.
+- Untuk perbandingan, beri pilihan ruang dan bobot setara. Bandingkan pada pertanyaan yang sama. Untuk sebelum–sesudah, pertahankan subjek, potongan gambar, dan skala.
+- Untuk angka, dekatkan nilai, satuan, periode, dan sumber. Besarkan satu angka jika hanya satu nilai penting. Gunakan batang untuk perbandingan besaran atau garis untuk perubahan dari waktu ke waktu.
+- Untuk harga, dekatkan biaya dan apa yang dibayar. Bedakan biaya awal dari perpanjangan. Untuk jadwal, cantumkan tanggal atau durasi di samping tahap yang bersangkutan.
+- Untuk sebab-akibat, tempatkan kejadian sebelum dampaknya. Panah menyatakan alur yang benar-benar terjadi. Bedakan harapan, pekerjaan yang selesai, dan hasil yang sudah diukur.
+- Untuk penutup, pilih satu keputusan atau tindakan dengan objek yang jelas. Contoh: “Simpan prompt buat katalog pertamamu.”
+
+**Bagaimana menyusun kanvasnya?**
+1. Pilih apa yang terbaca pertama saat jadi thumbnail. Pertanyaan singkat bisa memakai judul 84–100 px. Untuk penjelasan mulai dari 58 px. Isi lepas 28–32 px, Poppins 400. Bobot 600 menandai judul atau pengirim.
+2. Visual boleh mendahului judul jika pembaca perlu mengenali bendanya. Setelah judul, visual bisa menjadi bukti. Gunakan kolom berdampingan bila kedua sisi tetap terbaca di HP.
+3. Dekatkan keterangan ke objeknya. Beri jarak lebih besar ke kelompok ide berikut. Saat isi terlalu panjang, pecah ide atau pindahkan rincian ke caption sebelum mengecilkan teks.
+4. Atur posisi dari berat visual. Judul singkat bisa berdiri di tengah; deretan langkah dibaca dari atas. Pada foto, cari area tenang untuk teks dan cek crop akhir. Jaga margin aman termasuk footer.
+5. Foto memberi adegan, logo menandai platform, ilustrasi menjelaskan tindakan. Bila screenshot sudah memuat informasi itu, gunakan ruang tersisa untuk memperbesar bagian yang penting.
+6. Bandingkan dengan slide sebelum dan sesudahnya di ukuran feed. Pertahankan posisi saat membandingkan hal yang sama. Ganti letak fokus, skala, atau medium ketika tugas pembaca berubah.
+
+[Pratinjau keputusan desain](docs/aturan-desain.html) memakai materi Danova untuk mencoba susunan, ukuran judul, jarak, dan latar. Sesuaikan hasilnya dengan panjang teks dan konteks baru.
 
 ### 2.4 Digital imaging & gambar: perlakuan sesuai konteks
 Jangan pakai satu gaya foto untuk semua. Tentukan dulu **konteks konten**, lalu pilih perlakuannya:
@@ -143,17 +176,17 @@ Alternatif: Unsplash / Pexels (gratis, komersial OK; hindari wajah yang dikenali
 ```
 [ ] Tipe (Sharing/Soft/Hard) sesuai porsi & urutan di Bagian 0
 [ ] Dibuka dari keluhan nyata (kode K), bukan dari fitur/jualan
-[ ] Background putih polos, tanpa gradient/glow/polkadot
+[ ] Cover polos atau bergambar sesuai fungsi. Judul terbaca saat dilihat sebagai thumbnail
 [ ] Semua teks kontras jelas, tidak ada teks di atas foto tanpa blok solid
 [ ] Header: logo kiri atas, globe + www.danovadigital.com kanan atas
 [ ] Klaim & analogi akurat secara teknis (lihat 1.1)
-[ ] Treatment (T1-T9, T11, T12) berbeda dari 2 post sebelumnya
+[ ] Urutan komposisi mengikuti isi dan memberi ruang bagi pesan utama
 [ ] Perlakuan gambar sesuai konteks (tabel 2.4); foto resolusi penuh; jari/wajah normal
 [ ] Bahasa santai-sopan sesuai Bagian 1, sudah lewat ig-human
-[ ] Cover ≤ 8 kata, 1 ide per slide, body ≤ 25 kata
+[ ] Cover ≤ 8 kata, 1 ide per slide, body ≤ 25 kata (pengecualian prompt siap salin dalam percakapan AI)
 [ ] Caption: 1 ajakan, ≤ 5 hashtag, tanpa link (docs/CAPTION-GUIDE.md)
 [ ] Alt text ditulis
-[ ] Dicatat di content/log.md (termasuk kode treatment)
+[ ] Dicatat di content/log.md (ringkas visual yang digunakan)
 ```
 
 ---
@@ -165,7 +198,7 @@ Alternatif: Unsplash / Pexels (gratis, komersial OK; hindari wajah yang dikenali
 | `templates/carousel.html` | Komponen dasar (header, footer, layout). Hapus layout yang tidak dipakai |
 | `docs/PLAN-10-KONTEN.md` | Planning aktif 10 konten |
 | `docs/CAPTION-GUIDE.md` | Struktur caption |
-| `content/log.md` | Log post + treatment |
+| `content/log.md` | Log post dan komposisi visual |
 | `assets/logo/`, `assets/photos/` | Logo & foto |
 | `scripts/render.ps1` | HTML → PNG 1080x1350 per slide (`?slide=N`) |
 
@@ -174,7 +207,7 @@ Skill di `.agent/skills/` (baca SKILL.md yang relevan): `ig-plan`, `ig-carousel`
 
 Alur satu konten:
 1. Ambil entri dari `docs/PLAN-10-KONTEN.md`, tulis copy per slide, minta persetujuan user.
-2. Buat `content/posts/<YYYY-MM-DD-slug>/slides.html` dari template, terapkan treatment yang ditentukan.
+2. Buat `content/posts/<YYYY-MM-DD-slug>/slides.html` dari template, susun visual berdasarkan isi slide.
 3. Siapkan gambar sesuai tabel 2.4.
 4. Render (`scripts/render.ps1`), **lihat PNG-nya**, cek checklist Bagian 3.
 5. Catat di `content/log.md`.

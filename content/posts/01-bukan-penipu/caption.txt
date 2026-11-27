@@ -1,33 +1,13 @@
-Pernah ditanya "kak, ini bukan penipu kan?" padahal kamu jualan jujur?
+"Kak, ini toko beneran, kan?" Kalau baru pertama kali beli dari tokomu, wajar dia pengin ngecek dulu.
 
-Wajar sih pembeli parno. Penipuan belanja online itu laporan paling banyak di Indonesia, 64.933 laporan dalam setahun menurut data OJK.
+Coba buka profil toko dari HP lain. Pas tombol WhatsApp diketuk, nama siapa yang muncul? Kalau pembeli minta pengalaman orang yang pernah pesan, ulasan mana yang bisa langsung dia buka?
 
-Masalahnya, seller yang jujur ikut dicurigai. Dan pembeli nggak bisa lihat kejujuran kamu cuma dari chat.
+Kalau kamu juga jualan di marketplace, kirim link produk yang tadi dia tanya. Dia bisa baca ulasan dan pilih tempat pesan yang bikin dia nyaman.
 
-Jadi kasih mereka cara buat ngecek: identitas toko yang konsisten, testimoni yang bisa dicek, ada di Google Maps, punya alamat web sendiri, dan rekening atas nama yang sama.
+Simpan buat cek profil tokomu.
 
-Satu hal aja nggak cukup ya. Kombinasinya yang bikin toko online kamu kelihatan bisa dipercaya.
-
-Kirim ke teman seller yang sering ditanya gini.
-
-#tokoonline #olshopindonesia #tipsjualanonline #umkmindonesia #penipuanonline
+#tokoonline #tipsjualanonline #umkmindonesia
 
 ---
-ALT TEXT:
-Carousel 6 slide. Slide 1: percakapan chat, calon pembeli bertanya apakah toko online ini penipu lalu batal membeli. Slide 2: 64.933 laporan penipuan belanja online, modus nomor 1 di Indonesia, sumber OJK. Slide 3-4: lima cara agar toko online mudah dipercaya: identitas konsisten, testimoni yang bisa dicek, terdaftar di Google Maps, alamat website sendiri, rekening atas nama yang sama. Slide 5: catatan bahwa satu hal saja tidak cukup. Slide 6: checklist kelima poin.
-
----
-RECEIPT
-tipe:       Sharing (K3)
-job:        B - caption adalah hook
-terlihat:   baris 1 = 85 karakter
-ajakan:     satu, kirim ke teman seller
-hashtag:    5
-search:     "jualan", "toko online", "Google Maps"
-humanize:   manual (Python belum terpasang): tanpa em dash, tanpa kata slop
-
----
-KREDIT FOTO (Unsplash License, kredit opsional tapi disarankan; bisa di komentar pertama):
-Slide 1: Gilles Lambert (unsplash.com/photos/pb_lF8VWaPU)
-Slide 4: Ionela Mat (unsplash.com/photos/2WxnKStKQTs)
-Slide 6: Ari Sha (unsplash.com/photos/RqZ-xGRnCYI)
+ALT TEXT: Enam slide tentang pertanyaan pembeli sebelum transfer. Ilustrasi paket dan nota menemani sudut pandang pembeli. Logo WhatsApp menandai langkah mengecek kontak. Contoh chat dan checklist menunjukkan cara mengecek kontak, ulasan, dan jalur pemesanan.
+KREDIT FOTO: Gilles Lambert (unsplash.com/photos/pb_lF8VWaPU)

@@ -28,8 +28,7 @@ If the idea is one claim, it is neither. Hand it to `/ig-reel` and say so.
 
 ## Structure
 
-6 to 10 slides. The cap is 20 and 20 is almost always a book nobody finishes.
-Under 5 and the swipe never starts.
+Let the story or tutorial determine its length. Add a slide when readers need an example, a missing step, or a way to check their result. Finish when they can act.
 
 ```
 1         COVER     the hook. 6 words or fewer, at a size that is legible in
@@ -62,7 +61,7 @@ LAST      CTA       one action. Save, comment a keyword, or follow. One.
 
 ## Building the files
 
-Instagram wants 1080x1350 (4:5), JPEG or PNG, up to 20 items. Build it as HTML
+Use 1080x1350 (4:5), JPEG or PNG. Build the full sequence as HTML
 and print each slide:
 
 ```bash

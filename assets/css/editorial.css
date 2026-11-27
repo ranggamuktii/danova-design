@@ -85,3 +85,39 @@ body:not(.render) .slide{zoom:.42}
 body.render{background:#fff}
 body.render .slide{display:none}
 body.render .slide.on{display:block}
+
+/* Komposisi mengalir di antara header dan footer dalam safe area. */
+.story-flow {
+  position: absolute;
+  inset: 96px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+}
+.story-flow > p { max-width: 660px; font-size: 32px; line-height: 1.48; }
+.story-flow > .lbl { text-transform: none; letter-spacing: .01em; }
+.cover-title { font-size: 100px; line-height: 1.05; letter-spacing: -.045em; text-wrap: balance; }
+.cover-title .hl { display: block; }
+.slide.paper { background: #F5F6F8; }
+.slide.ink { background: var(--ink); }
+
+.spot-art { display: block; width: 300px; height: auto; flex: none; }
+
+.platform-mark { display: block; width: 88px; height: 88px; object-fit: contain; flex: none; }
+.card .platform-mark { width: 64px; height: 64px; }
+.dark .platform-mark[src$="/instagram.svg"] { padding: 14px; border-radius: 20px; background: #fff; }
+
+/* Percakapan AI. Nama pengirim tetap terbaca pada slide terang dan gelap. */
+.ai-thread { display: grid; gap: 24px; width: 100%; }
+.ai-message { width: 92%; padding: 24px 32px; border-radius: 24px; }
+.ai-message figcaption {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 10px;
+  font: 600 25px/1.25 'Poppins', sans-serif;
+}
+.ai-message figcaption img { width: 34px; height: 34px; }
+.ai-message blockquote { font: 400 32px/1.42 'Poppins', sans-serif; }
+.ai-prompt { margin-left: auto; border-bottom-right-radius: 6px; background: var(--tint); color: var(--ink); }
+.ai-prompt figcaption { color: var(--blue); }
+.ai-response { border: 1px solid var(--line); border-bottom-left-radius: 6px; background: #fff; color: var(--ink); }

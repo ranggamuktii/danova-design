@@ -1,16 +1,18 @@
-Kami jasa website, dan kami mau jujur: kamu bisa kok bikin website sendiri pakai AI.
+Mau bikin website toko kue pakai AI? Mulai dari satu pesanan brownies.
 
-Serius. Kalau cuma butuh satu halaman sederhana dan kamu punya waktu buat ngulik, AI udah cukup.
+Contoh prompt buat ChatGPT Sites dengan GPT Astra:
 
-Tapi AI cuma ngerjain bagian "bikin". Yang sering bikin website gagal justru hal lain: websitenya buat apa, domain atas nama siapa, aman atau nggak, dan siapa yang ngurus kalau error.
+Buat website satu halaman untuk toko kue pre-order saya. Pembeli buka dari HP. Pakai foto, nama kue, harga, dan nomor WA yang saya lampirkan. Di tiap kue, tampilkan harga dan tombol "Pesan via WA". Isi pesan dengan nama kuenya. Kalau ada data kurang, tanya dulu.
 
-Mau bikin sendiri atau pakai jasa website, dua-duanya oke. Yang penting pertanyaan di slide 3 udah kejawab.
+Buka preview di HP, pilih satu kue, lalu cek nomor tujuan dan isi chat. Kalau ada yang keliru, sebut tombolnya, ceritakan apa yang terjadi, dan minta satu perubahan yang bisa kamu tes lagi.
 
-Simpan dulu, buka lagi pas kamu mau mulai bikin website.
+Kalau kamu masih melayani pesanan di WA, katalog dari AI tadi sudah bisa dipakai. Saat dua pembeli bisa membayar kotak brownies terakhir di website, stok dan pembayaran perlu saling terhubung. Di situ tim web bisa membantu merancang alurnya dan mengujinya sebelum dipakai jualan.
 
-#websiteumkm #bisnisonline #aiuntukbisnis #tipsbisnis #umkmindonesia
+Simpan prompt ini buat percobaan pertamamu.
+
+#websiteumkm #aiuntukbisnis #tokokue #tipswebsite
 
 ---
-ALT TEXT: Carousel 6 slide. Slide 1: judul "Jaman AI, masih butuh jasa website?" dengan contoh perintah ke AI. Slide 2: jawaban "Bisa", website sederhana bisa dibuat sendiri dengan AI. Slide 3: perbandingan yang dikerjakan AI (desain, tulisan, kode) dan yang tetap harus dipikirkan pemilik (tujuan, domain, keamanan, perawatan). Slide 4: tiga penyebab website gagal. Slide 5: kapan cocok bikin sendiri dan kapan pakai jasa. Slide 6: kesimpulan.
+ALT TEXT: Empat belas slide tutorial membuat website toko kue dengan ChatGPT Sites. Dua varian brownies menunjukkan cara menyiapkan bahan, mengatur urutan produk di HP, dan menandai stok habis. Contoh prompt menggunakan katalog asli, harga dan tombol WhatsApp. Slide berikutnya menunjukkan cara menguji pesanan, meminta revisi lewat contoh percakapan, memeriksa akses publik, dan memilih kapan mengelola katalog sendiri dan kapan melibatkan tim web. Logo ChatGPT membuka langkah praktik, lalu foto brownies menjadi latar contoh toko kue.
 
-KREDIT FOTO: Moritz Erken (unsplash.com/photos/QHDVlXhIacg), Ionela Mat (unsplash.com/photos/2WxnKStKQTs)
+KREDIT FOTO: Honey Yanibel Minaya Cruz (unsplash.com/photos/2hnVd9JJ3Uk)

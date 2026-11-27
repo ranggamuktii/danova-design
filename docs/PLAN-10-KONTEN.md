@@ -4,7 +4,7 @@
 pemilik usaha atau pembeli online (hasil riset di bawah), baru kasih jalan keluar.
 
 Komposisi: **5 Sharing · 3 Soft selling · 2 Hard selling**. Treatment tidak sama dengan 2 post
-sebelumnya. Kode treatment (T1-T9, T11, T12) & perlakuan gambar mengacu ke CLAUDE.md 2.3 & 2.4.
+sebelumnya. Komposisi slide dan gambar mengikuti CLAUDE.md bagian 2.3 dan 2.4.
 
 ---
 
@@ -23,8 +23,8 @@ sebelumnya. Kode treatment (T1-T9, T11, T12) & perlakuan gambar mengacu ke CLAUD
 | K9 | **"Jaman AI, jasa website masih perlu nggak?"** Bikin website pakai AI katanya 5 menit jadi | Media lokal ramai tool AI pembuat website tanpa coding; survei 20i 2026: 75% desainer web AS anggap AI ancaman terbesar | #11 |
 | K10 | **Orang sekarang nanya ke AI, bukan buka Google** sehingga bisnis takut nggak ketemu | Pew: klik ke link turun ~separuh saat ada ringkasan AI; AI Mode ~93% zero-click (Semrush). Tapi pencarian lokal & niat beli lebih tahan. Agentic commerce 2026: "temukan di AI, beli di website sendiri"; AI agent butuh data yang bisa dibaca mesin | #12 |
 | K11 | **Toko palsu buatan AI & deepfake** sehingga pembeli makin curiga ke semua toko online | Katadata/CNBC 2026: situs belanja palsu dibuat pakai AI & diiklankan di medsos; OJK: 1.379 laporan penipuan berbasis AI | #3, #12 |
-| K12 | **Jualan cuma lewat story** yang hilang 24 jam, jadi harus upload terus, capek, dan orang baru nggak lihat | Cerita klien (Bila) | #13 |
-| K13 | **Kirim portofolio berulang-ulang** (PDF/link Drive ke tiap calon klien), terkesan kurang profesional | Cerita klien (Alineas Studio) | #14 |
+| K12 | **Jualan cuma lewat story, yang lihat itu-itu aja** (status WA cuma ke kontak, story ke followers), sehari tidak upload pembeli menanyakan apakah akun masih ready | Cerita klien (Bila) | #13 |
+| K13 | **Kirim portofolio berulang-ulang** (PDF ke tiap calon klien) | Cerita klien (Alineas Studio) | #14 |
 
 Catatan K9 (jujur): website sederhana **memang bisa** dibikin sendiri pakai AI. Nilai jasa ada di
 strategi (website buat apa), kepemilikan domain/hosting yang rapi, keamanan, perawatan, dan waktu
@@ -41,27 +41,27 @@ sebagai **pola** ("banyak yang ngalamin"), bukan menyebut nama orang/vendor.
 
 | # | Tipe | Format | Treatment | Keluhan | Judul | Status revisi |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Soft | Carousel 7 | T6 Editorial List | K1 | Websitemu "disandera" vendor? Tanya 5 hal ini | dipertajam |
-| 2 | Sharing | Carousel 7 | T3 Cutout | K2 | Kalau akun IG-mu hilang besok, pelanggan nyari ke mana? | dipertajam |
-| 3 | Sharing | Single + Reels | T7 Chat meme | K3 | "Kak, ini bukan penipu kan?" | **diganti** |
-| 4 | Soft | Carousel 7 | T11 Documentary | K4 | Gaptek? Tenang, ini proses bikin website tanpa istilah ribet | dipertajam |
-| 5 | Sharing | Carousel 7 | T5 UI Annotated | K5 | Udah bayar website, kok nggak ada yang chat? | dipertajam |
-| 6 | **Hard** | Carousel 5 | T8 Color Block | K6 | Paket website Danova, semua biayanya di depan | dipertajam |
-| 7 | Sharing | Reels | T1 Big Type | K7 | Website 500 ribu itu mahal | tetap |
-| 8 | Soft | Carousel 6 | T4 Split Photo | K8 | Sebelum vs sesudah: keluhan klien & hasilnya | dipertajam |
-| 9 | Sharing | Carousel 5 | T9 Table | K1 | Website tiba-tiba nggak bisa dibuka? 4 penyebabnya | **diganti** |
-| 10 | **Hard** | Carousel 5 | T2 Hands + Device | K5 | Gratis cek website kamu | tetap |
-| 11 | Sharing | Carousel 7 | T1 Big Type | K9 | Jaman AI, masih butuh jasa website? Jawaban jujur | baru (AI) |
-| 12 | Sharing | Carousel 6 | T7 Chat UI (AI chat) | K10, K11 | Pelanggan sekarang nanya ke AI. Bisnismu kesebut nggak? | baru (AI) |
-| 13 | Soft (cerita) | Carousel 8 | T12 Story Panel | K12 | Bila & gerobak yang lampunya mati tiap 24 jam | baru (cerita) |
-| 14 | Soft (cerita) | Carousel 7 | T11 Documentary | K13 | Alineas Studio capek kirim PDF puluhan kali | baru (cerita) |
+| 1 | Soft | Carousel 7 | daftar pertanyaan | K1 | Websitemu "disandera" vendor? Tanya 5 hal ini | dipertajam |
+| 2 | Sharing | Carousel 6 | Skenario pesanan lewat DM | K2 | IG terkunci. Pesanan tadi gimana? | direvisi |
+| 3 | Sharing | Carousel 6 | Tanya pembeli + contoh balasan | K3 | Kak, ini toko beneran, kan? | direvisi |
+| 4 | Soft | Carousel 7 | foto proses kerja | K4 | Gaptek? Tenang, ini proses bikin website tanpa istilah ribet | dipertajam |
+| 5 | Sharing | Carousel 7 | screenshot dengan keterangan | K5 | Udah bayar website, kok nggak ada yang chat? | dipertajam |
+| 6 | **Hard** | Carousel 5 | rincian paket di bidang solid | K6 | Paket website Danova, semua biayanya di depan | dipertajam |
+| 7 | Sharing | Reels | judul besar di latar polos | K7 | Website 500 ribu itu mahal | tetap |
+| 8 | Soft | Carousel 6 | foto dan teks berdampingan | K8 | Sebelum vs sesudah: keluhan klien & hasilnya | dipertajam |
+| 9 | Sharing | Carousel 5 | tabel perbandingan | K1 | Website tiba-tiba nggak bisa dibuka? 4 penyebabnya | **diganti** |
+| 10 | **Hard** | Carousel 5 | foto tangan memegang perangkat | K5 | Gratis cek website kamu | tetap |
+| 11 | Sharing | Carousel 14 | Tutorial prompt | K9 | Bikin website pakai AI. Ngetik apa dulu? | baru (AI) |
+| 12 | Sharing | Carousel 6 | contoh percakapan (AI chat) | K10, K11 | Pelanggan sekarang nanya ke AI. Bisnismu kesebut nggak? | baru (AI) |
+| 13 | Soft (cerita) | Carousel 7 | urutan kejadian dari sisi Bila | K12 | Masih jualan, Bil? | baru (cerita) |
+| 14 | Soft (cerita) | Carousel 6 | judul besar di latar polos | K13 | Ditanya portofolio? Kirim PDF lagi. | baru (cerita) |
 
 Komposisi total 14 konten: 7 Sharing · 5 Soft · 2 Hard.
 
 ---
 
 ## 1 · Websitemu "disandera" vendor? Tanya 5 hal ini
-**Soft selling · Carousel 7 · T6 Editorial List · K1**
+**Soft selling · Carousel 7 · daftar pertanyaan · K1**
 Gambar: tanpa foto. Gaya majalah: nomor besar biru, garis hitam tebal pemisah, banyak ruang putih.
 Soft selling: Danova terlihat paham & transparan, tanpa paket/harga.
 
@@ -77,50 +77,22 @@ Caption baris 1: *"Website baru jadi sebulan, vendornya ngilang, domainnya atas 
 
 ---
 
-## 2 · Kalau akun IG-mu hilang besok, pelanggan nyari ke mana?
-**Sharing · Carousel 7 · T3 Cutout · K2**
-Analogi akurat: **dua-duanya nyewa**, bedanya siapa yang pegang kunci.
-Gambar: cutout **kunci dengan gantungan biru** (generate → remove-background), putih polos, shadow tipis.
-Prompt: *"Foto produk satu kunci dengan gantungan biru di latar putih polos, studio light, tampak samping"*
+## 2 · IG terkunci. Pesanan tadi gimana?
+**Sharing · Carousel 6 · K2**
 
-1. COVER: "Akun IG-mu hilang besok. Terus?"
-2. STAKE: Akun bisnis bisa diretas atau dinonaktifkan karena report massal. Followers, DM, testimoni ikut lenyap.
-3. Jualan di IG itu numpang lapak di mall orang: aturan & jangkauan ditentuin mall.
-4. Website kayak sewa ruko. Tetap bayar sewa (domain & hosting) dan bisa 'tutup' kalau lupa bayar.
-5. Bedanya: kuncinya kamu yang pegang. Pindah hosting? Alamat & isi tetap kebawa.
-6. RECAP: Dua-duanya nyewa. IG buat ketemu orang baru, website buat 'alamat tetap' yang bisa dicari ulang.
-7. CTA: "Kirim ke teman yang jualannya cuma di IG."
-
-Bonus tips (slide 6 kecil atau caption): aktifkan autentikasi dua faktor di IG. *(saran keamanan umum)*
-
-Caption baris 1: *"Jujur aja, website juga nyewa. Tapi kalau akun IG-mu hilang, cuma satu yang masih bisa dicari pelanggan."*
+Contoh dua paket brownies yang harus dikirim saat penjual kehilangan akses ke DM. Ilustrasi chat dan catatan mengantar langkah mencatat pesanan, membagikan kontak toko, dan menguji apakah satu paket bisa disiapkan tanpa membuka IG.
 
 ---
 
-## 3 · "Kak, ini bukan penipu kan?"  (DIGANTI)
-**Sharing (relate) · Single image + versi Reels 7 detik · T7 Chat meme · K3**
-Kenapa diganti: versi lama ("ada websitenya?") lemah. Ketakutan ditipu adalah keluhan #1 pembeli online
-(OJK/IASC), dan seller jujur ikut kena getahnya.
-Gambar: tanpa foto. Bubble chat WhatsApp dibuat HTML, dalam frame HP outline.
+## 3 · “Kak, ini toko beneran, kan?”
+**Sharing · Carousel 6 · K3**
 
-- Bubble masuk: "Kak, ini olshop beneran kan? Bukan penipu? 🙏"
-- Bubble masuk: "Soalnya temenku baru ketipu kemarin"
-- Bubble keluar: "Beneran kak 😭 ini fotoku sama produknya"
-- Bubble masuk: "Hmm nanti dulu deh kak"
-- Teks bawah di blok solid hitam: "Kamu jujur. Tapi pembeli nggak bisa lihat itu dari chat."
-
-Carousel versi (opsional, 3 slide tambahan): cara bikin toko kelihatan bisa dipercaya:
-alamat & nomor yang konsisten, testimoni asli, Google Business Profile, website dengan domain sendiri.
-**Akurasi:** website bukan bukti anti-penipuan (penipu juga bisa bikin website). Posisikan sebagai
-salah satu sinyal kepercayaan, bukan jaminan.
-
-Caption baris 1: *"Penipuan belanja online itu laporan nomor 1 di OJK. Yang jujur pun ikut dicurigai."*
-CTA: "Kirim ke teman seller yang sering ditanya gini."
+Ikuti pertanyaan pembeli sebelum transfer. Tunjukkan cara mengecek kontak dan ulasan asli, lalu contohkan balasan yang memberi pembeli pilihan. Tutup dengan checklist yang bisa dicoba dari HP lain.
 
 ---
 
 ## 4 · Gaptek? Tenang, ini proses bikin website tanpa istilah ribet
-**Soft selling · Carousel 7 · T11 Documentary · K4**
+**Soft selling · Carousel 7 · foto proses kerja · K4**
 Gambar: foto candid hangat (warna natural). Teks selalu di blok putih di bawah foto.
 Prompt: *"Foto candid meja kerja desainer web, sketsa wireframe di kertas, laptop terbuka, cahaya sore dari jendela, tampak atas"*
 
@@ -137,7 +109,7 @@ Caption baris 1: *"Banyak yang nunda bikin website karena takut ditanya hal tekn
 ---
 
 ## 5 · Udah bayar website, kok nggak ada yang chat?
-**Sharing · Carousel 7 · T5 UI Annotated · K5**
+**Sharing · Carousel 7 · screenshot dengan keterangan · K5**
 Gambar: cover = foto **hitam-putih** tangan memegang HP (wajah tidak terlihat), layar berwarna (color pop).
 Slide isi = mockup website + panah & label callout.
 Prompt: *"Foto realistis tangan memegang smartphone dari belakang bahu, layar polos biru, latar kafe, wajah tidak terlihat"* → class `mono`.
@@ -152,7 +124,7 @@ Caption baris 1: *"Website yang sepi itu biasanya bukan karena produknya jelek. 
 ---
 
 ## 6 · Paket website Danova, semua biayanya di depan  (HARD SELLING)
-**Hard selling · Carousel 5 · T8 Color Block · K6**
+**Hard selling · Carousel 5 · rincian paket di bidang solid · K6**
 Gambar: foto produk clean laptop + HP menampilkan website (layar diisi screenshot hasil kerja Danova).
 Prompt: *"Foto realistis laptop dan smartphone di meja putih polos, layar polos biru, sudut 3/4, studio light"*
 Layout: setengah bawah blok biru solid, teks putih; setengah atas foto.
@@ -168,7 +140,7 @@ Caption baris 1: *"Banyak yang kaget pas tahun kedua ditagih perpanjangan. Di si
 ---
 
 ## 7 · Website 500 ribu itu mahal
-**Sharing (opini) · Reels 20-30 detik · T1 Big Type · K7** · *tidak diubah*
+**Sharing (opini) · Reels 20-30 detik · judul besar di latar polos · K7** · *tidak diubah*
 Tipografi raksasa, satu kata biru per layar, cut cepat. Cover Reels 1080x1920, header tetap.
 
 - (0-2s) "Website 500 ribu itu mahal. Serius."
@@ -180,7 +152,7 @@ Tipografi raksasa, satu kata biru per layar, cut cepat. Cover Reels 1080x1920, h
 ---
 
 ## 8 · Sebelum vs sesudah: keluhan klien & hasilnya
-**Soft selling · Carousel 6 · T4 Split Photo · K8**
+**Soft selling · Carousel 6 · foto dan teks berdampingan · K8**
 Gambar: **screenshot asli** sebelum & sesudah (izin klien), di mockup HP.
 Layout: atas foto/mockup, bawah blok teks putih dengan garis pemisah hitam.
 
@@ -194,7 +166,7 @@ Layout: atas foto/mockup, bawah blok teks putih dengan garis pemisah hitam.
 ---
 
 ## 9 · Website tiba-tiba nggak bisa dibuka? 4 penyebabnya  (DIGANTI)
-**Sharing · Carousel 5 · T9 Table · K1**
+**Sharing · Carousel 5 · tabel perbandingan · K1**
 Kenapa diganti: "pilih domain" kurang menyentuh keluhan. "Website mendadak mati" adalah kepanikan nyata.
 Gambar: tanpa foto. Tabel bersih garis hitam tipis: **Penyebab · Tandanya · Yang harus dilakukan**.
 
@@ -210,7 +182,7 @@ Gambar: tanpa foto. Tabel bersih garis hitam tipis: **Penyebab · Tandanya · Ya
 ---
 
 ## 10 · Gratis cek website kamu  (HARD SELLING)
-**Hard selling · Carousel 5 · T2 Hands + Device · K5** · *tidak diubah*
+**Hard selling · Carousel 5 · foto tangan memegang perangkat · K5** · *tidak diubah*
 Gambar: tangan memegang HP, layar menampilkan "laporan cek website" (mockup HTML ditempel ke layar).
 Prompt: *"Foto realistis satu tangan memegang smartphone di tengah frame, layar polos biru, latar meja putih terang blur, bagian atas kosong"*
 
@@ -222,25 +194,15 @@ Prompt: *"Foto realistis satu tangan memegang smartphone di tengah frame, layar 
 
 ---
 
-## 11 · Jaman AI, masih butuh jasa website? Jawaban jujur
-**Sharing (opini jujur) · Carousel 7 · T1 Big Type · K9**
-Gambar: tanpa foto. Tipografi raksasa, tiap slide satu pernyataan; slide 3 & 5 pakai blok hitam solid teks putih.
+## 11 · Bikin website pakai AI. Ngetik apa dulu?
+**Sharing · Carousel 14 · K9**
 
-1. COVER: "Jaman AI. Masih perlu jasa website?"
-2. Jawaban jujur: kalau cuma butuh 1 halaman sederhana dan kamu punya waktu, **bikin sendiri pakai AI itu bisa.** Serius.
-3. Tapi AI cuma ngerjain "bikin". Yang sering bikin website gagal justru hal lain:
-4. Website-nya buat apa? (dapet chat? jualan? dipercaya?) AI nggak tahu bisnismu kalau kamu nggak tahu jawabannya.
-5. Domain & hosting atas nama siapa, aman nggak, siapa yang ngurus kalau error.
-6. Waktu kamu. Ngulik 2 minggu vs fokus jualan.
-7. RECAP + CTA: "Pakai AI kalau sempat, pakai jasa kalau mau beres. Dua-duanya oke. Simpan buat pertimbangan."
-
-Caption baris 1: *"Kami jasa website, dan kami bilang: kamu bisa kok bikin sendiri pakai AI. Tapi baca dulu slide 4."*
-Kenapa ini kuat: kejujuran yang "merugikan" diri sendiri = sinyal kepercayaan paling kuat.
+Toko kue jadi contoh dari awal sampai akhir. Mulai di Sites, pasangkan foto dengan harga dan isi kotak, lalu tulis urutan katalog di HP. Salin prompt dan tanggapi pertanyaan saat data toko kurang. Uji harga dan tombol WhatsApp di HP, revisi satu masalah, tandai varian yang habis, lalu tes akses publik. Tutup dengan pilihan konkret: katalog AI untuk pesanan via WhatsApp, atau bantuan tim web saat dua pembeli bisa membayar kotak terakhir. Logo ChatGPT menandai langkah Sites. Foto brownies mendampingi contoh prompt toko kue.
 
 ---
 
 ## 12 · Pelanggan sekarang nanya ke AI. Bisnismu kesebut nggak?
-**Sharing · Carousel 6 · T7 Chat UI · K10, K11**
+**Sharing · Carousel 6 · contoh percakapan · K10, K11**
 Gambar: tanpa foto. Mockup percakapan dengan asisten AI generik (jangan pakai logo/merek ChatGPT/Gemini),
 dalam frame HP outline. Bubble pengguna biru solid, jawaban AI kotak putih bergaris hitam.
 
@@ -255,51 +217,22 @@ dalam frame HP outline. Bubble pengguna biru solid, jawaban AI kotak putih berga
 
 ---
 
-## 13 · Bila & gerobak yang lampunya mati tiap 24 jam  (CERITA)
-**Soft selling (cerita klien) · Carousel 8 · T12 Story Panel · K12**
-Gambar (digital imaging, **perlakuan malam → terang**):
-- Cover: foto gerobak jualan di pinggir jalan malam hari, **lampunya mati**, gelap, sepi.
-  Prompt: *"Foto realistis gerobak jualan kayu di pinggir jalan malam hari, lampu gerobak mati, suasana sepi, tampak samping, ruang kosong di atas"*
-- Slide akhir: gerobak yang sama **lampunya menyala** dan ada antrean.
-  Prompt: *"Foto realistis gerobak jualan kayu di pinggir jalan malam hari, lampu gerobak menyala terang, beberapa pembeli antre, tampak samping, ruang kosong di atas"*
-- Teks selalu di blok putih/hitam solid, tidak di atas foto langsung.
-Layout T12: tiap slide = satu "babak", label kecil di atas (BAB 1, BAB 2...), kutipan besar dalam tanda kutip.
+## 13 · Masih jualan, Bil?
+**Soft selling · Carousel 7 · K12**
 
-1. COVER: "Gerobaknya cuma nyala 24 jam." (foto gerobak gelap)
-2. BAB 1: Kenalin Bila. Jualan akun premium. Tiap hari upload status WA & story IG.
-3. BAB 2: Masalahnya: story hilang tiap 24 jam. Nggak upload sehari = kayak nggak jualan.
-4. BAB 3: Kayak gerobak yang lampunya mati. Pelanggan lama mungkin inget, orang baru lewat aja nggak lihat.
-5. BAB 4: Bila cerita seadanya ke kami. Satu permintaannya: *"Aku mau websitenya jadi besok, ka."*
-6. BAB 5: Kami bilang: oke, bikin yang paling simpel aja. Cuma katalog. Produk, harga, tombol "Pesan via WhatsApp". Udah.
-7. BAB 6: Pembayaran? Tetap di WhatsApp kayak biasa. Nggak perlu payment gateway dulu. Simple, tapi jalan. (prinsip KISS)
-8. PENUTUP: Sekarang Bila tinggal promosiin satu link. Gerobaknya nyala terus, walau dia lagi nggak upload. (foto gerobak terang)
-   CTA: "Kamu juga masih jualan lewat story doang? Kirim ini ke dia."
-
-Caption baris 1: *"Bila jualan tiap hari lewat story. Masalahnya, story-nya hilang tiap 24 jam."*
-
-Wajib dikonfirmasi sebelum posting:
-- Izin Bila untuk nama & ceritanya. Apakah website benar jadi besoknya? (kalau tidak, ubah BAB 5-6)
-- Hasil setelahnya pakai fakta asli. Kalau belum ada angka, tulis perubahan yang dirasakan Bila (kutipan).
-- "Akun premium" (Netflix, Spotify, dll.) sering melanggar aturan layanan aslinya. Pertimbangkan menulis
-  **"jualan produk digital"** supaya Danova tidak terlihat mempromosikan hal yang abu-abu.
+Bila terus mengunggah status untuk kontaknya. Sehari tanpa status, pembeli menanyakan apakah akun masih ready. Bila berharap katalognya bisa terindeks Google dan ditemukan orang di luar kontaknya. Tampilkan screenshot katalog asli dan alur pesan lewat WA. Izin Bila diperlukan sebelum posting.
 
 ---
 
 ## 14 · Alineas Studio capek kirim PDF puluhan kali  (CERITA)
-**Soft selling (cerita klien) · Carousel 7 · T11 Documentary · K13**
-Gambar (perlakuan **dokumenter asli**, bukan generate): foto asli studio Alineas & hasil foto mereka.
-Cover: foto studio (lighting, kamera) dengan teks di blok putih bawah. Slide portofolio: screenshot website
-Alineas di mockup HP/laptop. Kalau foto asli belum ada, cover sementara pakai prompt:
-*"Foto candid studio foto kecil, lampu softbox, kamera di tripod, cahaya hangat, tanpa orang, tampak dari pintu"*
+**Soft selling (cerita klien) · Carousel 6 · judul besar di latar polos · K13**
 
-1. COVER: "Kirim PDF portofolio ke-47 hari ini."
-2. Kenalin Alineas Studio, studio foto di Cikampek, Karawang.
-3. Tiap calon klien nanya: "Ada contoh hasilnya, kak?" Kirim PDF. Orang lain nanya lagi. Kirim lagi. Puluhan kali.
-4. Kadang kirim link Google Drive. Jalan sih, tapi kesannya kurang profesional (dan suka minta akses 😅).
-5. Solusinya: satu website. Portofolio, layanan & paket, kontak, lokasi. Semua di satu link.
-6. Sekarang tinggal sebar link-nya tiap promo. Calon klien lihat sendiri, yang chat udah yakin.
-   (screenshot website Alineas)
-7. CTA: "Punya teman fotografer/studio yang masih kirim PDF? Kirim ini ke dia."
+1. Cover putih dengan judul “Ditanya portofolio? Kirim PDF lagi.”
+2. Dua percakapan memperlihatkan file PDF yang sama dikirim berulang.
+3. Setelah lihat contoh foto di PDF, calon klien perlu pilihan paket dan lokasi sebelum booking.
+4. Foto suasana studio mendampingi penjelasan tentang portofolio, paket, dan kontak.
+5. Screenshot asli website Alineas pada desktop dan HP.
+6. Penutup navy dengan ajakan mengirim cerita ini ke teman fotografer.
 
 Caption baris 1: *"Alineas Studio dulu ngirim PDF portofolio ke tiap calon klien. Satu-satu."*
 

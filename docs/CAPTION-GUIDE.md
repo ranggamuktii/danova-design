@@ -31,8 +31,6 @@ Kami sering diminta cek website klien sebelum redesain. Polanya hampir selalu sa
 
 Kabar baiknya, sebagian besar bisa kamu cek sendiri dalam 5 menit, tanpa paham coding.
 
-Geser sampai slide terakhir, ringkasannya bisa langsung kamu screenshot.
-
 Kirim post ini ke teman yang baru bikin website untuk usahanya.
 
 #websiteumkm #bisnisonline #tipsbisnis #desainwebsite #umkmindonesia

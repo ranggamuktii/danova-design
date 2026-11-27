@@ -1,208 +1,81 @@
 <!doctype html>
-<html lang="id">
-<head>
-<meta charset="utf-8">
-<title>01 Bukan Penipu</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-/* Post #1 · K3 · KONSEP: "Dark & Light Editorial"
-   Ritme: foto gelap (Unsplash) ↔ putih. Poppins only. Safe area 120px. Shadow kecil. */
-:root{--blue:#1E5BF6;--ink:#0E1A33;--muted:#4A5672;--line:#E3E7EE;--soft:#F4F6F9;--tint:#EAF0FF;
-  --red:#E5484D;--green:#16A34A;--orange:#F0652F;
-  --sh:0 6px 18px -8px rgba(14,26,51,.22)}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#D9DEE8;font-family:'Poppins',sans-serif;color:var(--ink)}
-.slide{width:1080px;height:1350px;background:#fff;position:relative;overflow:hidden}
-.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.shade{position:absolute;inset:0;background:rgba(8,12,22,var(--o,.62))}
-.stage{position:absolute;left:120px;top:120px;width:840px;height:1110px}
-body.safe .stage{outline:2px dashed #F0652F}
-.ab{position:absolute}
-
-.hdr{position:absolute;left:0;right:0;top:0;height:44px;display:flex;justify-content:space-between;align-items:center}
-.hdr img{height:36px}
-.hdr .web{display:flex;align-items:center;gap:10px;font:500 21px 'Poppins';color:var(--blue)}
-.hdr svg{width:24px;height:24px}
-.dark .hdr .web{color:#fff}
-.ftr{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;font:500 23px 'Poppins';color:var(--muted);letter-spacing:.02em}
-.dark .ftr{color:rgba(255,255,255,.78)}
-.ftr .n{font-weight:600;color:var(--ink)} .dark .ftr .n{color:#fff}
-
-.lbl{font:600 27px 'Poppins';letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
-.dark .lbl{color:#9DB8FF}
-h1{font:600 84px/1.06 'Poppins';letter-spacing:-.03em}
-h2{font:600 58px/1.1 'Poppins';letter-spacing:-.025em}
-.dark h1,.dark h2{color:#fff}
-.hl{color:var(--blue)} .dark .hl{color:#9DB8FF}
-p{font:400 26px/1.55 'Poppins';color:var(--muted)}
-.dark p{color:rgba(255,255,255,.86)}
-.dark .card p,.dark .card{color:var(--ink)} .dark .card p{color:var(--muted)}
-
-.card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh)}
-.ic{width:60px;height:60px;border-radius:16px;background:var(--tint);display:grid;place-items:center;flex:none}
-.ic svg{width:30px;height:30px;stroke:var(--blue);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-
-/* chat bubbles (cover) */
-.bub{font:400 25px/1.4 'Poppins';padding:18px 24px;border-radius:22px;width:fit-content;max-width:540px;box-shadow:var(--sh)}
-.bub.in{background:#fff;color:var(--ink);border-bottom-left-radius:6px}
-.bub.out{background:var(--blue);color:#fff;border-bottom-right-radius:6px;margin-left:auto}
-.bub small{display:block;font-size:15px;opacity:.6;margin-top:4px;text-align:right}
-
-/* list */
-.li{display:flex;gap:28px;padding:34px 0;border-top:1px solid var(--line)}
-.li:last-child{border-bottom:1px solid var(--line)}
-.li .k{font:300 22px 'Poppins';color:var(--muted);width:40px;padding-top:4px}
-.li h3{font:600 32px/1.2 'Poppins';margin-bottom:8px}
-.li p{font-size:23px}
-
-.tg{display:flex;align-items:center;gap:22px;padding:22px 30px;border-bottom:1px solid var(--line);font:500 26px 'Poppins'}
-.tg:last-child{border-bottom:none}
-.sw{margin-left:auto;width:64px;height:36px;border-radius:999px;background:var(--line);position:relative;flex:none}
-.sw::after{content:"";position:absolute;top:4px;left:4px;width:28px;height:28px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(14,26,51,.25)}
-.sw.on{background:var(--green)}.sw.on::after{left:32px}
-.seg{display:flex;gap:6px;margin-top:12px}.seg i{flex:1;height:10px;border-radius:5px;background:var(--line)}
-
-.btn{display:inline-flex;align-items:center;gap:14px;background:#fff;color:var(--ink);font:600 26px 'Poppins';padding:20px 34px;border-radius:999px}
-.btn svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-
-body:not(.render){display:flex;flex-wrap:wrap;gap:28px;padding:28px;justify-content:center}
-body:not(.render) .slide{zoom:.42}
-body.render{background:#fff}
-body.render .slide{display:none}
-body.render .slide.on{display:block}
-</style>
-</head>
-<body>
-<svg width="0" height="0" style="position:absolute">
-  <symbol id="g" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></symbol>
-  <symbol id="id" viewBox="0 0 40 40"><rect x="5" y="9" width="30" height="22" rx="4"/><circle cx="14" cy="19" r="3.5"/><path d="M22 17h8M22 23h6M9 27c1-3 9-3 10 0"/></symbol>
-  <symbol id="star" viewBox="0 0 40 40"><path d="M20 6l4.2 8.6 9.4 1.3-6.8 6.6 1.6 9.4L20 27.5l-8.4 4.4 1.6-9.4-6.8-6.6 9.4-1.3z"/></symbol>
-  <symbol id="pin" viewBox="0 0 40 40"><path d="M20 35s11-11 11-20a11 11 0 0 0-22 0c0 9 11 20 11 20z"/><circle cx="20" cy="15" r="4"/></symbol>
-  <symbol id="web" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c5 5 6 9 6 14s-1 9-6 14c-5-5-6-9-6-14s1-9 6-14z"/></symbol>
-  <symbol id="bank" viewBox="0 0 40 40"><path d="M6 15 20 7l14 8M9 15v15M16 17v13M24 17v13M31 15v15M6 33h28"/></symbol>
-  <symbol id="share" viewBox="0 0 40 40"><path d="M34 6 17 23M34 6 24 34l-7-11-11-7z"/></symbol>
-</svg>
-<template id="hdrL"><header class="hdr"><img src="../../../assets/logo/DanovaBlue.png" alt="Danova"><div class="web"><svg><use href="#g"/></svg>www.danovadigital.com</div></header></template>
-<template id="hdrD"><header class="hdr"><img src="../../../assets/logo/DanovaWhite.png" alt="Danova"><div class="web"><svg><use href="#g"/></svg>www.danovadigital.com</div></header></template>
-
-<!-- 1 · COVER (foto gelap) -->
+<html lang="id"><head><meta charset="utf-8"><title>01 Bukan Penipu</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/editorial.css">
+</head><body>
 <section class="slide dark">
-  <img class="bg" src="../../../assets/photos/unsplash/1423784346385-c1d4dac9893a.jpg" style="object-position:62% 50%" alt="">
-  <div class="shade" style="--o:.35"></div>
-  <div class="stage">
-    <div data-hdr="D"></div>
-    <div class="ab lbl" style="top:150px;left:0">Cerita seller online</div>
-    <h1 class="ab" style="top:210px;left:0;width:760px">Jujur jualan,<br>tapi dikira <span class="hl">penipu?</span></h1>
-    <div class="ab" style="top:600px;left:0;width:560px;display:flex;flex-direction:column;gap:14px">
-      <div class="bub in">Kak, ini olshop beneran kan? Bukan penipu? 🙏<small>19.02</small></div>
-      <div class="bub out" style="margin-left:60px">Beneran kak, ini fotoku sama produknya<small>19.05</small></div>
-      <div class="bub in">Hmm, nanti dulu deh kak<small>19.31</small></div>
+  <img class="bg" src="../../../assets/photos/unsplash/1423784346385-c1d4dac9893a.jpg" alt=""><div class="shade" style="--o:.77"></div>
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="story-flow">
+      <div class="lbl">Cerita seller online</div>
+      <h1 class="cover-title">“Kak, ini toko <span class="hl">beneran, kan?”</span></h1>
+      <p>Pembeli baru mau pesan. Sebelum transfer, dia pengin bisa ngecek sendiri.</p>
     </div>
     <footer class="ftr"><span class="n">01 / 06</span><span>Geser →</span></footer>
   </div>
 </section>
 
-<!-- 2 · DATA (putih) -->
-<section class="slide">
-  <div class="stage">
-    <div data-hdr="L"></div>
-    <div class="ab lbl" style="top:150px;left:0">Kenapa pembeli waspada</div>
-    <h2 class="ab" style="top:210px;left:0;width:840px">Penipuan belanja online adalah laporan <span class="hl">nomor 1</span> di Indonesia.</h2>
-    <div class="ab" style="top:520px;left:0;width:840px;border-top:1px solid var(--ink);padding-top:40px">
-      <div style="font:600 190px/0.9 'Poppins';letter-spacing:-.05em">64.933</div>
-      <div style="font:500 30px 'Poppins';margin-top:20px">laporan dalam satu tahun</div>
-      <div style="font:400 19px 'Poppins';color:var(--muted);margin-top:10px">Sumber: OJK / Indonesia Anti-Scam Centre, Nov 2024 - Nov 2025</div>
+<section class="slide paper">
+
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="story-flow">
+      <img class="spot-art" src="../../../assets/illustrations/parcel.svg" alt="">
+      <h2>Bayangin kamu yang baru pertama kali beli.</h2>
+      <p>Fotonya cocok. Harganya masuk. Tapi kalau paketnya nggak sampai, kamu harus hubungi siapa?</p>
     </div>
-    <p class="ab" style="top:900px;left:0;width:760px;color:var(--ink)">Wajar pembeli jadi waspada. Sayangnya, seller yang jujur ikut dicurigai.</p>
     <footer class="ftr"><span class="n">02 / 06</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 3 · BUKTI 1-3 (putih, list editorial) -->
-<section class="slide">
-  <div class="stage">
-    <div data-hdr="L"></div>
-    <div class="ab lbl" style="top:150px;left:0">Cara membangun kepercayaan</div>
-    <h2 class="ab" style="top:210px;left:0;width:840px">Kasih pembeli <span class="hl">bukti</span>, bukan janji.</h2>
-    <div class="ab" style="top:420px;left:0;width:840px">
-      <div class="li"><div class="ic"><svg><use href="#id"/></svg></div><div><h3>Identitas yang sama</h3><p>Nama toko, nomor WA, dan alamat sama persis di IG, WA, marketplace, dan Maps.</p></div></div>
-      <div class="li"><div class="ic"><svg><use href="#star"/></svg></div><div><h3>Testimoni yang bisa dicek</h3><p>Tag akun pembeli atau simpan di highlight, bukan screenshot tanpa nama.</p></div></div>
-      <div class="li"><div class="ic"><svg><use href="#pin"/></svg></div><div><h3>Terdaftar di Google Maps</h3><p>Google Business Profile itu gratis. Pembeli bisa lihat lokasi, foto, dan ulasan.</p></div></div>
+<section class="slide ">
+
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="story-flow">
+      <img class="platform-mark" src="../../../assets/logo/platforms/whatsapp.svg" alt="WhatsApp">
+      <div class="lbl">Mulai dari profil</div>
+      <h2>Bikin kontak toko gampang dicocokkan.</h2>
+      <p>Buka link WA di bio seperti pembeli baru. Lihat nama yang muncul. Kalau beda dari nama toko, jelaskan hubungan keduanya di profil.</p>
     </div>
     <footer class="ftr"><span class="n">03 / 06</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 4 · BUKTI 4-5 (foto gelap laptop) -->
-<section class="slide dark">
-  <img class="bg" src="../../../assets/photos/unsplash/1668713239048-0746aac1fec1.jpg" style="object-position:30% 100%" alt="">
-  <div class="shade" style="--o:.78"></div>
-  <div class="stage">
-    <div data-hdr="D"></div>
-    <div class="ab lbl" style="top:150px;left:0">Dua bukti yang sering dilupakan</div>
-    <h2 class="ab" style="top:210px;left:0;width:800px">Alamat yang tetap, rekening yang jelas.</h2>
-    <div class="ab" style="top:470px;left:0;width:840px;display:flex;flex-direction:column;gap:24px">
-      <div class="card" style="padding:34px 36px;display:flex;gap:26px">
-        <div class="ic"><svg><use href="#web"/></svg></div>
-        <div><h3 style="font:600 32px 'Poppins';margin-bottom:8px">Punya alamat web sendiri</h3>
-          <p style="font-size:23px">Satu link tetap, misalnya <b style="color:var(--ink);font-weight:600">namatoko.com</b>, yang bisa dicari di Google. Tidak hilang seperti story.</p></div></div>
-      <div class="card" style="padding:34px 36px;display:flex;gap:26px">
-        <div class="ic"><svg><use href="#bank"/></svg></div>
-        <div><h3 style="font:600 32px 'Poppins';margin-bottom:8px">Rekening atas nama yang sama</h3>
-          <p style="font-size:23px">Nama rekening sama dengan nama toko atau pemilik. Pembeli bisa cek rekeningmu di cekrekening.id.</p></div></div>
+<section class="slide dark ink">
+
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="story-flow">
+      <div class="lbl">Saat pembeli minta bukti</div>
+      <h2>Kasih jalan ke ulasan aslinya.</h2>
+      <p>Misalnya, kirim tautan ulasan di marketplace. Pembeli bisa baca komentar, lihat tanggalnya, dan menilai sendiri pengalaman orang lain.</p>
     </div>
     <footer class="ftr"><span class="n">04 / 06</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 5 · CATATAN JUJUR (putih) -->
-<section class="slide">
-  <div class="stage">
-    <div data-hdr="L"></div>
-    <div class="ab lbl" style="top:150px;left:0">Catatan jujur</div>
-    <h2 class="ab" style="top:210px;left:0;width:840px">Satu bukti saja <span class="hl">tidak cukup.</span></h2>
-    <p class="ab" style="top:300px;left:0;width:780px">Penipu juga bisa punya website, bahkan sekarang dibuat dengan AI. Yang meyakinkan pembeli adalah kombinasinya.</p>
-    <div class="ab card" style="top:520px;left:0;width:840px;padding:44px 48px">
-      <div style="font:600 28px 'Poppins'">Tingkat kepercayaan pembeli</div>
-      <div style="margin-top:34px;display:flex;flex-direction:column;gap:30px">
-        <div><div style="display:flex;justify-content:space-between;font:400 22px 'Poppins';color:var(--muted)"><span>1 bukti</span><span style="color:var(--red);font-weight:500">Masih ragu</span></div>
-          <div class="seg"><i style="background:var(--red)"></i><i></i><i></i><i></i><i></i></div></div>
-        <div><div style="display:flex;justify-content:space-between;font:400 22px 'Poppins';color:var(--muted)"><span>3 bukti</span><span style="color:#C2410C;font-weight:500">Mulai percaya</span></div>
-          <div class="seg"><i style="background:var(--orange)"></i><i style="background:var(--orange)"></i><i style="background:var(--orange)"></i><i></i><i></i></div></div>
-        <div><div style="display:flex;justify-content:space-between;font:400 22px 'Poppins';color:var(--muted)"><span>5 bukti</span><span style="color:var(--green);font-weight:500">Yakin membeli</span></div>
-          <div class="seg"><i style="background:var(--green)"></i><i style="background:var(--green)"></i><i style="background:var(--green)"></i><i style="background:var(--green)"></i><i style="background:var(--green)"></i></div></div>
-      </div>
+<section class="slide paper">
+
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="story-flow">
+      <div class="lbl">Contoh balasan chat</div>
+      <h2>Jawab pertanyaan yang bikin dia ragu.</h2>
+      <blockquote class="card" style="padding:30px 38px;font-size:32px;line-height:1.5;color:var(--ink)">“Boleh cek ulasan di toko marketplace kami, Kak. Kalau lebih nyaman pesan di sana, produknya juga ada. Mau aku kirim link brownies yang tadi?”</blockquote>
+      <p>Pakai contoh ini kalau tokomu memang punya lapak dan ulasan di sana.</p>
     </div>
     <footer class="ftr"><span class="n">05 / 06</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 6 · RECAP (foto gelap paket) -->
-<section class="slide dark">
-  <img class="bg" src="../../../assets/photos/unsplash/1758351507026-71ad3645cb43.jpg" style="object-position:50% 50%" alt="">
-  <div class="shade" style="--o:.84"></div>
-  <div class="stage">
-    <div data-hdr="D"></div>
-    <div class="ab lbl" style="top:150px;left:0">Simpan checklist ini</div>
-    <h2 class="ab" style="top:210px;left:0;width:840px">Tokomu sudah punya berapa bukti?</h2>
-    <div class="ab card" style="top:400px;left:0;width:840px;padding:6px 0">
-      <div class="tg"><div class="ic"><svg><use href="#id"/></svg></div>Identitas yang sama<span class="sw on"></span></div>
-      <div class="tg"><div class="ic"><svg><use href="#star"/></svg></div>Testimoni bisa dicek<span class="sw on"></span></div>
-      <div class="tg"><div class="ic"><svg><use href="#pin"/></svg></div>Terdaftar di Google Maps<span class="sw"></span></div>
-      <div class="tg"><div class="ic"><svg><use href="#web"/></svg></div>Alamat web sendiri<span class="sw"></span></div>
-      <div class="tg"><div class="ic"><svg><use href="#bank"/></svg></div>Rekening atas nama sama<span class="sw"></span></div>
+<section class="slide ">
+
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="story-flow">
+      <div class="lbl">Coba dari HP pembeli</div>
+      <h2>Apa yang bisa dia cek dalam satu menit?</h2>
+      <div><div class="li"><span class="num">01</span><div><h3>Kontak</h3><p>Link di bio membuka chat toko yang benar.</p></div></div><div class="li"><span class="num">02</span><div><h3>Pengalaman pembeli</h3><p>Tautan ulasan bisa dibuka dan dibaca.</p></div></div><div class="li"><span class="num">03</span><div><h3>Cara pesan</h3><p>Pembeli tahu pilih produk dan bayar di mana.</p></div></div></div>
+      <span class="btn blue"><svg><use href="#i-save"/></svg>Simpan buat cek profil tokomu</span>
     </div>
-    <div class="ab" style="top:968px;left:0"><span class="btn"><svg><use href="#share"/></svg>Kirim ke teman seller</span></div>
     <footer class="ftr"><span class="n">06 / 06</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
-
-<script>
-document.querySelectorAll('[data-hdr]').forEach(d=>d.replaceWith(document.getElementById('hdr'+d.dataset.hdr).content.cloneNode(true)));
-const u=new URLSearchParams(location.search);
-if(u.get('safe'))document.body.classList.add('safe');
-const q=u.get('slide');
-if(q){document.body.classList.add('render');const s=document.querySelectorAll('.slide')[+q-1];if(s)s.classList.add('on');}
-</script>
-</body>
-</html>
+<script src="../../../assets/js/slides.js"></script>
+</body></html>
