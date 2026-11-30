@@ -121,3 +121,247 @@ body.render .slide.on{display:block}
 .ai-prompt { margin-left: auto; border-bottom-right-radius: 6px; background: var(--tint); color: var(--ink); }
 .ai-prompt figcaption { color: var(--blue); }
 .ai-response { border: 1px solid var(--line); border-bottom-left-radius: 6px; background: #fff; color: var(--ink); }
+
+/* ===== v2: komposisi visual (teks atas, bukti visual besar di bawah) ===== */
+.split{position:absolute;inset:96px 0;display:flex;flex-direction:column;gap:44px}
+.split .txt{display:flex;flex-direction:column;gap:22px}
+.split .txt p{font-size:30px;line-height:1.45;max-width:760px}
+.split .vis{flex:1;min-height:0;position:relative;display:flex;align-items:flex-end;justify-content:center}
+.split .vis.top{align-items:flex-start}
+.lbl.pill{display:inline-flex;align-self:flex-start;align-items:center;gap:10px;font:600 22px 'Poppins';letter-spacing:.02em;text-transform:none;
+  padding:10px 20px;border-radius:999px;background:var(--tint);color:var(--blue)}
+.dark .lbl.pill{background:rgba(157,184,255,.16);color:var(--sky)}
+
+/* HP besar terpotong di bawah area visual: terasa "sedang dipegang" */
+.hp{width:520px;background:var(--ink);border-radius:64px 64px 0 0;padding:16px 16px 0;box-shadow:var(--sh);height:100%}
+.dark .hp{background:#26324D}
+.hp .scr{background:#EFEAE2;border-radius:50px 50px 0 0;height:100%;overflow:hidden;display:flex;flex-direction:column}
+.hp .bar{background:#075E54;color:#fff;display:flex;align-items:center;gap:16px;padding:44px 24px 18px}
+.hp .bar.light{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.hp .ava{width:56px;height:56px;border-radius:50%;background:#DDE5F7;display:grid;place-items:center;font:600 24px 'Poppins';color:var(--blue);flex:none}
+.hp .who b{display:block;font:600 25px/1.2 'Poppins'} .hp .who span{font:400 18px 'Poppins';opacity:.8}
+.hp .msgs{padding:22px;display:flex;flex-direction:column;gap:14px}
+.hp .m{font:400 var(--f,23px)/1.4 'Poppins';padding:14px 18px;border-radius:16px;max-width:84%;color:var(--ink);background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.hp .m.me{background:#D9FDD3;margin-left:auto}
+.hp .m small{display:block;text-align:right;font-size:15px;color:#667781;margin-top:2px}
+.hp .day{align-self:center;font:500 16px 'Poppins';background:#fff;color:#54656F;padding:5px 14px;border-radius:8px}
+
+/* anotasi Danova di samping visual */
+.note{position:absolute;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);padding:18px 22px;
+  font:500 22px/1.35 'Poppins';color:var(--ink);max-width:270px}
+.note b{display:block;font:600 16px 'Poppins';letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;color:var(--blue)}
+.note.warn b{color:var(--red)} .note.ok b{color:var(--green)}
+
+/* kartu ulasan marketplace */
+.rev{padding:26px 30px;display:grid;gap:10px;width:100%}
+.rev .top{display:flex;justify-content:space-between;align-items:center;font:600 23px 'Poppins'}
+.rev .top span{font:400 18px 'Poppins';color:var(--muted)}
+.stars{color:#F5A524;font-size:26px;letter-spacing:3px}
+.rev p{font-size:22px;line-height:1.45;color:var(--ink)}
+
+/* angka besar */
+.big-num{font:700 200px/1 'Poppins';letter-spacing:-.05em;color:var(--blue)}
+.dark .big-num{color:var(--sky)}
+
+/* grid kartu cek */
+.cards3{display:grid;gap:18px;width:100%}
+.cards3 .card{display:flex;gap:24px;align-items:center;padding:26px 30px}
+.cards3 h3{font-size:30px} .cards3 p{font-size:22px;line-height:1.4}
+
+/* lapisan "terkunci" di atas layar HP */
+.locked{position:absolute;inset:0;background:rgba(14,26,51,.55);display:grid;place-items:center}
+.locked .card{padding:28px 34px;text-align:center;display:grid;gap:10px;justify-items:center;width:78%}
+.locked .card .ic{background:#FDECEC} .locked .card .ic svg{stroke:var(--red)}
+.locked h3{font-size:27px} .locked p{font-size:20px;line-height:1.4}
+
+/* catatan pesanan / formulir */
+.sheet{width:100%;overflow:hidden}
+.sheet .hd{display:flex;justify-content:space-between;align-items:center;padding:22px 30px;background:var(--soft);border-bottom:1px solid var(--line);font:600 24px 'Poppins'}
+.sheet .fld{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:22px 30px;border-bottom:1px solid var(--line);align-items:center}
+.sheet .fld:last-child{border-bottom:none}
+.sheet .fld span{font:500 20px 'Poppins';color:var(--muted)}
+.sheet .fld b{font:600 25px/1.35 'Poppins'}
+.blank{display:inline-block;height:18px;border-radius:6px;background:#E3E7EE;vertical-align:middle}
+
+/* halaman web di dalam HP putih */
+.hp.web .scr{background:#fff}
+.url{margin:40px 20px 0;background:var(--soft);border-radius:999px;padding:10px 20px;font:500 18px 'Poppins';color:var(--muted);text-align:center}
+.wa-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#fff;font:600 22px 'Poppins';border-radius:14px;padding:16px}
+
+/* status WA (layar gelap) */
+.hp .scr.status{background:#111B21;color:#fff;padding:40px 22px 0;gap:18px}
+.segs{display:flex;gap:6px}.segs i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.3)}.segs i.on{background:#fff}
+.status .who b{font:600 24px 'Poppins'} .status .who span{font:400 17px 'Poppins';opacity:.7}
+.status .post{flex:1;border-radius:20px;background:#1F2C34;padding:26px;display:grid;align-content:start;gap:16px}
+.status .post .ln{display:flex;justify-content:space-between;font:500 22px 'Poppins'} .status .post .ln span{color:#9DB8FF}
+.status .post .blank{background:rgba(255,255,255,.18)}
+/* daftar penonton status */
+.viewers{width:100%;padding:8px 0}
+.viewers .v{display:flex;align-items:center;gap:20px;padding:18px 30px;border-bottom:1px solid var(--line);font:500 24px 'Poppins'}
+.viewers .v:last-child{border-bottom:none}
+.viewers .v span{margin-left:auto;font:400 19px 'Poppins';color:var(--muted)}
+.viewers .hd{padding:20px 30px;font:600 20px 'Poppins';color:var(--muted);border-bottom:1px solid var(--line);letter-spacing:.04em}
+.ava2{width:52px;height:52px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font:600 21px 'Poppins';color:var(--blue);flex:none}
+/* alur: sumber -> link -> chat */
+.flow{display:grid;gap:18px;width:100%;justify-items:center}
+.flow .src{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.flow .src .chip{font-size:22px;padding:12px 22px;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.22)}
+.flow .arr{width:3px;height:44px;background:var(--sky);position:relative}
+.flow .arr::after{content:"";position:absolute;bottom:-6px;left:-7px;border:8.5px solid transparent;border-top-color:var(--sky)}
+.shot{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);display:block}
+.split>*{flex-shrink:0} .split>.vis{flex-shrink:1}
+/* dua percakapan berdampingan */
+.chats2{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
+.chats2 .card{padding:26px;display:grid;gap:14px;align-content:start}
+.chats2 .t{font:600 20px 'Poppins';color:var(--muted);letter-spacing:.03em}
+.fcard{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:14px;padding:14px 16px}
+.fcard .pdf{width:48px;height:56px;border-radius:8px;background:#FDECEC;color:#B42318;font:700 14px 'Poppins';display:grid;place-items:center;flex:none}
+.fcard b{display:block;font:600 19px 'Poppins'} .fcard small{font:400 16px 'Poppins';color:var(--muted)}
+.qlist{display:grid;gap:16px;width:100%}
+.qlist .card{display:flex;align-items:center;gap:22px;padding:24px 30px;font:500 27px 'Poppins'}
+.qlist .st{margin-left:auto;font:600 20px 'Poppins';padding:8px 16px;border-radius:999px}
+.st.ok{background:#E7F6EC;color:#0F7A36}.st.no{background:#FDECEC;color:#B42318}
+/* label pil juga untuk layout lama */
+.story-flow > .lbl{display:inline-flex;font:600 22px 'Poppins';padding:10px 20px;border-radius:999px;background:var(--tint);color:var(--blue)}
+.dark .story-flow > .lbl{background:rgba(157,184,255,.16);color:var(--sky)}
+/* kartu produk */
+.prods{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
+.prod{overflow:hidden;display:grid}
+.prod img{width:100%;height:230px;object-fit:cover;display:block}
+.prod .in{padding:20px 24px;display:grid;gap:6px}
+.prod h3{font-size:27px} .prod .pr{font:600 25px 'Poppins';color:var(--blue)} .prod small{font:400 19px 'Poppins';color:var(--muted)}
+.prod .b{margin-top:8px;background:#25D366;color:#fff;font:600 20px 'Poppins';border-radius:12px;padding:12px;text-align:center}
+.prod .b.off{background:#E3E7EE;color:var(--muted)}
+/* kotak tulis AI dengan lampiran */
+.composer{padding:28px;display:grid;gap:20px;width:100%}
+.composer .att{display:flex;flex-wrap:wrap;gap:12px}
+.composer .att .chip{font-size:21px;padding:10px 18px;background:var(--tint);color:var(--blue)}
+.composer .ta{font:400 26px/1.45 'Poppins';color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+/* meter skor & panel hosting */
+.meter{width:100%;height:16px;border-radius:999px;background:rgba(255,255,255,.14);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--red);border-radius:999px}
+.panel{width:100%;overflow:hidden}
+.panel .hd{padding:20px 28px;background:var(--soft);border-bottom:1px solid var(--line);font:600 22px 'Poppins';color:var(--muted)}
+.panel .r{display:flex;align-items:center;justify-content:space-between;padding:22px 28px;border-bottom:1px solid var(--line);font:600 28px 'Poppins';color:var(--ink)}
+.panel .r:last-child{border-bottom:none}
+.panel .r small{display:block;font:400 19px 'Poppins';color:var(--muted)}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
+.cmp .card{padding:30px;display:grid;gap:16px;align-content:start}
+.cmp h3{font-size:28px} .cmp p{font-size:22px;line-height:1.45}
+/* Jarak napas: konten minimal ~110px di bawah header & ~90px di atas footer */
+.split,.story-flow{inset:154px 0 120px}
+.split{gap:36px}
+.qlist .card{padding:20px 28px}
+.chats2 .bub{font-size:26px;max-width:100%}
+.chats2 .fcard{min-width:0} .chats2 .fcard b{font-size:18px;word-break:break-all}
+.flow{gap:12px} .flow .arr{height:30px}
+
+/* Reels / Story 1080x1920: header & safe area sama, area kerja lebih tinggi */
+.slide.reel{height:1920px} .slide.reel .stage{height:1680px}
+.slide.reel .split{inset:170px 0 130px}
+
+/* notifikasi layar kunci */
+.notif{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.94);border-radius:24px;padding:20px 22px;box-shadow:var(--sh);width:100%}
+.notif img{width:44px;height:44px;flex:none}
+.notif .bd{flex:1;min-width:0} .notif .hd{display:flex;justify-content:space-between;font:600 21px 'Poppins';color:var(--ink)}
+.notif .hd span{font:400 18px 'Poppins';color:var(--muted)} .notif p{font:400 23px/1.4 'Poppins';color:var(--ink);margin-top:2px}
+.clock{font:600 140px/1 'Poppins';letter-spacing:-.04em;color:#fff;text-align:center}
+.clock small{display:block;font:500 26px 'Poppins';letter-spacing:0;color:rgba(255,255,255,.7);margin-top:10px}
+/* garis waktu */
+.tl{display:grid;gap:0;width:100%}
+.tl .e{display:grid;grid-template-columns:110px 28px 1fr;gap:20px;align-items:start;padding-bottom:30px;position:relative}
+.tl .e:last-child{padding-bottom:0}
+.tl .t{font:600 26px 'Poppins';color:var(--blue);padding-top:16px}
+.tl .dot{width:20px;height:20px;border-radius:50%;background:var(--blue);margin-top:22px;position:relative;z-index:1;box-shadow:0 0 0 6px var(--tint)}
+.tl .e:not(:last-child)::after{content:"";position:absolute;left:139px;top:40px;bottom:-4px;width:2px;background:var(--line)}
+.tl .dot.red{background:var(--red);box-shadow:0 0 0 6px #FDECEC}
+.tl .card{padding:18px 22px;font:500 23px/1.4 'Poppins';color:var(--ink)}
+.tl .card small{display:block;font:400 19px 'Poppins';color:var(--muted);margin-top:4px}
+/* tanda baca WA */
+.tick{color:#8696A0;font-size:17px;margin-left:6px} .tick.read{color:#53BDEB}
+/* meter level */
+.lvl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:100%}
+.lvl div{height:12px;border-radius:999px;background:var(--line)} .lvl div.on{background:var(--blue)}
+.dark .lvl div{background:rgba(255,255,255,.16)} .dark .lvl div.on{background:var(--sky)}
+.lvl-lbl{display:flex;justify-content:space-between;font:600 20px 'Poppins';color:var(--muted);margin-top:-8px}
+.dark .lvl-lbl{color:rgba(255,255,255,.6)}
+.add{display:grid;gap:12px;width:100%}
+.add .r{display:flex;gap:16px;align-items:center;font:500 24px/1.35 'Poppins';color:var(--ink)}
+.add .r b{width:34px;height:34px;border-radius:10px;background:var(--tint);color:var(--blue);display:grid;place-items:center;font:700 22px 'Poppins';flex:none}
+.dark .add .r{color:#fff}
+/* label data belum lengkap (harus diisi user sebelum posting) */
+.todo{display:inline-block;background:#FFF1E8;color:#C2410C;border:2px dashed #F0652F;border-radius:10px;padding:4px 12px;font:600 20px 'Poppins'}
+.lvl-lbl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+
+/* ===== v3 KIT "lebih berani" (tetap: tanpa glow, tanpa mockup 3D) ===== */
+.slide.blue{background:var(--blue)} .slide.blue .hdr .web,.slide.blue .ftr,.slide.blue .ftr .n{color:#fff}
+.slide.blue h1,.slide.blue h2,.slide.blue h3{color:#fff} .slide.blue p{color:rgba(255,255,255,.9)}
+.slide.blue .hl{color:#fff} .slide.blue .lbl.pill{background:rgba(255,255,255,.18);color:#fff}
+.mega{font:700 260px/.9 'Poppins';letter-spacing:-.06em}
+.giant{font:700 150px/.95 'Poppins';letter-spacing:-.05em}
+/* coretan marker di bawah kata */
+.mk{position:relative;white-space:nowrap;z-index:0}
+.mk::after{content:"";position:absolute;left:-6px;right:-6px;bottom:-.1em;height:.16em;background:#FFD54A;border-radius:6px;z-index:-1;transform:rotate(-1.2deg)}
+.dark .mk::after,.blue .mk::after{background:#FF6B35}
+/* foto produk sebagai panggung */
+.stagephoto{position:relative;border-radius:28px;overflow:hidden;width:100%;height:100%}
+.stagephoto>img{width:100%;height:100%;object-fit:cover;display:block}
+/* stiker UI yang menempel */
+.stk{position:absolute;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:var(--sh);font:500 22px/1.35 'Poppins';color:var(--ink);max-width:340px}
+.stk b{display:block;font:600 17px 'Poppins';letter-spacing:.05em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.stk.r{transform:rotate(-3deg)} .stk.l{transform:rotate(2.5deg)}
+.stk.ink{background:var(--ink);color:#fff} .stk.ink b{color:var(--sky)}
+.stk.org{background:#FF6B35;color:#fff} .stk.org b{color:#FFE3D6}
+.stk.wa{background:#D9FDD3} .stk.wa b{color:#0F7A36}
+/* anotasi tangan (SVG inline) */
+.ann{position:absolute;pointer-events:none;overflow:visible}
+.ann path,.ann ellipse{fill:none;stroke:#FF6B35;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+/* HP besar terpotong (close-up) */
+.hpx{position:absolute;left:50%;transform:translateX(-50%);width:760px;background:var(--ink);border-radius:80px 80px 0 0;padding:20px 20px 0;bottom:0}
+.hpx .scr{background:#fff;border-radius:62px 62px 0 0;overflow:hidden}
+/* nota / struk */
+.receipt{background:#fff;width:440px;padding:34px 34px 46px;box-shadow:var(--sh);font:500 22px/1.5 'Poppins';color:var(--ink);position:relative;
+  -webkit-mask:radial-gradient(circle 12px at 50% 100%,transparent 98%,#000) 0 0/32px 100% repeat-x;mask:radial-gradient(circle 12px at 50% 100%,transparent 98%,#000) 0 0/32px 100%}
+.receipt .ln{display:flex;justify-content:space-between;border-bottom:1px dashed #C9D0DC;padding:8px 0}
+.receipt .t{font:600 26px 'Poppins';text-align:center;margin-bottom:10px}
+/* tumpukan kartu */
+.stack{position:relative}
+.stack>*{position:absolute}
+/* chip status besar */
+.stamp{display:inline-block;font:700 30px 'Poppins';letter-spacing:.04em;padding:10px 22px;border:4px solid currentColor;border-radius:12px;transform:rotate(-6deg);text-transform:uppercase}
+.slide .notif p,.slide .stk p{color:var(--ink)} .slide.blue .notif .hd{color:var(--ink)}
+.blue .fcard{background:#fff}
+/* checklist besar di slide biru/gelap */
+.bigcheck{display:grid;gap:14px;width:100%}
+.bigcheck .r{display:grid;grid-template-columns:64px 1fr;gap:20px;align-items:center;background:#fff;border-radius:20px;padding:20px 24px;box-shadow:var(--sh)}
+.bigcheck .b{width:56px;height:56px;border-radius:16px;border:3px solid var(--blue);display:grid;place-items:center;color:var(--blue);font:700 30px 'Poppins'}
+.bigcheck h3{font-size:28px;color:var(--ink)!important} .bigcheck p{font-size:21px;line-height:1.4;color:var(--muted)!important;margin-top:2px}
+/* angka langkah raksasa */
+.bign{display:grid;gap:0;width:100%}
+.bign .r{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center;padding:16px 0;border-top:2px solid var(--line)}
+.bign .r:last-child{border-bottom:2px solid var(--line)}
+.bign .n{font:700 110px/1 'Poppins';letter-spacing:-.05em;color:var(--blue)}
+.bign h3{font-size:32px} .bign p{font-size:23px;line-height:1.4;margin-top:4px}
+
+/* ===== v5: tanpa garis kuning/oranye, teks minimal lebih besar ===== */
+.mk::after{display:none!important}
+.mk{color:var(--blue)} .dark .mk{color:var(--sky)}
+.ann path,.ann ellipse{stroke:var(--blue)}
+/* ukuran minimum teks pendukung */
+.stk{font-size:25px;padding:18px 22px} .stk b{font-size:19px}
+.note{font-size:24px} .note b{font-size:18px}
+.chip{font-size:22px}
+.bub{font-size:27px} .bub small{font-size:18px}
+.hp .m{font-size:var(--f,26px)} .hp .m small{font-size:18px} .hp .day{font-size:19px}
+.hp .who b{font-size:27px} .hp .who span{font-size:20px}
+.fcard b{font-size:21px} .fcard small{font-size:18px}
+.url{font-size:21px}
+.rev .top{font-size:25px} .rev .top span{font-size:20px} .rev p{font-size:24px}
+.li p,.cards3 p,.qlist .card{font-size:24px}
+.cards3 p{font-size:23px}
+.lvl-lbl{font-size:22px}
+.viewers .hd{font-size:21px}
+.sheet .fld span{font-size:22px} .sheet .fld b{font-size:27px}
+.tl .card small{font-size:21px}
+.bigcheck p{font-size:23px}
+.bign p{font-size:24px}

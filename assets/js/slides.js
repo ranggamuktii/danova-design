@@ -32,3 +32,21 @@
   const q = u.get('slide');
   if (q){ document.body.classList.add('render'); const s = document.querySelectorAll('.slide')[+q-1]; if (s) s.classList.add('on'); }
 })();
+// ?check=1 : laporkan konten yang masuk zona header (<154px) / footer (>1110px dari atas stage-bawah) atau meluber
+(function(){
+  if (!new URLSearchParams(location.search).get('check')) return;
+  window.addEventListener('load', () => setTimeout(() => {
+    const out = [];
+    document.querySelectorAll('.slide').forEach((sl, i) => {
+      const st = sl.querySelector('.stage').getBoundingClientRect(); const k = st.height/1110;
+      sl.querySelectorAll('.split *, .story-flow *, .stage > .ab').forEach(el => {
+        const r = el.getBoundingClientRect(); if (!r.height) return;
+        const top = (r.top - st.top)/k, bot = (r.bottom - st.top)/k;
+        const H = st.height/k; if (top < 100 || bot > H - 70 || r.left < st.left - 2 || r.right > st.right + 2)
+          out.push(`slide ${i+1}: <${el.tagName.toLowerCase()} ${el.className||''}> top=${top|0} bottom=${bot|0}`);
+      });
+      sl.querySelectorAll('.split').forEach(sp => { if (sp.scrollHeight > sp.clientHeight + 2) out.push(`slide ${i+1}: split meluber ${sp.scrollHeight - sp.clientHeight}px`); });
+    });
+    document.body.insertAdjacentHTML('beforeend', `<pre id="check">${out.join('\n') || 'OK'}</pre>`);
+  }, 800));
+})();
