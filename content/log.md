@@ -10,3 +10,32 @@ Catat setiap post. Dipakai untuk cek: porsi Sharing/Soft/Hard, dan komposisi yan
 | 4 | - | Carousel 6 | Sharing | Skenario pesanan lewat DM | foto HP, logo Instagram, ilustrasi chat dan catatan | IG terkunci. Pesanan tadi gimana? (K2) | Siap posting |
 | 5 | - | Carousel 6 | Soft (cerita) | Cover polos, chat berulang + screenshot web | ilustrasi portofolio, foto studio, screenshot | Cerita Alineas Studio (K13) | Butuh izin Alineas |
 | 6 | - | Carousel 7 | Sharing | Edukasi isu PHP2Shell vs web buatan AI + langkah cek | ilustrasi server & perisai kode, logo ChatGPT | Website AI & PHP. Aman dipakai jualan? | Siap posting |
+| 7 | - | Carousel 7 | Soft | Istilah dicoret → 3 pertanyaan → sketsa → kamus → tes HP → siapa ganti harga | UI HTML (chip istilah, wireframe, HP, kartu pilihan), foto brownies Unsplash | Nggak ngerti istilah teknis? (K4) | Siap posting |
+| 8 | - | Carousel 6 | Sharing | Layar kunci 23.04 → garis waktu pembeli → balasan 07.30 → 3 pertanyaan → halaman produk | UI HTML (notifikasi, timeline, chat WA, HP), foto brownies | Chat masuk 23.04. Kamu udah tidur. (K12/K5) | Siap posting |
+| 9 | - | Carousel 7 | Sharing | Dua label harga → meter 4 level (katalog, bayar, stok, akun) → 3 pertanyaan | UI HTML (HP, kartu bayar, stok vs, akun), foto brownies | Website 500 ribu vs 15 juta. Bedanya apa? (K6) | Siap posting |
+| 10 | - | Carousel 7 | Sharing (relate) | Tumpukan notifikasi → 4 kelompok → foto nasi box + stiker → bio IG & auto-reply WA → chat pesanan | Foto nasi box Unsplash, UI HTML | Pertanyaan yang sama. Tiap hari. (K12) | Siap posting |
+| 11 | - | Carousel 6 | Soft (BTS) | Garis tahap → keluhan PDF → peta pertanyaan ke bagian halaman → HP → link | Screenshot asli Alineas | Dari satu chat sampai website online (K13) | Isi tanggal + izin Alineas |
+
+## Revisi visual v2 (2026-11-30)
+Semua post: teks di atas, bukti visual besar di bawah (`.split`), label pil, komponen baru di editorial.css.
+- 01: paket + catatan, HP WA nomor tanpa nama, kartu ulasan (contoh), chat balasan di HP, kartu cek berikon.
+- 02: kotak Sites + lampiran, kartu produk dengan foto brownies, tombol → chat WA, almond "habis" abu-abu, langkah terbit.
+- 03: layar status WA, chat pertanyaan di HP, daftar "Dilihat oleh", alur IG/TikTok → link → chat, screenshot web Bila.
+- 04: DM terkunci, catatan pesanan, konfirmasi WA, web toko di HP.
+- 05: tumpukan PDF, dua chat berdampingan, daftar pertanyaan Ada/Belum ada, chat kirim link.
+- 06: meter skor 9.2, angka besar 2,74x, perbandingan statis vs PHP, panel pengaturan hosting.
+
+## Revisi v3 (2026-11-30): produk bervariasi + visual lebih berani
+Produk contoh tidak lagi brownies semua: 01 serum, 02 brownies (tutorial toko kue), 04 kopi susu literan, 07 sambal botolan, 08 sneakers, 09 kaos, 10 nasi box. Kredit di assets/photos/CREDITS.md.
+Kit visual baru (editorial.css): slide biru penuh, coretan marker, foto produk + stiker UI, cap/stamp, anotasi panah SVG, angka raksasa, tumpukan notifikasi.
+Post 10 diubah dari frame Reels 1080x1920 jadi carousel feed 1080x1350.
+Bahasa ambigu diperbaiki di 01, 02, 03, 04, 06, 07, 08, 09.
+
+## Revisi v4 (2026-12-01): upgrade visual post 01-06
+- 01: ulasan ditempel miring di atas foto serum; penutup jadi slide biru + checklist besar.
+- 02: "tiga pegangan" jadi foto brownies + 3 stiker; langkah tes pakai angka raksasa; penutup jadi dua kolom dengan cap "Bikin sendiri" / "Pakai tim web".
+- 03: "Dilihat oleh" versi besar di slide biru; website Bila jadi HP besar + stiker + cap alamat web.
+- 04: konfirmasi pesanan jadi nota kertas di atas foto kopi; penutup slide biru + checklist bernomor.
+- 05: dua chat calon klien di atas foto studio; cap "Ada di PDF / Belum ada"; penutup link dengan pratinjau website.
+- 06: perbandingan ✓ / ! besar; checklist penutup slide biru.
+Helper baru: scripts/replace_slide.py (ganti satu slide utuh tanpa merusak tag).
