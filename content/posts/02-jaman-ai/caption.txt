@@ -1,6 +1,6 @@
 Mau bikin website toko kue pakai AI? Mulai dari satu pesanan brownies.
 
-Contoh prompt buat ChatGPT Sites dengan GPT Astra:
+Contoh prompt buat fitur Sites di ChatGPT:
 
 Buat website satu halaman untuk toko kue pre-order saya. Pembeli buka dari HP. Pakai foto, nama kue, harga, dan nomor WA yang saya lampirkan. Di tiap kue, tampilkan harga dan tombol "Pesan via WA". Isi pesan dengan nama kuenya. Kalau ada data kurang, tanya dulu.
 

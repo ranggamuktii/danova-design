@@ -1,170 +1,289 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8"><title>02 Jaman AI</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../assets/css/editorial.css">
-<!-- Dari prompt toko kue sampai uji pesanan di HP. -->
+<!-- Post #2 · Sharing (tutorial) · K9 · KONSEP: "Dari prompt yang jelas sampai tombol pesan WA yang berisi nama kue." Contoh: toko brownies pre-order. Teks minimal 22px, tanpa garis kuning/oranye. -->
 <style>
-.sample-menu { padding: 30px 36px; width: 100%; }
-.sample-menu .spot-art { width: 140px; }
-.sample-menu dt { font-size: 30px; font-weight: 600; margin-top: 16px; }
-.sample-menu dd { font-size: 26px; color: var(--muted); }
-.sample-menu .btn { margin-top: 20px; }
+/* jendela aplikasi AI (generik) */
+.gpt{background:#fff;border-radius:28px;box-shadow:var(--sh);border:1px solid var(--line);overflow:hidden;width:100%}
+.gpt .top{display:flex;align-items:center;gap:14px;padding:20px 26px;border-bottom:1px solid var(--line);font:600 24px 'Poppins';color:var(--ink)}
+.gpt .top img{width:36px;height:36px}
+.gpt .top span{margin-left:auto;font:500 21px 'Poppins';color:var(--muted)}
+.gpt .body{padding:26px;display:grid;gap:20px}
+.att{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.att .t{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--soft)}
+.att .t .im{height:130px;overflow:hidden;display:grid;place-items:center;background:var(--tint)}
+.att .t .im img{width:100%;height:100%;object-fit:cover}
+.att .t .im svg{width:56px;height:56px;stroke:var(--blue);fill:none;stroke-width:2.2}
+.att .t b{display:block;padding:12px 14px;font:600 22px 'Poppins';color:var(--ink)}
+.compose{display:flex;align-items:center;gap:16px;border:2px solid var(--line);border-radius:22px;padding:18px 20px;font:400 26px/1.35 'Poppins';color:var(--muted)}
+.compose .go{margin-left:auto;flex:none;width:56px;height:56px;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff;font:700 28px 'Poppins'}
+/* cover: dua prompt */
+.pr2{display:grid;gap:18px;width:100%}
+.pr2 .c{background:#fff;border-radius:24px;padding:24px 26px;display:grid;gap:12px;box-shadow:var(--sh)}
+.pr2 .c q{font:500 30px/1.35 'Poppins';color:var(--ink);quotes:"“" "”"}
+.tagx{justify-self:start;font:600 22px 'Poppins';padding:8px 18px;border-radius:999px}
+.tagx.bad{background:#FDECEC;color:#B42318}.tagx.good{background:#E7F6EC;color:#0F7A36}
+/* produk */
+.prods2{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%}
+.pc{background:#fff;border-radius:26px;overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line)}
+.pc img{width:100%;height:240px;object-fit:cover;display:block}
+.pc .in{padding:22px 24px;display:grid;gap:6px}
+.pc .fn{font:500 21px 'Poppins';color:var(--muted)}
+.pc h3{font-size:30px}.pc .sz{font:400 23px 'Poppins';color:var(--muted)}
+.pc .pr{font:700 32px 'Poppins';color:var(--blue)}
+.pc .b{margin-top:8px;background:#25D366;color:#fff;font:600 24px 'Poppins';border-radius:14px;padding:14px;text-align:center}
+.pc .b.off{background:#E3E7EE;color:var(--muted)}
+/* wireframe HP */
+.wf{background:var(--ink);border-radius:46px;padding:14px;width:330px;flex:none}
+.wf .s{background:#fff;border-radius:34px;padding:22px 18px;display:grid;gap:10px}
+.wf .bx{border-radius:10px;background:var(--tint);color:var(--blue);font:600 21px 'Poppins';display:grid;place-items:center}
+.wf .bx.wa{background:#25D366;color:#fff}
+/* ubin langkah */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
+.tiles .t{background:#fff;border-radius:26px;padding:28px;box-shadow:var(--sh);display:grid;gap:12px;align-content:start;border:1px solid var(--line)}
+.tiles .n{font:700 72px/1 'Poppins';color:var(--blue);letter-spacing:-.04em}
+.tiles h3{font-size:30px}
+/* prompt besar */
+.bigprompt{background:#fff;border-radius:28px;padding:34px 36px;display:grid;gap:18px;width:100%}
+.bigprompt .hd{display:flex;align-items:center;gap:14px;font:600 24px 'Poppins';color:var(--blue)}
+.bigprompt .hd span{margin-left:auto;font:600 21px 'Poppins';color:#fff;background:var(--blue);padding:8px 18px;border-radius:999px}
+.bigprompt p{font:400 30px/1.5 'Poppins';color:var(--ink)!important}
+.ai-message blockquote{font-size:30px}
+.ai-message figcaption{font-size:24px}
 </style>
 </head><body>
 
 <!-- 1 · COVER -->
-<section class="slide dark ink">
+<section class="slide blue">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="story-flow">
-      <div class="lbl">Jaman AI · Praktik bareng Danova</div><h1 class="cover-title">Bikin website pakai AI. <span class="hl">Ngetik apa dulu?</span></h1><p>Kita coba dari satu toko kue sampai tombol pesannya bisa dites.</p>
+    <div class="split">
+      <div class="txt">
+        <div class="lbl pill">Jaman AI · Praktik bareng Danova</div>
+        <h1 class="cover-title" style="font-size:96px">Bikin website pakai AI. <span class="hl">Ngetik apa dulu?</span></h1>
+      </div>
+      <div class="vis" style="align-items:center"><div class="pr2">
+        <div class="c"><span class="tagx bad">✕ Terlalu umum</span><q>Bikinin website yang bagus.</q></div>
+        <div class="c"><span class="tagx good">✓ Jelas</span><q>Pembeli buka dari HP, lihat harga brownies, lalu pesan lewat WhatsApp.</q></div>
+      </div></div>
     </div>
     <footer class="ftr"><span class="n">01 / 14</span><span>Geser →</span></footer>
   </div>
 </section>
 
-<section class="slide ">
+<!-- 2 · MULAI DI SITES -->
+<section class="slide">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <img class="platform-mark" src="../../../assets/logo/platforms/chatgpt.svg" alt="ChatGPT">
-      <div class="lbl">Mulai di ChatGPT</div><h2>Buka Sites. Ceritakan apa yang harus bisa dilakukan pembeli.</h2><p>GPT Astra bisa membuat website lewat Sites. Lampirkan daftar kue, harga, foto, dan nomor WhatsApp toko yang memang dipakai untuk pesanan.</p>
+    <div class="split">
+      <div class="txt">
+        <div class="lbl pill">Langkah 1 · Siapkan bahan</div>
+        <h2>Buka fitur Sites di ChatGPT. Lampirkan bahan tokomu.</h2>
+      </div>
+      <div class="vis" style="align-items:center"><div class="gpt">
+        <div class="top"><img src="../../../assets/logo/platforms/chatgpt.svg" alt="ChatGPT">ChatGPT<span>Sites</span></div>
+        <div class="body">
+          <div class="att">
+            <div class="t"><div class="im"><img src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt=""></div><b>Foto kue</b></div>
+            <div class="t"><div class="im"><svg viewBox="0 0 40 40"><use href="#i-tag"/></svg></div><b>Daftar harga</b></div>
+            <div class="t"><div class="im"><svg viewBox="0 0 40 40"><use href="#i-wa"/></svg></div><b>Nomor WA toko</b></div>
+          </div>
+          <div class="compose">Ceritakan apa yang harus bisa dilakukan pembeli…<span class="go">↑</span></div>
+        </div>
+      </div></div>
+      <p style="font-size:24px">Pakai nomor WA yang memang dipakai untuk terima pesanan.</p>
     </div>
     <footer class="ftr"><span class="n">02 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
+<!-- 3 · PROMPT UMUM VS JELAS -->
 <section class="slide dark">
-  <img class="bg" src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt="">
-  <div class="shade" style="--o:.70"></div>
+  <img class="bg" src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt=""><div class="shade" style="--o:.72"></div>
   <div class="stage"><div data-hdr="D"></div>
-    <div class="story-flow">
-      <div class="lbl">Contoh toko kue</div><h2>“Bikinin website yang bagus.”</h2><p>Bagus menurut siapa? Coba mulai dari satu kejadian yang kamu pengin terjadi.</p><div class="ai-thread">
-        <figure class="ai-message ai-prompt"><figcaption>Prompt kamu</figcaption><blockquote>Pembeli yang buka dari HP bisa lihat harga brownies, lalu pesan brownies itu lewat WhatsApp.</blockquote></figure>
+    <div class="split" style="justify-content:center;gap:36px">
+      <div class="txt">
+        <div class="lbl pill">Contoh toko kue</div>
+        <h2 style="font-size:64px">“Bikinin website yang bagus.”</h2>
+        <p style="font-size:28px">"Bagus" itu beda-beda tiap orang. Lebih jelas kalau kamu tulis apa yang harus bisa dilakukan pembeli.</p>
       </div>
+      <div class="ai-thread"><figure class="ai-message ai-prompt"><figcaption>Prompt kamu</figcaption><blockquote>Pembeli yang buka dari HP bisa lihat harga brownies, lalu pesan brownies itu lewat WhatsApp.</blockquote></figure></div>
     </div>
     <footer class="ftr"><span class="n">03 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<section class="slide ">
+<!-- 4 · TIGA INFO -->
+<section class="slide">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Susun isi prompt</div><h2>Beri AI tiga pegangan.</h2><div><div class="li"><span class="num">01</span><div><h3>Siapa yang pakai?</h3><p>Pembeli kue pre-order yang buka dari HP.</p></div></div><div class="li"><span class="num">02</span><div><h3>Apa bahan aslinya?</h3><p>Foto kue, daftar harga, dan nomor WA toko.</p></div></div><div class="li"><span class="num">03</span><div><h3>Seperti apa hasil yang pas?</h3><p>Tiap kue ada harganya. Tombol pesan membuka chat berisi nama kue yang dipilih.</p></div></div></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Susun isi prompt</div><h2>Kasih AI <span class="hl">tiga info ini.</span></h2></div>
+      <div class="vis">
+        <div class="stagephoto"><img src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt="Brownies" style="object-position:40% 50%"></div>
+        <div class="stk" style="left:22px;top:22px;max-width:420px"><b>1 · Siapa yang pakai?</b>Pembeli kue pre-order yang buka dari HP.</div>
+        <div class="stk ink" style="right:22px;top:210px;max-width:400px"><b>2 · Apa bahan aslinya?</b>Foto kue, daftar harga, dan nomor WA toko.</div>
+        <div class="stk wa" style="left:22px;bottom:24px;max-width:520px"><b>3 · Hasilnya harus seperti apa?</b>Tiap kue ada harganya. Tombol pesan membuka chat berisi nama kue yang dipilih.</div>
+      </div>
     </div>
     <footer class="ftr"><span class="n">04 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
+<!-- 5 · BAHAN TOKO -->
 <section class="slide paper">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Siapkan bahan toko</div>
-      <h2>Pasangkan tiap foto dengan harga dan isi kotaknya.</h2>
-      <div class="card sample-menu"><div class="row"><img class="spot-art" src="../../../assets/illustrations/cake.svg" alt=""><h3>Contoh daftar produk</h3></div>
-      <dl><dt>Brownies original</dt><dd>4 potong · Rp48.000 · original.jpg</dd><dt>Brownies almond</dt><dd>4 potong · Rp56.000 · almond.jpg</dd></dl></div>
-      <p>Ganti contoh ini dengan data tokomu. Lampirkan foto yang namanya cocok dengan daftar.</p>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Siapkan bahan toko</div><h2>Pasangkan tiap foto dengan harga dan isi kotaknya.</h2></div>
+      <div class="vis" style="align-items:center"><div class="prods2">
+        <div class="pc"><img src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt=""><div class="in"><span class="fn">original.jpg</span><h3>Brownies original</h3><span class="sz">Isi 4 potong</span><span class="pr">Rp48.000</span></div></div>
+        <div class="pc"><img src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt="" style="object-position:30% 60%"><div class="in"><span class="fn">almond.jpg</span><h3>Brownies almond</h3><span class="sz">Isi 4 potong</span><span class="pr">Rp56.000</span></div></div>
+      </div></div>
+      <p style="font-size:24px">Contoh daftar produk. Nama file foto harus sama dengan nama di daftar.</p>
     </div>
     <footer class="ftr"><span class="n">05 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<section class="slide ">
+<!-- 6 · ARAHAN TAMPILAN -->
+<section class="slide">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Kalau punya arahan desain</div><h2>Daripada bilang “bagus”, sebut apa yang perlu kelihatan.</h2>
-      <div class="ai-thread"><figure class="ai-message ai-prompt"><figcaption>Contoh tambahan prompt</figcaption><blockquote>Di HP, susun produk satu kolom. Tampilkan foto, lalu nama, isi kotak, harga, dan tombol pesan. Pakai latar terang supaya foto browniesnya kelihatan jelas.</blockquote></figure></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Kalau mau atur tampilannya</div><h2>Daripada bilang “bagus”, sebut apa yang harus kelihatan.</h2></div>
+      <div class="vis" style="align-items:center;gap:26px">
+        <div class="ai-thread" style="flex:1"><figure class="ai-message ai-prompt" style="width:100%"><figcaption>Tambahan prompt</figcaption><blockquote style="font-size:27px">Di HP, susun produk satu kolom: foto, nama, isi kotak, harga, lalu tombol pesan. Pakai latar terang.</blockquote></figure></div>
+        <div class="wf"><div class="s">
+          <div class="bx" style="height:130px;background:url(../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg) center/cover"></div>
+          <div class="bx" style="height:46px">Nama kue</div>
+          <div class="bx" style="height:46px">Isi kotak</div>
+          <div class="bx" style="height:46px">Harga</div>
+          <div class="bx wa" style="height:56px">Pesan via WA</div>
+        </div></div>
+      </div>
     </div>
     <footer class="ftr"><span class="n">06 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<section class="slide dark ink">
+<!-- 7 · PROMPT SIAP SALIN -->
+<section class="slide blue">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="story-flow">
-      <div class="lbl">Prompt siap salin</div><h2>Coba kirim ini ke Sites.</h2><div class="ai-thread">
-        <figure class="ai-message ai-prompt"><figcaption>Prompt kamu</figcaption><blockquote>Buat website satu halaman untuk toko kue pre-order saya. Pembeli buka dari HP. Pakai foto, nama kue, harga, dan nomor WA yang saya lampirkan. Di tiap kue, tampilkan harga dan tombol "Pesan via WA". Isi pesan dengan nama kuenya. Kalau ada data kurang, tanya dulu.</blockquote></figure>
+    <div class="split" style="justify-content:center;gap:36px">
+      <div class="txt"><div class="lbl pill">Prompt siap salin</div><h2>Coba kirim ini ke Sites.</h2></div>
+      <div class="bigprompt">
+        <div class="hd"><img src="../../../assets/logo/platforms/chatgpt.svg" alt="" style="width:34px">Prompt kamu<span>Teksnya ada di caption</span></div>
+        <p>Buat website satu halaman untuk toko kue pre-order saya. Pembeli buka dari HP. Pakai foto, nama kue, harga, dan nomor WA yang saya lampirkan. Di tiap kue, tampilkan harga dan tombol "Pesan via WA". Isi pesan dengan nama kuenya. Kalau ada data kurang, tanya dulu.</p>
       </div>
     </div>
     <footer class="ftr"><span class="n">07 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<section class="slide ">
+<!-- 8 · AI TANYA DULU -->
+<section class="slide paper">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Kalau bahan belum lengkap</div><h2>Nomor WA ketinggalan. AI tanya dulu, nggak ngarang.</h2>
-      <div class="ai-thread"><figure class="ai-message ai-response"><figcaption><img src="../../../assets/logo/platforms/chatgpt.svg" alt="">ChatGPT · contoh pertanyaan</figcaption><blockquote>Nomor WhatsApp mana yang dipakai untuk menerima pesanan?</blockquote></figure>
-      <figure class="ai-message ai-prompt"><figcaption>Contoh jawaban kamu</figcaption><blockquote>Ini nomor WA toko: 08xx-xxxx-xxxx. Sambungkan ke semua tombol pesan.</blockquote></figure></div>
+    <div class="split" style="justify-content:center;gap:40px">
+      <div class="txt"><div class="lbl pill">Kalau bahan belum lengkap</div><h2>Lupa lampirkan nomor WA? AI tanya dulu.</h2>
+        <p style="font-size:26px">Karena di prompt tadi kamu minta: kalau ada data kurang, tanya dulu.</p></div>
+      <div class="ai-thread">
+        <figure class="ai-message ai-response"><figcaption><img src="../../../assets/logo/platforms/chatgpt.svg" alt="">ChatGPT · contoh pertanyaan</figcaption><blockquote>Nomor WhatsApp mana yang dipakai untuk menerima pesanan?</blockquote></figure>
+        <figure class="ai-message ai-prompt"><figcaption>Contoh jawaban kamu</figcaption><blockquote>Ini nomor WA toko: 08xx-xxxx-xxxx. Sambungkan ke semua tombol pesan.</blockquote></figure>
+      </div>
     </div>
     <footer class="ftr"><span class="n">08 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<section class="slide paper">
+<!-- 9 · YANG HARUS DICEK -->
+<section class="slide">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Contoh hasil yang mau diuji</div><h2>Kalau pilih almond, chat-nya juga harus bilang almond.</h2>
-      <div class="card sample-menu"><h3>Brownies almond</h3><p>4 potong · Rp56.000</p><div class="btn blue">Pesan via WA</div></div>
-      <div class="bub in">Halo, saya mau pesan brownies almond.</div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Yang harus kamu cek</div><h2>Pembeli pilih almond, chat WA-nya harus tertulis almond.</h2></div>
+      <div class="vis" style="align-items:center;gap:22px">
+        <div class="pc" style="width:370px;flex:none"><img src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt="" style="object-position:30% 60%;height:200px"><div class="in"><h3>Brownies almond</h3><span class="pr">Rp56.000</span><div class="b">Pesan via WA</div></div></div>
+        <div style="font:700 56px 'Poppins';color:var(--blue)">→</div>
+        <div class="card" style="flex:1;background:#EFEAE2;padding:22px;display:grid;gap:14px;align-content:start">
+          <div style="display:flex;gap:12px;align-items:center"><img src="../../../assets/logo/platforms/whatsapp.svg" alt="" style="width:40px"><b style="font:600 24px 'Poppins'">Toko kue</b></div>
+          <div class="bub" style="background:#D9FDD3;max-width:100%;font-size:27px">Halo, saya mau pesan brownies almond.</div>
+        </div>
+      </div>
     </div>
     <footer class="ftr"><span class="n">09 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
+<!-- 10 · TES DI HP -->
 <section class="slide paper">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Buka preview di HP</div><h2>Coba jadi orang yang mau pesan brownies.</h2><div><div class="li"><span class="num">01</span><div><h3>Lihat harganya</h3><p>Cocokkan dengan daftar harga yang kamu lampirkan.</p></div></div><div class="li"><span class="num">02</span><div><h3>Ketuk tombol pesan</h3><p>Cek apakah chat terbuka ke nomor toko yang benar.</p></div></div><div class="li"><span class="num">03</span><div><h3>Baca isi chat</h3><p>Kalau yang kamu pilih brownies, nama brownies harus ikut masuk ke pesan.</p></div></div></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Buka preview di HP</div><h2>Coba jadi orang yang mau pesan brownies.</h2></div>
+      <div class="vis" style="align-items:center"><div class="bign">
+        <div class="r"><div class="n">01</div><div><h3>Lihat harganya</h3><p>Cocokkan dengan daftar harga yang kamu lampirkan.</p></div></div>
+        <div class="r"><div class="n">02</div><div><h3>Ketuk tombol pesan</h3><p>Cek chat terbuka ke nomor toko yang benar.</p></div></div>
+        <div class="r"><div class="n">03</div><div><h3>Baca isi chat</h3><p>Kalau yang kamu ketuk brownies almond, chat-nya harus berisi "brownies almond".</p></div></div>
+      </div></div>
     </div>
     <footer class="ftr"><span class="n">10 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<section class="slide ">
+<!-- 11 · KALAU MELESET -->
+<section class="slide">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Kalau hasilnya meleset</div><h2>Tombolnya jalan, tapi chat-nya kosong?</h2><div class="ai-thread">
-        <figure class="ai-message ai-prompt"><figcaption>Prompt kamu</figcaption><blockquote>Di HP, tombol brownies sudah buka WA, tapi pesannya kosong. Isi pesannya dengan ‘Halo, saya mau pesan brownies’. Pertahankan harga dan foto yang sekarang.</blockquote></figure>
-        <figure class="ai-message ai-response"><figcaption><img src="../../../assets/logo/platforms/chatgpt.svg" alt="">ChatGPT · contoh balasan</figcaption><blockquote>Untuk varian lain, mau isi pesannya ikut nama kue yang dipilih?</blockquote></figure>
-      </div><p>Setelah revisi, ketuk dua produk berbeda. Cek nama kue di masing-masing chat.</p>
+    <div class="split" style="justify-content:center;gap:34px">
+      <div class="txt"><div class="lbl pill">Kalau hasilnya meleset</div><h2>Tombol WA bisa diketuk, tapi isi chat-nya kosong?</h2></div>
+      <div class="ai-thread">
+        <figure class="ai-message ai-prompt"><figcaption>Prompt kamu</figcaption><blockquote style="font-size:27px">Di HP, tombol brownies sudah buka WA, tapi pesannya kosong. Isi pesannya dengan ‘Halo, saya mau pesan brownies’. Pertahankan harga dan foto yang sekarang.</blockquote></figure>
+        <figure class="ai-message ai-response"><figcaption><img src="../../../assets/logo/platforms/chatgpt.svg" alt="">ChatGPT · contoh balasan</figcaption><blockquote style="font-size:27px">Untuk varian lain, mau isi pesannya ikut nama kue yang dipilih?</blockquote></figure>
+      </div>
+      <p style="font-size:24px">Setelah revisi, ketuk dua produk berbeda. Cek nama kue di masing-masing chat.</p>
     </div>
     <footer class="ftr"><span class="n">11 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
+<!-- 12 · STOK HABIS -->
 <section class="slide paper">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Setelah katalog dipakai</div><h2>Besok almond habis. Apa yang perlu diubah?</h2>
-      <div class="ai-thread"><figure class="ai-message ai-prompt"><figcaption>Prompt kamu</figcaption><blockquote>Tandai brownies almond “habis hari ini”. Nonaktifkan tombol pesan untuk almond saja. Harga dan tombol brownies original tetap seperti sekarang.</blockquote></figure></div>
-      <p>Cek kedua varian. Pembeli masih harus bisa pesan yang original.</p>
+    <div class="split" style="gap:28px">
+      <div class="txt"><div class="lbl pill">Setelah katalog dipakai</div><h2>Besok almond habis. Apa yang perlu diubah?</h2></div>
+      <div class="ai-thread"><figure class="ai-message ai-prompt" style="width:100%"><figcaption>Prompt kamu</figcaption><blockquote style="font-size:26px">Tandai brownies almond “habis hari ini”. Nonaktifkan tombol pesan untuk almond saja. Brownies original tetap seperti sekarang.</blockquote></figure></div>
+      <div class="vis" style="align-items:flex-end"><div class="prods2">
+        <div class="pc"><img src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt="" style="height:150px"><div class="in" style="padding:16px 20px"><h3 style="font-size:26px">Brownies original</h3><span class="pr" style="font-size:26px">Rp48.000</span><div class="b">Pesan via WA</div></div></div>
+        <div class="pc"><img src="../../../assets/photos/unsplash/1564355768016-1c9f9dc1b381.jpg" alt="" style="height:150px;object-position:30% 60%;filter:grayscale(1);opacity:.55"><div class="in" style="padding:16px 20px"><h3 style="font-size:26px">Brownies almond</h3><span class="pr" style="font-size:26px;color:var(--red)">Habis hari ini</span><div class="b off">Pesan via WA</div></div></div>
+      </div></div>
     </div>
     <footer class="ftr"><span class="n">12 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<section class="slide paper">
+<!-- 13 · SEBELUM DIBAGIKAN -->
+<section class="slide">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Dari preview ke toko</div><h2>Sebelum bagi link, buka dari HP lain.</h2><p>Setelah harga dan chat sudah cocok, terbitkan situsnya. Atur akses untuk pembeli, lalu buka link tanpa login dan coba pesan sekali lagi.</p>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Sebelum dibagikan</div><h2>Sebelum bagi link, coba buka dari HP lain.</h2></div>
+      <div class="vis" style="align-items:center"><div class="tiles">
+        <div class="t"><div class="n">1</div><h3>Terbitkan situsnya</h3></div>
+        <div class="t"><div class="n">2</div><h3>Atur supaya bisa dibuka siapa saja</h3></div>
+        <div class="t"><div class="n">3</div><h3>Buka link-nya tanpa login</h3></div>
+        <div class="t"><div class="n">4</div><h3>Coba pesan sekali lagi</h3></div>
+      </div></div>
     </div>
     <footer class="ftr"><span class="n">13 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
+<!-- 14 · KAPAN PERLU JASA WEB -->
 <section class="slide dark ink">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="story-flow">
-      <div class="lbl">Catatan dari Danova</div>
-      <h2>Kapan bikin sendiri? Kapan perlu jasa web?</h2>
-      <div>
-        <div class="li"><div><h3>Katalog + pesan lewat WA</h3><p style="font-size:30px">Kalau kamu masih cek stok dan balas pesanan sendiri, katalog dari AI tadi sudah bisa kamu pakai.</p></div></div>
-        <div class="li"><div><h3>Bayar langsung di website</h3><p style="font-size:30px">Misalnya, dua orang mau beli kotak brownies terakhir. Tim web bisa menyambungkan stok ke pembayaran dan menguji supaya kotak yang sama nggak terjual dua kali.</p></div></div>
-      </div>
-      <span class="btn"><svg><use href="#i-save"/></svg>Simpan contoh prompt di slide 7</span>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Catatan dari Danova</div><h2>Kapan bikin sendiri? <span class="hl">Kapan perlu jasa web?</span></h2></div>
+      <div class="vis" style="align-items:center"><div class="cmp">
+        <div class="card" style="padding:32px;gap:16px"><span class="tagx good">Bikin sendiri</span><h3 style="font-size:30px">Katalog + pesan lewat WA</h3><p style="font-size:24px">Kalau kamu masih cek stok dan balas pesanan sendiri, katalog dari AI tadi sudah cukup.</p></div>
+        <div class="card" style="padding:32px;gap:16px"><span class="tagx" style="background:var(--tint);color:var(--blue)">Pakai tim web</span><h3 style="font-size:30px">Bayar langsung di website</h3><p style="font-size:24px">Kalau dua orang membayar kotak terakhir bersamaan, stok harus tersambung ke pembayaran supaya nggak terjual dua kali.</p></div>
+      </div></div>
+      <span class="btn" style="align-self:flex-start"><svg><use href="#i-save"/></svg>Simpan contoh prompt di slide 7</span>
     </div>
     <footer class="ftr"><span class="n">14 / 14</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
-
 <script src="../../../assets/js/slides.js"></script>
 </body></html>
