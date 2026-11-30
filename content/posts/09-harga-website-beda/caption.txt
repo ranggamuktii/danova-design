@@ -1,0 +1,18 @@
+Harga jasa website bisa 500 ribu, bisa 15 juta. Dua-duanya disebut "website toko", tapi isi pekerjaannya bisa beda jauh.
+
+Kami contohkan pakai satu toko kaos yang naik level:
+1. Katalog: foto, harga, tombol WA. Bayar tetap lewat chat.
+2. Bayar di website: perlu daftar ke layanan pembayaran, status lunas masuk otomatis, dan dites sampai kasus gagal atau batal.
+3. Stok otomatis: kalau tinggal satu kaos ukuran L dan dua orang bayar hampir bersamaan, website harus tahu siapa yang dapat.
+4. Akun pembeli: ada data pelanggan yang disimpan, jadi keamanannya ikut dikerjakan.
+
+Makin tinggi levelnya, makin banyak yang harus dibuat dan dites. Di situ biayanya naik. Website murah nggak otomatis salah, asal kebutuhanmu memang cukup di level katalog.
+
+Simpan post ini buat bandingin penawaran berikutnya.
+
+#hargawebsite #jasawebsite #websiteumkm #tokoonline
+
+---
+ALT TEXT: Tujuh slide penjelasan kenapa harga website bisa berbeda jauh. Cover membandingkan dua label harga Rp500 ribu dan Rp15 juta. Slide berikutnya memperkenalkan empat level satu toko kaos dengan meter level yang terisi bertahap: foto kaos polos dengan stiker harga, ukuran, dan tombol WA, kartu pembayaran QRIS dan virtual account, dua pembeli yang berebut kaos terakhir dengan hasil berhasil dan stok habis, serta halaman akun pembeli berisi riwayat pesanan. Penutup berisi tiga pertanyaan untuk membandingkan penawaran.
+
+KREDIT FOTO: mockupbee (unsplash.com/photos/4rUYuwJ2vGw)
