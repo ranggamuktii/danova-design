@@ -16,105 +16,101 @@
 </style>
 </head><body>
 
-<!-- 1 · COVER -->
 <section class="slide dark ink">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="story-flow">
-      <div class="row" style="gap:16px">
-        <img class="php-mark" src="../../../assets/logo/platforms/php.svg" alt="PHP">
-        <span class="chip red">Celah kritis · Okt - Nov 2026</span>
+    <div class="split">
+      <div class="txt">
+        <div class="row" style="gap:16px"><img class="php-mark" src="../../../assets/logo/platforms/php.svg" alt="PHP"><span class="chip red">Celah kritis · Okt - Nov 2026</span></div>
+        <h1 class="cover-title">PHP kena celah. <span class="hl">Web AI aman?</span></h1>
+        <p>Muncul ancaman baru bernama PHP2Shell. Cek websitemu sebelum dibobol orang.</p>
       </div>
-      <h1 class="cover-title">PHP kena celah. <span class="hl">Web AI aman?</span></h1>
-      <p>Muncul ancaman baru bernama PHP2Shell. Cek websitemu sebelum kejadian.</p>
+      <div class="vis" style="flex-direction:column;justify-content:center;align-items:stretch;gap:18px">
+        <div style="display:flex;align-items:baseline;gap:16px"><span class="big-num" style="color:#FF8A8D;font-size:180px">9.2</span><span style="font:600 40px 'Poppins';color:rgba(255,255,255,.7)">/ 10</span></div>
+        <div class="meter"><i style="width:92%"></i></div>
+        <p style="font-size:24px">Skor bahaya PHP2Shell</p>
+      </div>
     </div>
     <footer class="ftr"><span class="n">01 / 07</span><span>Geser →</span></footer>
   </div>
 </section>
 
-<!-- 2 · THE STAKE: PHP2SHELL + WARNING VISUAL -->
 <section class="slide paper">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <img class="spot-art" src="../../../assets/illustrations/php-threat.svg" alt="Ilustrasi celah keamanan PHP">
-      <div class="lbl" style="color:var(--red)">Ancaman nyata: PHP2Shell</div>
-      <h2>Kodenya rapi? Mesinnya tetap bisa jebol.</h2>
-      <div class="warn-box">
-        <div class="warn-ic">!</div>
-        <div>
-          <h3>BAHAYA KRITIS · SKOR 9.2 / 10</h3>
-          <p>PHP dipakai 70% website di dunia. Kalau server telat di-update, orang luar bisa masuk tanpa login.</p>
-        </div>
+    <div class="split">
+      <div class="txt">
+        <div class="lbl pill" style="background:#FDECEC;color:#B42318">Ancaman nyata: PHP2Shell</div>
+        <h2>Kode rapi tetap bisa dibobol lewat celah PHP.</h2>
       </div>
+      <div class="vis" style="flex-direction:column;justify-content:center;align-items:flex-start;gap:6px">
+        <div class="mega" style="color:var(--ink)">70<span style="color:var(--blue)">%</span></div>
+        <div style="font:600 34px 'Poppins'">website di dunia pakai PHP</div>
+      </div>
+      <div class="warn-box"><div class="warn-ic">!</div><div><h3>BAHAYA KRITIS · SKOR 9.2 / 10</h3><p>PHP dipakai 70% website di dunia. Kalau versi PHP di hosting telat di-update, orang luar bisa masuk tanpa login.</p></div></div>
     </div>
     <footer class="ftr"><span class="n">02 / 07</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 3 · WEBSITE BUATAN AI -->
-<section class="slide">
+<section class="slide ">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="row" style="gap:18px">
-        <img class="platform-mark" src="../../../assets/logo/platforms/chatgpt.svg" alt="ChatGPT">
-        <span class="chip red">2,74x lebih rentan</span>
+    <div class="split">
+      <div class="txt">
+        <div class="lbl pill"><img src="../../../assets/logo/platforms/chatgpt.svg" alt="ChatGPT" style="width:28px;height:28px"> Gimana web buatan AI?</div>
+        <h2>AI bikin website cepat jadi. Belum tentu aman.</h2>
       </div>
-      <div class="lbl">Gimana web buatan AI?</div>
-      <h2>AI bikin cepat jalan. Bukan bikin aman.</h2>
-      <p>Riset Veracode mencatat kode buatan AI 2,74x lebih sering punya celah. Kalau AI bikin web PHP dan database, risikonya dobel.</p>
+      <div class="vis" style="flex-direction:column;justify-content:center;align-items:flex-start;gap:10px">
+        <div class="big-num" style="color:var(--red)">2,74x</div>
+        <div style="font:600 32px 'Poppins'">lebih sering punya celah</div>
+        <div style="font:400 22px 'Poppins';color:var(--muted)">Kode buatan AI · Riset Veracode</div>
+      </div>
+      <p style="font-size:26px">Apalagi kalau web buatan AI itu pakai PHP dan menyimpan data pelanggan.</p>
     </div>
     <footer class="ftr"><span class="n">03 / 07</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 4 · STATIS VS DINAMIS -->
 <section class="slide paper">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Cek jenis websitemu</div>
-      <h2>Nggak semua web AI kena PHP2Shell.</h2>
-      <div class="risk-cards">
-        <div class="card">
-          <span class="chip green">Aman dari PHP2Shell</span>
-          <h3>Halaman statis (ChatGPT Sites)</h3>
-          <p>Cuma katalog dan tombol WA. Nggak pakai PHP atau database sendiri.</p>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Cek jenis websitemu</div><h2>Nggak semua web AI kena PHP2Shell.</h2></div>
+      <div class="vis" style="align-items:stretch"><div class="cmp" style="height:100%">
+        <div class="card" style="padding:34px;align-content:space-between;border-top:10px solid var(--green)">
+          <div style="font:700 130px/1 'Poppins';color:var(--green)">✓</div>
+          <div style="display:grid;gap:12px"><span class="chip green" style="justify-self:start">Aman dari PHP2Shell</span><h3 style="font-size:32px">Halaman statis</h3><p>Contohnya ChatGPT Sites: cuma katalog dan tombol WA. Nggak pakai PHP atau database sendiri.</p></div>
         </div>
-        <div class="card" style="border-color:var(--red)">
-          <span class="chip red">Wajib waspada</span>
-          <h3>Web PHP, WordPress, atau form login</h3>
-          <p>Pakai server PHP dan simpan data. Wajib update dan dicek keamanannya.</p>
+        <div class="card" style="padding:34px;align-content:space-between;border-top:10px solid var(--red)">
+          <div style="font:700 130px/1 'Poppins';color:var(--red)">!</div>
+          <div style="display:grid;gap:12px"><span class="chip red" style="justify-self:start">Wajib waspada</span><h3 style="font-size:32px">PHP, WordPress, form login</h3><p>Pakai server PHP dan menyimpan data. Harus rutin di-update dan dicek keamanannya.</p></div>
         </div>
-      </div>
+      </div></div>
     </div>
     <footer class="ftr"><span class="n">04 / 07</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 5 · SOLUSI 1: SERVER PHP -->
 <section class="slide dark ink">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="story-flow">
-      <img class="php-mark" src="../../../assets/logo/platforms/php.svg" alt="PHP">
-      <div class="lbl">Langkah 1 · Web PHP &amp; WordPress</div>
-      <h2>Update versi PHP di hosting hari ini.</h2>
-      <div style="width:100%">
-        <div class="li"><span class="num">01</span><div><h3>Pakai versi PHP yang aman</h3><p style="margin-top:6px">Minimal versi 8.2.36, 8.3.37, 8.4.28, atau 8.5.13.</p></div></div>
-        <div class="li"><span class="num">02</span><div><h3>Tutup celah tambahan</h3><p style="margin-top:6px">Matikan tampilan error sistem dan fitur upload yang nggak dipakai.</p></div></div>
-      </div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Langkah 1 · Web PHP &amp; WordPress</div><h2>Update versi PHP di hosting hari ini.</h2></div>
+      <div class="vis" style="align-items:center"><div class="card panel">
+        <div class="hd">Pengaturan hosting · Versi PHP</div>
+        <div class="r"><div>Pakai versi PHP yang aman<small>Minimal 8.2.36, 8.3.37, 8.4.28, atau 8.5.13</small></div><span class="chip green">Update</span></div>
+        <div class="r"><div>Tampilan error sistem<small>Jangan tampil ke pengunjung</small></div><span class="chip red">Matikan</span></div>
+        <div class="r"><div>Fitur upload file yang nggak dipakai<small>Biar nggak jadi jalan masuk</small></div><span class="chip red">Matikan</span></div>
+      </div></div>
     </div>
     <footer class="ftr"><span class="n">05 / 07</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 6 · SOLUSI 2: WEB AI AGENT -->
-<section class="slide">
+<section class="slide ">
   <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <img class="spot-art" src="../../../assets/illustrations/shield-code.svg" alt="Ilustrasi audit keamanan kode">
-      <div class="lbl">Langkah 2 · Web buatan AI Agent</div>
-      <h2>Jangan langsung online-kan untuk simpan data.</h2>
-      <div style="width:100%">
-        <div class="li"><span class="num">01</span><div><h3>Cukup statis untuk katalog</h3><p style="margin-top:6px">Kalau cuma daftar produk dan tombol WA, nggak perlu database.</p></div></div>
-        <div class="li"><span class="num">02</span><div><h3>Audit sebelum terima data</h3><p style="margin-top:6px">Begitu ada form pelanggan atau login, wajib dicek orang keamanan.</p></div></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Langkah 2 · Web buatan AI Agent</div><h2>Web AI mau menyimpan data pelanggan? Cek keamanannya dulu sebelum online.</h2></div>
+      <div class="vis" style="align-items:center"><img src="../../../assets/illustrations/shield-code.svg" alt="Ilustrasi audit keamanan kode" style="width:300px"></div>
+      <div class="cmp">
+        <div class="card"><span class="chip green" style="justify-self:start">Cuma katalog</span><h3>Halaman statis cukup</h3><p>Kalau cuma daftar produk dan tombol WA, nggak perlu database.</p></div>
+        <div class="card"><span class="chip red" style="justify-self:start">Form / login</span><h3>Dicek dulu</h3><p>Begitu ada form pelanggan atau login, minta dicek orang yang paham keamanan web.</p></div>
       </div>
     </div>
     <footer class="ftr"><span class="n">06 / 07</span><span>@danovadigitalcom</span></footer>
@@ -122,17 +118,16 @@
 </section>
 
 <!-- 7 · RECAP + CTA -->
-<section class="slide paper">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="story-flow">
-      <div class="lbl">Simpan checklist ini</div>
-      <h2>Bikin pakai AI itu cepat. Menjaganya tetap butuh orang.</h2>
-      <div class="card" style="width:100%;padding:4px 0">
-        <div class="tg"><span class="chk"><svg><use href="#i-check"/></svg></span>Versi PHP hosting sudah paling baru</div>
-        <div class="tg"><span class="chk"><svg><use href="#i-check"/></svg></span>Pesan error sistem tidak tampil di layar</div>
-        <div class="tg"><span class="chk"><svg><use href="#i-check"/></svg></span>Web AI yang simpan data sudah dicek</div>
+<section class="slide blue">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split" style="justify-content:center;gap:40px">
+      <div class="txt"><div class="lbl pill">Simpan checklist ini</div><h2>Bikin pakai AI itu cepat. Menjaganya tetap <span class="mk" style="color:#fff">butuh orang.</span></h2></div>
+      <div class="bigcheck">
+        <div class="r"><div class="b">✓</div><div><h3>Versi PHP di hosting sudah yang terbaru</h3><p>Minimal 8.2.36, 8.3.37, 8.4.28, atau 8.5.13.</p></div></div>
+        <div class="r"><div class="b">✓</div><div><h3>Pesan error sistem nggak tampil ke pengunjung</h3><p>Matikan di pengaturan hosting.</p></div></div>
+        <div class="r"><div class="b">✓</div><div><h3>Web AI yang menyimpan data sudah dicek</h3><p>Terutama yang punya form pelanggan atau login.</p></div></div>
       </div>
-      <span class="btn blue"><svg><use href="#i-share"/></svg>Kirim ke teman yang punya website</span>
+      <span class="btn" style="align-self:flex-start"><svg><use href="#i-share"/></svg>Kirim ke teman yang punya website</span>
     </div>
     <footer class="ftr"><span class="n">07 / 07</span><span>@danovadigitalcom</span></footer>
   </div>
