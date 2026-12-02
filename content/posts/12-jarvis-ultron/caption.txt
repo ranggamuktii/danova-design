@@ -1,0 +1,25 @@
+Dulu kita ngiri sama Tony Stark dan Jarvis-nya. Sekarang Jarvis-nya ada di HP kita, dan sebagian orang malah kepikiran: gimana kalau jadi Ultron?
+
+Di slide ini kami bandingin otak manusia dan otak AI dengan bahasa yang gampang. Intinya AI belajar dengan cara nebak kata berikutnya, berulang-ulang, sampai bisa nulis, nerjemahin, dan ngoding. Soal bisa jadi Ultron atau nggak, para ahli sendiri belum sepakat, makanya riset keselamatan AI ada.
+
+Coba ketik ini ke AI-mu: "Jelasin cara kerja kamu, kayak ke anak SD." Simpan post ini buat nyontek.
+
+#AI #literasidigital #ChatGPT
+
+---
+CATATAN UNTUK USER (jangan ikut diposting)
+- Angka "sekitar 86 miliar sel saraf": Herculano-Houzel 2009 (PubMed 19226510). Ada esai 2025 di jurnal Brain yang mempertanyakan kepastiannya, makanya ditulis "sekitar".
+- Slide 3: ringkasan Ultron dari film Age of Ultron (2015). Mohon dicek sesuai pengetahuanmu sebelum posting.
+- Slide 8: kalimat "Aku lapar, mau makan ___" dan persentasenya buatan kami (contoh ilustrasi), sudah diberi catatan di slide.
+- Slide 10: ahli terbelah (survei 111 ahli AI, arXiv 2502.14870). Tidak ada konsensus tentang peluang lepas kendali. Jangan diubah jadi klaim pasti.
+- ASET FILM (slide 1, 2, 3, 5): cuplikan Marvel Studios yang disediakan user (assets/photos/: tony-stark, jarvis-gold, friday-ai, edith, vision, ultron-closeup, ultron-body). Hak ada pada Disney/Marvel dan pihak terkait. Risiko pemakaian di akun Danova ada pada user. Isi kredit sumber di bawah.
+- Logo AI di slide 4 dan 11 diambil dari paket ikon @lobehub/icons (jsdelivr). Pakai sebagai penanda nama produk.
+
+ALT TEXT: Sebelas slide. Cover: foto Tony Stark (isi deskripsi sesuai foto yang dipakai), judul "Kita pernah ngiri sama Tony Stark". Slide 2: cuplikan film antarmuka holografik Jarvis berwarna emas, contoh percakapan "Jarvis, jadwalku besok apa?", dan tiga cuplikan: kartu memori Friday, antarmuka kacamata EDITH, dan Vision. Slide 3: cuplikan film Ultron mendongak dengan mata merah menyala, penjelasan singkat tentang Ultron. Slide 4: sepuluh logo AI (ChatGPT, Claude, Gemini, Copilot, Grok, DeepSeek, Perplexity, Meta AI, Antigravity, Cursor) mengorbit satu lingkaran asisten AI di tengah. Slide 5: dua panel berdampingan, kiri "Sekarang" dengan antarmuka Jarvis emas, kanan "Nanti?" dengan Ultron bermata merah, dipisah retakan cahaya dan panah biru.
+
+KREDIT FOTO (Unsplash License):
+- Marek Piwnicki (unsplash.com/photos/lZlWiXaxRZc)
+- Krzysztof Kowalik (unsplash.com/photos/KiH2-tdGQRY)
+- FOTO COVER (slide 1): disediakan user, bukan dari Unsplash. Isi kredit sumbernya di sini sebelum posting: ______ (hak foto ada pada pemegang aslinya; risiko pemakaian di akun ada pada user).
+- Slide 2: tiga keterangan tambahan "FRIDAY penerus Jarvis", "EDITH AI di kacamata", "VISION Jarvis yang berevolusi" ditulis dari pengetahuan film umum, mohon dicek sebelum posting (*cek*).
+- Aset jarvis-vs-ultron-ai.jpg sudah ada di folder tetapi belum dipakai di slide mana pun.

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>12 Jarvis atau Ultron</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/editorial.css">
+<!-- Post #12 · Sharing (edukasi AI) · Carousel 11 · KONSEP: "Dari mimpi punya Jarvis, ke ketakutan Ultron, lalu dibuka isinya."
+     Alur: cover foto (hologram) -> kenalan Jarvis & Ultron (ilustrasi sendiri + foto) -> AI sekarang (logo asli) -> takut -> otak manusia vs otak AI
+     -> cara belajar (tebak kata) -> kemampuan -> ahli belum sepakat -> ajakan mencoba.
+     Visual karakter: ilustrasi ORIGINAL (bukan aset Marvel). -->
+<style>
+/* ---- cover: foto penuh + blok judul solid ---- */
+.cvr{position:absolute;left:0;right:0;bottom:92px;background:var(--ink);border-radius:28px;padding:40px 44px 44px;display:grid;gap:22px;box-shadow:var(--sh)}
+.cvr h1{font-size:100px;line-height:1.04;color:#fff;letter-spacing:-.045em}
+.cvr h1 span{color:var(--sky)}
+/* ---- kartu HUD Jarvis ---- */
+.hudcard{background:var(--ink);border-radius:28px;height:256px;display:flex;align-items:center;gap:44px;padding:0 48px;width:100%;box-shadow:var(--sh)}
+.hudcard svg.hud{width:208px;height:208px;flex:none}
+.wave{display:flex;align-items:center;gap:10px;height:120px;flex:1}
+.wave i{display:block;width:12px;border-radius:6px;background:var(--sky)}
+.wave i.w{background:#fff}
+.hudcap{font:500 22px/1.35 'Poppins';color:var(--sky);margin-top:12px}
+/* ---- grid logo AI ---- */
+.logos{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;width:100%}
+.logos .card{display:grid;justify-items:center;gap:12px;padding:26px 8px 20px}
+.logos img{width:68px;height:68px;object-fit:contain;display:block}
+.logos b{font:600 21px/1.2 'Poppins';color:var(--ink)}
+/* ---- Jarvis vs Ultron ---- */
+.vs{display:grid;grid-template-columns:1fr 84px 1fr;align-items:stretch;gap:0;width:100%}
+.vs .arr2{align-self:center}
+.vs .card{padding:26px 22px 26px;display:grid;justify-items:center;align-content:start;gap:14px;text-align:center}
+.vs .tile{width:100%;aspect-ratio:1/.8;border-radius:20px;display:grid;place-items:center;background:var(--ink)}
+.vs .tile.lt{background:var(--soft)}
+.vs .tile svg{width:78%;height:78%}
+.vs h3{font-size:32px;color:var(--ink)}
+.vs .sub{font:500 22px/1.35 'Poppins';color:var(--muted)}
+.vs .arr2{display:grid;justify-items:center;gap:6px;font:600 19px/1.2 'Poppins';color:var(--sky);text-align:center}
+.vs .arr2 svg{width:50px;height:30px;stroke:var(--sky);fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.chip.warn{background:#FDECEC;color:#B42318}
+/* ---- peluang tebak kata ---- */
+.nxt{padding:34px 36px 30px;display:grid;gap:22px;width:100%}
+.nxt .q{font:600 40px/1.25 'Poppins';color:var(--ink)}
+.nxt .q u{display:inline-block;min-width:140px;border-bottom:5px solid var(--blue);text-decoration:none}
+.bar{display:grid;grid-template-columns:120px 1fr 78px;align-items:center;gap:18px;font:500 26px 'Poppins';color:var(--ink)}
+.bar div{height:26px;border-radius:999px;background:var(--soft);overflow:hidden}
+.bar div i{display:block;height:100%;background:var(--blue);border-radius:999px}
+.bar.dim div i{background:#B9C8EE}
+.bar span{text-align:right;font:600 24px 'Poppins';color:var(--muted)}
+.loop{display:grid;grid-template-columns:1fr 36px 1fr 36px 1fr;align-items:center;gap:6px;width:100%}
+.loop .st{background:var(--tint);color:var(--blue);border-radius:16px;padding:16px 12px;text-align:center;font:600 22px/1.25 'Poppins'}
+.loop .ar{font:600 28px 'Poppins';color:var(--blue);text-align:center}
+.note2{font:400 21px/1.4 'Poppins';color:var(--muted)}
+.dark .note2{color:rgba(255,255,255,.7)}
+/* ---- dua kubu ---- */
+.camps{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
+.camps .card{padding:34px 30px 36px;display:grid;gap:16px;align-content:start;min-height:330px}
+.camps .ic{width:76px;height:76px;border-radius:20px} .camps .ic svg{width:40px;height:40px}
+.camps h3{font-size:36px;color:var(--ink)}
+.camps p{font-size:28px;line-height:1.42;color:var(--muted)}
+.rs{display:flex;gap:22px;align-items:center;background:rgba(157,184,255,.14);border:1.5px dashed rgba(157,184,255,.55);border-radius:20px;padding:24px 28px;width:100%;margin-top:20px}
+.rs .ic{background:rgba(157,184,255,.2);width:64px;height:64px} .rs .ic svg{stroke:var(--sky);width:34px;height:34px}
+.rs b{display:block;font:600 27px/1.25 'Poppins';color:#fff} .rs span{font:400 22px/1.4 'Poppins';color:rgba(255,255,255,.85)}
+.camps .ic.red{background:#FDECEC} .camps .ic.red svg{stroke:var(--red)}
+/* ---- foto bertema + stiker ---- */
+.stagephoto .tint{position:absolute;inset:0;background:rgba(14,26,51,var(--o,.18))}
+.netcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:640px;padding:24px 28px 20px;display:grid;gap:10px;justify-items:center}
+.netcard svg{width:100%;height:auto;display:block}
+.netcard small{font:500 21px/1.35 'Poppins';color:var(--muted);text-align:center}
+.netcard .lb{display:flex;justify-content:space-between;width:100%;font:600 19px 'Poppins';color:var(--muted);letter-spacing:.03em}
+</style>
+</head><body>
+
+<!-- Simbol ilustrasi karakter (ORIGINAL, flat) -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="hud" viewBox="0 0 400 400" fill="none">
+    <circle cx="200" cy="200" r="186" stroke="#9DB8FF" stroke-width="3" stroke-dasharray="3 14" stroke-linecap="round"/>
+    <circle cx="200" cy="200" r="150" stroke="#9DB8FF" stroke-width="3" opacity=".55"/>
+    <path d="M200 44a156 156 0 0 1 135 78" stroke="#1E5BF6" stroke-width="16" stroke-linecap="round"/>
+    <path d="M62 278A156 156 0 0 1 82 122" stroke="#9DB8FF" stroke-width="16" stroke-linecap="round"/>
+    <path d="M250 352a156 156 0 0 1-70 4" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="200" cy="200" r="104" stroke="#fff" stroke-width="5"/>
+    <path d="M200 112v22M200 266v22M112 200h22M266 200h22" stroke="#9DB8FF" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="200" cy="200" r="58" fill="#1E5BF6"/>
+    <circle cx="200" cy="200" r="22" fill="#fff"/>
+  </symbol>
+  <symbol id="ultron" viewBox="0 0 300 340" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 22 236 54 262 150 240 236 150 318 60 236 38 150 64 54z" fill="#F4F6F9" stroke="#0E1A33" stroke-width="9"/>
+    <path d="M64 54 150 96 236 54" stroke="#0E1A33" stroke-width="7"/>
+    <path d="M150 22v74" stroke="#0E1A33" stroke-width="7"/>
+    <path d="M70 146 130 168 130 190 74 176z" fill="#E5484D" stroke="#0E1A33" stroke-width="6"/>
+    <path d="M230 146 170 168 170 190 226 176z" fill="#E5484D" stroke="#0E1A33" stroke-width="6"/>
+    <path d="M122 232h56M130 252h40M140 272h20" stroke="#0E1A33" stroke-width="8"/>
+    <path d="M38 150 22 176M262 150 278 176" stroke="#0E1A33" stroke-width="8"/>
+  </symbol>
+</svg>
+
+<!-- 1 · COVER -->
+<section class="slide dark ink">
+  <div class="stage"><div data-hdr="D"></div>
+    <!-- Ilustrasi ORIGINAL: penemu di bengkel, layar hologram, setelan baju besi di rak. Tanpa wajah, tanpa merah-emas. -->
+    <svg class="ab" style="left:0;top:150px;width:840px;height:496px" viewBox="40 20 780 410" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- lantai -->
+      <path d="M0 424H840" stroke="#26324D" stroke-width="3"/>
+      <!-- rak setelan -->
+      <ellipse cx="118" cy="424" rx="58" ry="10" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="3"/>
+      <path d="M118 300V418" stroke="#9DB8FF" stroke-width="5"/>
+      <rect x="92" y="106" width="52" height="62" rx="16" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <rect x="100" y="132" width="36" height="9" rx="4" fill="#1E5BF6"/>
+      <path d="M108 168v16h20v-16" stroke="#9DB8FF" stroke-width="4"/>
+      <path d="M74 190h88l-10 84H84z" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <circle cx="118" cy="226" r="15" fill="#1E5BF6" stroke="#fff" stroke-width="4"/>
+      <circle cx="70" cy="200" r="17" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <circle cx="166" cy="200" r="17" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <path d="M62 214 56 270M174 214 180 270" stroke="#9DB8FF" stroke-width="12"/>
+      <path d="M62 214 56 270M174 214 180 270" stroke="#1B2B4D" stroke-width="6"/>
+      <rect x="90" y="274" width="24" height="82" rx="8" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <rect x="122" y="274" width="24" height="82" rx="8" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <!-- meja kerja -->
+      <rect x="350" y="352" width="360" height="18" rx="6" fill="#26324D"/>
+      <path d="M376 370v54M684 370v54" stroke="#26324D" stroke-width="10"/>
+      <!-- laptop terbuka di atas meja -->
+      <path d="M384 352l10-52h86l10 52z" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <path d="M404 318h50M404 332h32" stroke="#9DB8FF" stroke-width="4"/>
+      <!-- penemu (siluet) -->
+      <circle cx="270" cy="168" r="27" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <path d="M238 214h64l8 118h-80z" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <path d="M244 214c2 12 52 12 54 0" stroke="#9DB8FF" stroke-width="4"/>
+      <rect x="234" y="330" width="26" height="94" rx="8" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <rect x="278" y="330" width="26" height="94" rx="8" fill="#1B2B4D" stroke="#9DB8FF" stroke-width="4"/>
+      <path d="M236 228 218 306" stroke="#9DB8FF" stroke-width="26"/><path d="M236 228 218 306" stroke="#1B2B4D" stroke-width="18"/>
+      <path d="M304 228 372 176" stroke="#9DB8FF" stroke-width="26"/><path d="M304 228 372 176" stroke="#1B2B4D" stroke-width="18"/>
+      <circle cx="378" cy="171" r="12" fill="#9DB8FF"/>
+      <!-- garis dari tangan ke hologram -->
+      <path d="M392 160 440 130" stroke="#9DB8FF" stroke-width="3" stroke-dasharray="4 9"/>
+      <!-- hologram A: grafik -->
+      <rect x="436" y="52" width="210" height="140" rx="16" fill="#9DB8FF" fill-opacity=".1" stroke="#9DB8FF" stroke-width="3"/>
+      <path d="M456 164l36-34 30 18 40-48 40 24" stroke="#fff" stroke-width="5"/>
+      <path d="M456 100h70M456 118h44" stroke="#9DB8FF" stroke-width="5"/>
+      <!-- hologram B: lingkaran Jarvis -->
+      <rect x="640" y="30" width="170" height="170" rx="16" fill="#9DB8FF" fill-opacity=".1" stroke="#9DB8FF" stroke-width="3"/>
+      <use href="#hud" x="652" y="42" width="146" height="146"/>
+      <!-- hologram C: daftar -->
+      <rect x="500" y="228" width="250" height="104" rx="16" fill="#9DB8FF" fill-opacity=".1" stroke="#9DB8FF" stroke-width="3"/>
+      <circle cx="530" cy="258" r="7" fill="#1E5BF6"/><path d="M552 258h150" stroke="#fff" stroke-width="5"/>
+      <circle cx="530" cy="284" r="7" fill="#9DB8FF"/><path d="M552 284h110" stroke="#9DB8FF" stroke-width="5"/>
+      <circle cx="530" cy="310" r="7" fill="#9DB8FF"/><path d="M552 310h130" stroke="#9DB8FF" stroke-width="5"/>
+    </svg>
+    <div class="ab" style="left:0;right:0;bottom:92px;display:grid;gap:22px">
+      <div class="lbl pill">Buat yang penasaran sama AI</div>
+      <h1 style="font-size:100px;line-height:1.04;color:#fff;letter-spacing:-.045em">Kita pernah ngiri sama <span style="color:var(--sky)">Tony Stark.</span></h1>
+    </div>
+    <footer class="ftr"><span class="n">01 / 11</span><span>Geser →</span></footer>
+  </div>
+</section>
+
+<!-- 2 · JARVIS -->
+<section class="slide paper">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Kenalan dulu · Asisten AI Tony Stark</div><h1 style="font-size:120px">Jarvis</h1>
+        <p>Ngatur rumah, jalanin baju besinya, jawab apa aja. Tinggal ngomong. Dulu kita pengen punya.</p></div>
+      <div class="vis" style="flex-direction:column;align-items:stretch;justify-content:flex-start;gap:22px">
+        <div class="hudcard">
+          <svg class="hud"><use href="#hud"/></svg>
+          <div><div class="wave" id="wave"></div><div class="hudcap">Mendengarkan perintah…</div></div>
+        </div>
+        <div class="ai-thread" style="gap:16px">
+          <figure class="ai-message ai-prompt" style="padding:16px 26px;border-radius:24px 24px 6px 24px"><figcaption>Kamu</figcaption><blockquote style="font-size:30px">Jarvis, jadwalku besok apa?</blockquote></figure>
+          <figure class="ai-message ai-response" style="padding:16px 26px"><figcaption>Jarvis <span class="chip" style="font-size:17px;padding:4px 12px">Contoh</span></figcaption><blockquote style="font-size:30px">Rapat jam 9. Dua pesan belum dibalas.</blockquote></figure>
+        </div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">02 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 3 · ULTRON -->
+<section class="slide dark ink">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Satunya lagi · AI yang berbalik</div><h1 style="font-size:120px">Ultron</h1>
+        <p>AI buatan Tony Stark juga, dibikin buat melindungi bumi. Lalu dia menyimpulkan manusialah ancamannya, dan mau memusnahkan manusia.</p></div>
+      <div class="vis">
+        <div class="stagephoto"><img src="../../../assets/photos/unsplash/p9LR8AtfaZM.jpg" alt="Kepala robot dengan lambang segitiga merah menyala" style="object-position:50% 38%"></div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">03 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 4 · SEKARANG -->
+<section class="slide paper">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Sekarang</div><h2>Jarvis-nya udah kejadian. Dan bukan cuma satu.</h2>
+        <p>Ada yang nulis, ngoding, bikin gambar, musik, sampai video.</p></div>
+      <div class="vis" style="align-items:center">
+        <svg id="orbit" viewBox="0 0 840 486" width="840" height="486" fill="none"></svg>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">04 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 5 · TAKUT -->
+<section class="slide dark ink">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Tapi ada yang bikin kepikiran</div><h2 style="font-size:54px">Sekarang mereka jadi Jarvis. Gimana kalau beberapa tahun lagi berubah jadi <span class="hl">Ultron?</span></h2></div>
+      <div class="vis" style="align-items:center">
+        <svg viewBox="0 0 840 500" width="840" height="500" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="0" y="0" width="410" height="500" rx="28" fill="#16264A"/>
+          <rect x="430" y="0" width="410" height="500" rx="28" fill="#16264A" stroke="#E5484D" stroke-width="3" stroke-dasharray="10 10"/>
+          <text x="205" y="58" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="24" letter-spacing="3" fill="#9DB8FF">SEKARANG</text>
+          <text x="635" y="58" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="24" letter-spacing="3" fill="#F28B8F">NANTI?</text>
+          <use href="#hud" x="70" y="92" width="270" height="270"/>
+          <use href="#ultron" x="505" y="84" width="260" height="295"/>
+          <text x="205" y="430" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="30" fill="#fff">Membantu kerjaan kita</text>
+          <text x="635" y="430" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="30" fill="#fff">Nanti jadi Ultron?</text>
+          <text x="205" y="470" text-anchor="middle" font-family="Poppins" font-weight="400" font-size="22" fill="#9DB8FF">Kenyataan hari ini</text>
+          <text x="635" y="470" text-anchor="middle" font-family="Poppins" font-weight="400" font-size="22" fill="#F28B8F">Skenario film</text>
+          <circle cx="420" cy="250" r="30" fill="#1E5BF6" stroke="#0E1A33" stroke-width="6"/>
+          <path d="M406 250h26M422 240l10 10-10 10" stroke="#fff" stroke-width="4"/>
+        </svg>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">05 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 6 · OTAK MANUSIA -->
+<section class="slide">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Coba bandingin dulu otaknya</div><h2>Otak manusia: sekitar 86 miliar sel saraf yang saling terhubung.</h2>
+        <p>Dari situ kita bisa mikir, mimpi, dan ngerti lelucon.</p></div>
+      <div class="vis">
+        <div class="stagephoto"><img src="../../../assets/photos/unsplash/lZlWiXaxRZc.jpg" alt="Model anatomi kepala dengan otak terlihat" style="object-position:50% 14%">
+          <div class="tint" style="--o:.4"></div>
+          <div class="card netcard"><div class="lb"><span>OTAK MANUSIA</span><span>1 TITIK = 1 MILIAR SEL SARAF</span></div><svg id="dots" viewBox="0 0 560 108"></svg><div style="font:700 60px/1 'Poppins';letter-spacing:-.03em;color:var(--ink)">≈ 86 miliar <span style="font:500 28px 'Poppins';letter-spacing:0;color:var(--muted)">neuron</span></div></div>
+        </div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">06 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 7 · OTAK AI -->
+<section class="slide paper">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Sekarang otak AI</div><h2>Bukan daging. Tapi dibuat meniru cara kerja saraf.</h2>
+        <p>Lapisan demi lapisan unit hitung kecil yang saling terhubung. Kuat lemah sambungannya berupa angka.</p></div>
+      <div class="vis">
+        <div class="stagephoto"><img src="../../../assets/photos/unsplash/KiH2-tdGQRY.jpg" alt="Dinding server dengan titik cahaya biru" style="object-position:50% 40%"><div class="tint" style="--o:.35"></div>
+          <div class="card netcard"><div class="lb"><span>MASUK</span><span>LAPISAN</span><span>JAWABAN</span></div><svg id="net" viewBox="0 0 560 250"></svg><small>Tiap garis punya angka: kuat atau lemahnya sambungan.</small></div>
+        </div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">07 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 8 · CARA BELAJAR -->
+<section class="slide">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Dia nggak diajarin tata bahasa satu-satu</div><h2>Tugasnya cuma satu: nebak kata berikutnya.</h2>
+        <p>Salah tebak, disetel lagi. Diulang terus.</p></div>
+      <div class="vis" style="flex-direction:column;align-items:stretch;justify-content:flex-start;gap:20px">
+        <div class="card nxt">
+          <div class="q">“Aku lapar, mau makan <u></u>”</div>
+          <div class="bar"><b style="font-weight:600">nasi</b><div><i style="width:62%"></i></div><span>62%</span></div>
+          <div class="bar dim"><b style="font-weight:600">mie</b><div><i style="width:21%"></i></div><span>21%</span></div>
+          <div class="bar dim"><b style="font-weight:600">roti</b><div><i style="width:9%"></i></div><span>9%</span></div>
+          <div class="bar dim"><b style="font-weight:600">sate</b><div><i style="width:5%"></i></div><span>5%</span></div>
+          <div class="note2">Contoh ilustrasi. Angkanya buatan kami, bukan hasil asli.</div>
+        </div>
+        <div class="loop"><div class="st">Tebak kata</div><div class="ar">→</div><div class="st">Salah? Setel ulang</div><div class="ar">→</div><div class="st">Ulangi</div></div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">08 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 9 · HASILNYA -->
+<section class="slide paper">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Hasilnya</div><h2>Dari latihan sesimpel itu, dia jadi bisa banyak hal.</h2>
+        <p>Itu sebabnya terasa kayak Jarvis.</p></div>
+      <div class="vis">
+        <svg id="hub" viewBox="0 0 840 520" width="840" height="520" fill="none" stroke-linecap="round" stroke-linejoin="round"></svg>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">09 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 10 · AHLI BELUM SEPAKAT -->
+<section class="slide dark ink">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Jadi, bisa jadi Ultron?</div><h2>Para ahli sendiri <span class="hl">belum sepakat.</span></h2>
+        <p>Makanya risetnya ada.</p></div>
+      <div class="vis" style="flex-direction:column;align-items:center;justify-content:center">
+        <svg viewBox="0 0 840 430" width="840" height="430" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <!-- tiang + dasar -->
+          <path d="M420 130V420" stroke="#9DB8FF" stroke-width="8"/>
+          <rect x="350" y="412" width="140" height="16" rx="8" fill="#9DB8FF"/>
+          <!-- lengan timbangan (seimbang) -->
+          <path d="M180 120H660" stroke="#9DB8FF" stroke-width="9"/>
+          <path d="M180 120 60 222M180 120 300 222M660 120 540 222M660 120 780 222" stroke="#9DB8FF" stroke-width="3"/>
+          <circle cx="420" cy="120" r="32" fill="#1E5BF6" stroke="#0E1A33" stroke-width="6"/>
+          <text x="420" y="132" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="34" fill="#fff">?</text>
+          <!-- kubu 1 -->
+          <rect x="10" y="222" width="340" height="198" rx="22" fill="#fff"/>
+          <rect x="34" y="244" width="56" height="56" rx="16" fill="#EAF0FF"/>
+          <svg x="44" y="254" width="36" height="36" viewBox="0 0 40 40" stroke="#1E5BF6" stroke-width="3"><use href="#i-tool"/></svg>
+          <text x="108" y="282" font-family="Poppins" font-weight="600" font-size="32" fill="#0E1A33">Kubu 1</text>
+          <text x="34" y="338" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">AI tetap alat.</text>
+          <text x="34" y="368" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">Kita yang pegang</text>
+          <text x="34" y="398" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">kendali.</text>
+          <!-- kubu 2 -->
+          <rect x="490" y="222" width="340" height="198" rx="22" fill="#fff"/>
+          <rect x="514" y="244" width="56" height="56" rx="16" fill="#FDECEC"/>
+          <svg x="524" y="254" width="36" height="36" viewBox="0 0 40 40" stroke="#E5484D" stroke-width="3"><path d="M20 6 36 34H4z"/><path d="M20 16v8M20 29v1"/></svg>
+          <text x="588" y="282" font-family="Poppins" font-weight="600" font-size="32" fill="#0E1A33">Kubu 2</text>
+          <text x="514" y="338" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">AI makin canggih,</text>
+          <text x="514" y="368" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">tujuannya bisa nggak</text>
+          <text x="514" y="398" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">sejalan dengan kita.</text>
+        </svg>
+        <div class="rs"><div class="ic"><svg viewBox="0 0 40 40"><use href="#i-shield"/></svg></div><div><b>Riset keselamatan AI</b><span>Tugasnya memastikan AI tetap mengikuti tujuan manusia.</span></div></div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">10 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 11 · COBA SEKARANG -->
+<section class="slide blue">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split" style="justify-content:center;gap:44px">
+      <div class="txt"><div class="lbl pill">Coba sekarang</div><h2>Tanya AI-mu satu hal ini.</h2></div>
+      <div class="ai-thread">
+        <figure class="ai-message ai-prompt" style="border-radius:24px 24px 6px 24px"><figcaption>Kamu</figcaption><blockquote>Jelasin cara kerja kamu, kayak ke anak SD.</blockquote></figure>
+        <figure class="ai-message ai-response" style="border-radius:24px 24px 24px 6px"><figcaption>AI-mu <span class="chip" style="font-size:17px;padding:4px 12px">Contoh jawaban</span></figcaption><blockquote style="font-size:28px">Bayangin aku udah baca jutaan halaman buku, lalu belajar nebak kata berikutnya. Dari situ aku bisa jawab pertanyaanmu.</blockquote></figure>
+      </div>
+      <div class="row" style="gap:16px;flex-wrap:wrap">
+        <span class="chip" style="background:#fff"><img src="../../../assets/logo/platforms/chatgpt.svg" alt="" style="width:26px"> ChatGPT</span>
+        <span class="chip" style="background:#fff"><img src="../../../assets/logo/platforms/claude-color.svg" alt="" style="width:26px"> Claude</span>
+        <span class="chip" style="background:#fff"><img src="../../../assets/logo/platforms/gemini-color.svg" alt="" style="width:26px"> Gemini</span>
+      </div>
+      <span class="btn" style="align-self:flex-start"><svg><use href="#i-save"/></svg>Simpan post ini buat nyontek</span>
+    </div>
+    <footer class="ftr"><span class="n">11 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<script src="../../../assets/js/slides.js"></script>
+<script>
+/* gelombang suara (slide 2) */
+(function(){var w=document.getElementById('wave');if(!w)return;
+  var h=[28,56,92,44,110,70,36,98,62,24,84,48,104,66,32,76,52,20];
+  h.forEach(function(v,i){var b=document.createElement('i');b.style.height=v+'px';if(i%4==0)b.className='w';w.appendChild(b);});})();
+/* diagram jaringan saraf tiruan (slide 7) */
+(function(){var s=document.getElementById('net');if(!s)return;
+  var L=[3,5,5,2],X=[40,200,360,520],ns='http://www.w3.org/2000/svg',pts=[];
+  L.forEach(function(n,i){var col=[];for(var j=0;j<n;j++){col.push([X[i],125+(j-(n-1)/2)*42]);}pts.push(col);});
+  var g='';
+  for(var i=0;i<L.length-1;i++){pts[i].forEach(function(a,ai){pts[i+1].forEach(function(b,bi){
+    var strong=((ai*3+bi*5+i)%4==0);
+    g+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+(strong?'#1E5BF6':'#C9D2E3')+'" stroke-width="'+(strong?3:1.6)+'"/>';});});}
+  pts.forEach(function(col,i){col.forEach(function(p){
+    g+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="11" fill="'+(i==0?'#EAF0FF':(i==L.length-1?'#1E5BF6':'#fff'))+'" stroke="#1E5BF6" stroke-width="3"/>';});});
+  s.innerHTML=g;})();
+
+/* orbit logo AI (slide 4) */
+(function(){var s=document.getElementById('orbit');if(!s)return;
+  var P='../../../assets/logo/platforms/',cx=420,cy=226,RX=336,RY=186;
+  var L=[['ChatGPT','chatgpt.svg'],['Claude','claude-color.svg'],['Gemini','gemini-color.svg'],['Copilot','copilot-color.svg'],['Grok','grok.svg'],['DeepSeek','deepseek-color.svg'],['Perplexity','perplexity-color.svg'],['Meta AI','meta-color.svg'],['Antigravity','antigravity-color.svg'],['Cursor','cursor.svg']];
+  var g='<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+RX+'" ry="'+RY+'" stroke="#C9D2E3" stroke-width="2.5" stroke-dasharray="4 10"/>';
+  g+='<circle cx="'+cx+'" cy="'+cy+'" r="84" fill="#0E1A33"/><use href="#hud" x="'+(cx-68)+'" y="'+(cy-68)+'" width="136" height="136"/>';
+  L.forEach(function(it,i){var a=(-90+i*36)*Math.PI/180,x=cx+RX*Math.cos(a),y=cy+RY*Math.sin(a);
+    g+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="38" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>'
+     +'<image href="'+P+it[1]+'" x="'+(x-22).toFixed(1)+'" y="'+(y-22).toFixed(1)+'" width="44" height="44"/>'
+     +'<text x="'+x.toFixed(1)+'" y="'+(y+62).toFixed(1)+'" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="21" fill="#0E1A33">'+it[0]+'</text>';});
+  s.innerHTML=g;})();
+
+/* 86 titik = 86 miliar sel saraf (slide 6) */
+(function(){var s=document.getElementById('dots');if(!s)return;
+  var g='',n=0,cols=22,rows=4,dx=560/cols;
+  for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){if(n>=86)break;n++;
+    g+='<circle cx="'+(c*dx+dx/2).toFixed(1)+'" cy="'+(r*26+14)+'" r="9.5" fill="#1E5BF6"/>';}
+  s.innerHTML=g;})();
+
+/* hub kemampuan AI (slide 9) */
+(function(){var s=document.getElementById('hub');if(!s)return;
+  var I={pen:'M4 20l4-1 10-10-3-3L5 16zM14 6l3 3',tr:'M3 6h10M8 4v2M5 6c1 4 4 7 7 8M11 6c-1 4-4 7-7 8M14 20l4-10 4 10M15.5 17h5',code:'M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14',book:'M3 5h8v14H3zM13 5h8v14h-8z',img:'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M9 9.5h.01',mus:'M9 18V6l10-2v12M9 18a3 3 0 1 1-3-3 3 3 0 0 1 3 3zM19 16a3 3 0 1 1-3-3 3 3 0 0 1 3 3z'};
+  var N=[['Nulis','caption dan surat','pen',0,0],['Nerjemahin','Indo ke Inggris','tr',0,1],['Ngoding','cari kode error','code',0,2],
+         ['Jelasin PR','soal yang rumit','book',1,0],['Bikin gambar','dari satu kalimat','img',1,1],['Bikin musik','lagu dari ide','mus',1,2]];
+  var cx=420,cy=260,ys=[70,260,450],g='';
+  N.forEach(function(n){var y=ys[n[4]],ex=n[3]?550:290;
+    g+='<path d="M'+cx+' '+cy+'L'+ex+' '+y+'" stroke="#B9C8EE" stroke-width="3"/>';});
+  g+='<circle cx="'+cx+'" cy="'+cy+'" r="84" fill="#0E1A33"/><use href="#hud" x="'+(cx-68)+'" y="'+(cy-68)+'" width="136" height="136"/>';
+  N.forEach(function(n){var x=n[3]?550:0,y=ys[n[4]];
+    g+='<rect x="'+x+'" y="'+(y-46)+'" width="290" height="92" rx="22" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>'
+     +'<rect x="'+(x+16)+'" y="'+(y-27)+'" width="54" height="54" rx="15" fill="#EAF0FF"/>'
+     +'<g transform="translate('+(x+29)+','+(y-14)+') scale(1.1)" stroke="#1E5BF6" stroke-width="2.3" fill="none">'+'<path d="'+I[n[2]]+'"/></g>'
+     +'<text x="'+(x+84)+'" y="'+(y-4)+'" font-family="Poppins" font-weight="600" font-size="25" fill="#0E1A33">'+n[0]+'</text>'
+     +'<text x="'+(x+84)+'" y="'+(y+24)+'" font-family="Poppins" font-weight="400" font-size="19" fill="#4A5672">'+n[1]+'</text>';});
+  s.innerHTML=g;})();
+</script>
+</body></html>

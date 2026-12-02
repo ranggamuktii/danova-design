@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>12 Jarvis atau Ultron (sinematik)</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/editorial.css">
+<!-- Post #12 · versi SINEMATIK (v2). Atas permintaan user, aturan "tanpa glow" di CLAUDE.md 2.1 sengaja dilonggarkan untuk post ini.
+     Konsep: bioskop gelap. Cahaya biru-cyan = Jarvis/AI sekarang, merah = Ultron. Poppins tetap, safe area tetap, ilustrasi original.
+     Versi rapi sebelumnya: slides-v1-rapi.html -->
+<style>
+:root{--cy:#6FE7FF;--bl:#3D7BFF;--rd:#FF3B4A}
+.lux{color:#fff}
+.lux .lbl.pill{background:rgba(111,231,255,.10);color:#9FEFFF;border:1px solid rgba(111,231,255,.35);box-shadow:0 0 24px -6px rgba(61,123,255,.6)}
+.lux h1,.lux h2{text-shadow:0 0 42px rgba(61,123,255,.55)}
+.lux .hl{color:#9FEFFF}
+.lux1{background:radial-gradient(900px 700px at 62% 36%,rgba(47,107,255,.42),transparent 62%),radial-gradient(700px 500px at 20% 90%,rgba(111,231,255,.10),transparent 70%),#050A18}
+.lux2{background:radial-gradient(760px 640px at 24% 56%,rgba(47,107,255,.40),transparent 64%),#050A18}
+.lux3{background:radial-gradient(800px 620px at 50% 70%,rgba(255,59,74,.26),transparent 66%),#070812}
+.lux4{background:radial-gradient(820px 700px at 50% 66%,rgba(47,107,255,.36),transparent 66%),#050A18}
+.lux5{background:radial-gradient(520px 560px at 22% 70%,rgba(47,107,255,.40),transparent 70%),radial-gradient(520px 560px at 78% 70%,rgba(255,59,74,.30),transparent 70%),#050813}
+.lux6{background:radial-gradient(800px 640px at 50% 72%,rgba(111,231,255,.20),transparent 66%),#050A18}
+.lux7{background:radial-gradient(800px 640px at 50% 72%,rgba(47,107,255,.36),transparent 66%),#050A18}
+.lux8{background:radial-gradient(760px 600px at 50% 62%,rgba(99,80,255,.34),transparent 66%),#050A18}
+.lux9{background:radial-gradient(820px 720px at 50% 62%,rgba(47,107,255,.40),transparent 66%),#050A18}
+.lux10{background:radial-gradient(520px 900px at 50% 0%,rgba(190,214,255,.28),transparent 70%),radial-gradient(700px 500px at 50% 85%,rgba(47,107,255,.22),transparent 70%),#050A18}
+.lux11{background:radial-gradient(760px 760px at 50% 38%,#3D7BFF 0%,#1B4BD6 42%,#0A1A55 100%)}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.035));border:1px solid rgba(143,233,255,.30);border-radius:26px;
+  box-shadow:0 0 46px -12px rgba(61,123,255,.6),inset 0 1px 0 rgba(255,255,255,.14)}
+.sceneSvg{display:block;overflow:visible}
+.cvrT{position:absolute;left:0;right:0;bottom:92px;display:grid;gap:22px}
+.cvrT h1{font-size:98px;line-height:1.03;letter-spacing:-.045em;color:#fff}
+.cvrT h1 span{color:#9FEFFF}
+.chatc{display:grid;gap:16px;align-content:center}
+.chatc .m{padding:18px 24px 20px;display:grid;gap:6px}
+.chatc .m b{font:600 22px 'Poppins';color:#9FEFFF;display:flex;align-items:center;gap:10px}
+.chatc .m p{font:400 28px/1.35 'Poppins';color:#fff}
+.chatc .m.me{background:linear-gradient(180deg,rgba(61,123,255,.42),rgba(61,123,255,.18));margin-left:34px}
+.tag{font:500 16px 'Poppins';padding:3px 12px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;letter-spacing:0}
+.pf{position:relative;border-radius:30px;overflow:hidden;width:100%;height:100%}
+.pf>img{width:100%;height:100%;object-fit:cover;display:block}
+.pf .ov{position:absolute;inset:0}
+.pf.cy{box-shadow:0 0 80px -14px rgba(61,123,255,.75);border:1px solid rgba(143,233,255,.4)}
+.pf.rd{box-shadow:0 0 90px -10px rgba(255,59,74,.65);border:1px solid rgba(255,59,74,.5)}
+.netcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:660px;padding:24px 28px 20px;display:grid;gap:10px;justify-items:center;
+  background:linear-gradient(180deg,rgba(6,14,36,.82),rgba(6,14,36,.66));backdrop-filter:blur(6px)}
+.netcard svg{width:100%;height:auto;display:block}
+.netcard small{font:500 21px/1.35 'Poppins';color:rgba(255,255,255,.8);text-align:center}
+.netcard .lb{display:flex;justify-content:space-between;width:100%;font:600 19px 'Poppins';color:#9FEFFF;letter-spacing:.06em}
+.nxt{padding:34px 36px 30px;display:grid;gap:20px;width:100%}
+.nxt .q{font:600 40px/1.25 'Poppins';color:#fff}
+.nxt .q u{display:inline-block;min-width:140px;border-bottom:5px solid var(--cy);text-decoration:none;box-shadow:0 8px 20px -8px var(--cy)}
+.bar{display:grid;grid-template-columns:120px 1fr 78px;align-items:center;gap:18px;font:600 26px 'Poppins';color:#fff}
+.bar div{height:26px;border-radius:999px;background:rgba(255,255,255,.10);overflow:hidden}
+.bar div i{display:block;height:100%;background:linear-gradient(90deg,#3D7BFF,#6FE7FF);border-radius:999px;box-shadow:0 0 20px rgba(111,231,255,.8)}
+.bar.dim div i{background:linear-gradient(90deg,#3A4F8C,#5C78C0);box-shadow:none}
+.bar span{text-align:right;font:600 24px 'Poppins';color:#9FEFFF}
+.bar.dim span{color:rgba(255,255,255,.55)}
+.note2{font:400 21px/1.4 'Poppins';color:rgba(255,255,255,.65)}
+.loop{display:grid;grid-template-columns:1fr 36px 1fr 36px 1fr;align-items:center;gap:6px;width:100%}
+.loop .st{border-radius:16px;padding:16px 12px;text-align:center;font:600 22px/1.25 'Poppins';color:#fff;background:rgba(61,123,255,.22);border:1px solid rgba(143,233,255,.4);box-shadow:0 0 24px -8px rgba(61,123,255,.8)}
+.loop .ar{font:600 28px 'Poppins';color:#9FEFFF;text-align:center}
+.rs{display:flex;gap:22px;align-items:center;border-radius:20px;padding:16px 28px;width:100%;margin-top:8px}
+.rs .ic2{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;background:rgba(111,231,255,.14);border:1px solid rgba(111,231,255,.4);flex:none}
+.rs .ic2 svg{width:34px;height:34px;stroke:#9FEFFF;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rs b{display:block;font:600 27px/1.25 'Poppins';color:#fff} .rs span{font:400 22px/1.4 'Poppins';color:rgba(255,255,255,.85)}
+.chip2{display:inline-flex;align-items:center;gap:8px;font:500 22px 'Poppins';padding:9px 18px;border-radius:999px;background:rgba(255,255,255,.95);color:#0E1A33}
+.btn2{display:inline-flex;align-items:center;gap:14px;background:#fff;color:#0E1A33;font:600 26px 'Poppins';padding:20px 34px;border-radius:999px;box-shadow:0 0 50px 4px rgba(255,255,255,.45)}
+.btn2 svg{width:26px;height:26px;stroke:#1E5BF6;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+/* ===== SLIDE TERANG (selang-seling dengan yang gelap, sesuai identitas Danova) ===== */
+.slide.lt{background:radial-gradient(760px 560px at 86% 18%,rgba(61,123,255,.10),transparent 62%),radial-gradient(640px 480px at 6% 96%,rgba(111,231,255,.10),transparent 66%),#F5F6F8;color:#0E1A33}
+.lt h1,.lt h2{color:#0E1A33;text-shadow:none}
+.lt p{color:#4A5672}
+.lt .lbl.pill{background:#EAF0FF;color:#1E5BF6;border:none;box-shadow:none}
+.lt .hl{color:#1E5BF6}
+.lt .glass{background:#fff;border:1px solid #E3E7EE;box-shadow:0 6px 18px -8px rgba(14,26,51,.22)}
+.hudbox{background:radial-gradient(circle at 50% 50%,rgba(61,123,255,.55),transparent 62%),#0A1230;border-radius:28px;box-shadow:0 6px 18px -8px rgba(14,26,51,.35);display:grid;place-items:center}
+.lt .chatc .m.me{background:#EAF0FF;border-color:#C9D8FF}
+.lt .chatc .m b{color:#1E5BF6} .lt .chatc .m p{color:#0E1A33}
+.lt .tag{background:#F4F6F9;color:#4A5672}
+.lt .pf.cy{box-shadow:0 6px 18px -8px rgba(14,26,51,.3);border:1px solid #E3E7EE}
+.lt .netcard{background:rgba(255,255,255,.94);backdrop-filter:none}
+.lt .netcard .lb{color:#1E5BF6}
+.lt .nxt .q{color:#0E1A33} .lt .nxt .q u{border-bottom-color:#1E5BF6;box-shadow:none}
+.lt .bar{color:#0E1A33} .lt .bar div{background:#EEF1F6}
+.lt .bar div i{background:linear-gradient(90deg,#1E5BF6,#5B8CFF);box-shadow:none}
+.lt .bar.dim div i{background:#B9C8EE}
+.lt .bar span{color:#1E5BF6} .lt .bar.dim span{color:#6B7690}
+.lt .note2{color:#6B7690}
+.lt .loop .st{background:#EAF0FF;color:#1E5BF6;border:none;box-shadow:none}
+.lt .loop .ar{color:#1E5BF6}
+.lt .rs b{color:#0E1A33} .lt .rs span{color:#4A5672}
+.lt .rs .ic2{background:#EAF0FF;border:none} .lt .rs .ic2 svg{stroke:#1E5BF6}
+.tl3{position:relative;height:118px;border-radius:20px;overflow:hidden;box-shadow:0 6px 18px -8px rgba(14,26,51,.35)}
+.tl3 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tl3 i{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,24,0) 28%,rgba(5,10,24,.9))}
+.tl3 b{position:absolute;left:14px;bottom:34px;font:600 22px 'Poppins';color:#fff;letter-spacing:.05em}
+.tl3 small{position:absolute;left:14px;bottom:12px;font:400 19px 'Poppins';color:#C9D6F5}
+.vs2{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%;height:500px}
+.pnl{position:relative;border-radius:28px;overflow:hidden}
+.pnl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pnl .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,24,.45) 0%,rgba(5,10,24,0) 28%,rgba(5,10,24,.55) 60%,rgba(5,10,24,.95) 100%)}
+.pnl.cyp{border:2px solid rgba(111,231,255,.7);box-shadow:0 0 60px -14px rgba(61,123,255,.9)}
+.pnl.rdp{border:2px dashed rgba(255,59,74,.85);box-shadow:0 0 60px -14px rgba(255,59,74,.9)}
+.pnl .tg2{position:absolute;left:24px;top:22px;font:600 24px 'Poppins';letter-spacing:.14em}
+.pnl .cap{position:absolute;left:22px;right:22px;bottom:20px;display:grid;gap:4px}
+.pnl .cap b{font:600 30px/1.2 'Poppins';color:#fff} .pnl .cap small{font:400 22px 'Poppins'}
+.vs2 .crk{position:absolute;left:50%;top:-10px;transform:translateX(-50%);overflow:visible}
+.vs2 .arw{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+</style>
+</head><body>
+
+<!-- ===== DEFS GLOBAL: filter cahaya, gradien, simbol ===== -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <filter id="glowS" filterUnits="userSpaceOnUse" x="-400" y="-400" width="1800" height="1800"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-400" y="-400" width="1800" height="1800"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowL" filterUnits="userSpaceOnUse" x="-400" y="-400" width="1800" height="1800"><feGaussianBlur stdDeviation="20" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="gOrb"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#8FE9FF"/><stop offset="1" stop-color="#2F6BFF"/></radialGradient>
+    <radialGradient id="gBack"><stop offset="0" stop-color="#3D7BFF" stop-opacity=".65"/><stop offset="1" stop-color="#3D7BFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gFloor"><stop offset="0" stop-color="#6FE7FF" stop-opacity=".42"/><stop offset="1" stop-color="#6FE7FF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gHolo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FE7FF" stop-opacity=".30"/><stop offset="1" stop-color="#3D7BFF" stop-opacity=".06"/></linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A4570"/><stop offset=".5" stop-color="#1A2342"/><stop offset="1" stop-color="#0A1022"/></linearGradient>
+    <linearGradient id="gSuit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B1430"/><stop offset=".7" stop-color="#16244A"/><stop offset="1" stop-color="#2A4A8A"/></linearGradient>
+    <linearGradient id="gBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FEFFF" stop-opacity=".42"/><stop offset="1" stop-color="#9FEFFF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gSpot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE0FF" stop-opacity=".42"/><stop offset="1" stop-color="#CFE0FF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gCrack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FE7FF"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#FF3B4A"/></linearGradient>
+    <symbol id="hud" viewBox="0 0 400 400" fill="none" stroke-linecap="round">
+      <circle cx="200" cy="200" r="192" stroke="#6FE7FF" stroke-opacity=".5" stroke-width="2.5" stroke-dasharray="2 11"/>
+      <circle cx="200" cy="200" r="160" stroke="#3D7BFF" stroke-opacity=".75" stroke-width="3"/>
+      <g id="hudTicks" stroke="#6FE7FF" stroke-opacity=".7" stroke-width="3"></g>
+      <g filter="url(#glowS)">
+        <path d="M200 40a160 160 0 0 1 139 80" stroke="#6FE7FF" stroke-width="14"/>
+        <path d="M60 280A160 160 0 0 1 80 120" stroke="#3D7BFF" stroke-width="14"/>
+        <path d="M250 358a160 160 0 0 1-72 3" stroke="#fff" stroke-width="14"/>
+        <circle cx="200" cy="200" r="112" stroke="#fff" stroke-width="5"/>
+      </g>
+      <path d="M200 100v26M200 274v26M100 200h26M274 200h26" stroke="#9FEFFF" stroke-width="6"/>
+      <circle cx="200" cy="200" r="66" fill="url(#gOrb)" filter="url(#glow)"/>
+      <circle cx="200" cy="200" r="24" fill="#fff"/>
+    </symbol>
+    <symbol id="ultronD" viewBox="0 0 300 340" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M150 22 236 54 262 150 240 236 150 318 60 236 38 150 64 54z" fill="url(#gMetal)" stroke="#C5D2F2" stroke-width="5"/>
+      <path d="M64 54 150 96 236 54M150 22v74" stroke="#8EA0CC" stroke-width="5"/>
+      <g filter="url(#glow)">
+        <path d="M70 146 130 168 130 190 74 176z" fill="#FF3B4A"/>
+        <path d="M230 146 170 168 170 190 226 176z" fill="#FF3B4A"/>
+      </g>
+      <path d="M92 158 124 170 124 180 94 172zM208 158 176 170 176 180 206 172z" fill="#fff"/>
+      <path d="M122 232h56M130 252h40M140 272h20" stroke="#8EA0CC" stroke-width="7"/>
+      <path d="M38 150 22 176M262 150 278 176" stroke="#8EA0CC" stroke-width="7"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- 1 · COVER (FOTO dari user: assets/photos/tony-stark.jpg). Cadangan ilustrasi: slides-cover-ilustrasi.html -->
+<section class="slide dark lux lux1">
+  <img class="bg" src="../../../assets/photos/tony-stark.jpg" alt="" style="object-position:22% 18%" onerror="this.style.display='none'">
+  <div class="ov0" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,24,.55) 0%,rgba(5,10,24,0) 22%,rgba(5,10,24,0) 40%,rgba(5,10,24,.88) 68%,#050A18 100%)"></div>
+  <div class="ov0" style="position:absolute;inset:0;background:radial-gradient(70% 55% at 50% 38%,rgba(61,123,255,.22),transparent 70%);mix-blend-mode:screen"></div>
+  <div class="ov0" style="position:absolute;inset:0;box-shadow:inset 0 0 160px rgba(0,0,0,.55)"></div>
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="cvrT">
+      <div class="lbl pill">Buat yang penasaran sama AI</div>
+      <h1 style="text-shadow:0 4px 40px rgba(0,0,0,.7),0 0 46px rgba(61,123,255,.5)">Kita pernah ngiri sama <span>Tony Stark.</span></h1>
+    </div>
+    <footer class="ftr"><span class="n">01 / 11</span><span>Geser →</span></footer>
+  </div>
+</section>
+
+<!-- 2 · JARVIS -->
+<section class="slide lt">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Kenalan dulu · Asisten AI Tony Stark</div><h1 style="font-size:120px">Jarvis</h1>
+        <p>Ngatur rumah, jalanin baju besinya, jawab apa aja. Tinggal ngomong. Dulu kita pengen punya.</p></div>
+      <div class="vis" style="flex-direction:column;align-items:stretch;justify-content:center;gap:18px">
+        <div style="display:grid;grid-template-columns:350px 1fr;gap:20px;align-items:center">
+          <div class="hudbox" style="width:350px;height:350px;position:relative;overflow:hidden"><img src="../../../assets/photos/jarvis-gold.png" alt="Antarmuka holografik Jarvis berwarna emas di laboratorium" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,24,0) 60%,rgba(5,10,24,.85))"></div><div style="position:absolute;left:18px;bottom:14px;font:600 22px 'Poppins';color:#fff;letter-spacing:.06em">JARVIS</div></div>
+          <div class="chatc">
+            <div class="glass m me"><b>Kamu</b><p>Jarvis, jadwalku besok apa?</p></div>
+            <div class="glass m"><b>Jarvis <span class="tag">Contoh</span></b><p>Rapat jam 9. Dua pesan belum dibalas.</p></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:100%">
+          <div class="tl3"><img src="../../../assets/photos/friday-ai.png" alt="Kartu memori bertuliskan Friday" style="object-position:50% 38%"><i></i><b>FRIDAY</b><small>penerus Jarvis</small></div>
+          <div class="tl3"><img src="../../../assets/photos/edith.png" alt="Antarmuka kacamata EDITH menampilkan hologram wajah" style="object-position:50% 55%"><i></i><b>EDITH</b><small>AI di kacamata</small></div>
+          <div class="tl3"><img src="../../../assets/photos/vision.jpg" alt="Vision" style="object-position:50% 16%"><i></i><b>VISION</b><small>Jarvis yang berevolusi</small></div>
+        </div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">02 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 3 · ULTRON -->
+<section class="slide dark lux lux3">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill" style="border-color:rgba(255,59,74,.5);color:#FFB3B8;background:rgba(255,59,74,.10);box-shadow:0 0 24px -6px rgba(255,59,74,.7)">Satunya lagi · AI yang berbalik</div>
+        <h1 style="font-size:120px;text-shadow:0 0 46px rgba(255,59,74,.75)">Ultron</h1>
+        <p>AI buatan Tony Stark juga, dibikin buat melindungi bumi. Lalu dia menyimpulkan manusialah ancamannya, dan mau memusnahkan manusia.</p></div>
+      <div class="vis">
+        <div class="pf rd"><img src="../../../assets/photos/ultron-closeup.jpg" alt="Ultron mendongak dengan mata merah menyala" style="object-position:50% 4%">
+          <div class="ov" style="background:radial-gradient(55% 60% at 50% 58%,rgba(255,59,74,.30),transparent 70%)"></div>
+          <div class="ov" style="box-shadow:inset 0 0 140px rgba(0,0,0,.75)"></div></div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">03 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 4 · SEKARANG -->
+<section class="slide lt">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Sekarang</div><h2>Jarvis-nya udah kejadian. Dan bukan cuma satu.</h2>
+        <p>Ada yang nulis, ngoding, bikin gambar, musik, sampai video.</p></div>
+      <div class="vis" style="align-items:center">
+        <svg id="orbit" data-light="1" viewBox="0 0 840 486" width="840" height="486" fill="none" style="overflow:visible"></svg>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">04 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 5 · TAKUT -->
+<section class="slide dark lux lux5">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Tapi ada yang bikin kepikiran</div><h2 style="font-size:54px">Sekarang mereka jadi Jarvis. Gimana kalau beberapa tahun lagi berubah jadi <span style="color:#FF8A93">Ultron?</span></h2></div>
+      <div class="vis" style="align-items:center">
+        <div class="vs2">
+          <div class="pnl cyp"><img src="../../../assets/photos/jarvis-gold.png" alt="Antarmuka Jarvis" style="object-position:52% 50%"><div class="sh"></div><span class="tg2" style="color:#9FEFFF">SEKARANG</span><div class="cap"><b>Membantu kerjaan kita</b><small style="color:#9FEFFF">Kenyataan hari ini</small></div></div>
+          <div class="pnl rdp"><img src="../../../assets/photos/ultron-body.jpg" alt="Ultron" style="object-position:50% 6%"><div class="sh"></div><span class="tg2" style="color:#FF8A93">NANTI?</span><div class="cap"><b>Nanti jadi Ultron?</b><small style="color:#FF8A93">Skenario film</small></div></div>
+          <svg class="crk" viewBox="0 0 60 520" width="60" height="520" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M30 -4 18 80 40 150 20 226 42 300 22 376 38 446 30 524" stroke="url(#gCrack)" stroke-width="5" filter="url(#glow)"/></svg>
+          <div class="arw"><svg viewBox="0 0 60 60" width="60" height="60"><circle cx="30" cy="30" r="28" fill="#1E5BF6" stroke="#fff" stroke-width="3" filter="url(#glowS)"/><path d="M16 30h26M32 20l10 10-10 10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">05 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 6 · OTAK MANUSIA -->
+<section class="slide lt">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Coba bandingin dulu otaknya</div><h2>Otak manusia: sekitar 86 miliar sel saraf yang saling terhubung.</h2>
+        <p>Dari situ kita bisa mikir, mimpi, dan ngerti lelucon.</p></div>
+      <div class="vis">
+        <div class="pf cy"><img src="../../../assets/photos/unsplash/lZlWiXaxRZc.jpg" alt="Model anatomi kepala dengan otak terlihat" style="object-position:50% 14%">
+          <div class="ov" style="background:linear-gradient(180deg,rgba(14,26,51,.05),rgba(14,26,51,.35))"></div>
+          <div class="glass netcard"><div class="lb"><span>OTAK MANUSIA</span><span>1 TITIK = 1 MILIAR SEL SARAF</span></div><svg id="dots" data-light="1" viewBox="0 0 560 108"></svg><div style="font:700 60px/1 'Poppins';letter-spacing:-.03em;color:#0E1A33">≈ 86 miliar <span style="font:500 28px 'Poppins';letter-spacing:0;color:#4A5672">neuron</span></div></div>
+        </div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">06 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 7 · OTAK AI -->
+<section class="slide dark lux lux7">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Sekarang otak AI</div><h2>Bukan daging. Tapi dibuat meniru cara kerja saraf.</h2>
+        <p>Lapisan demi lapisan unit hitung kecil yang saling terhubung. Kuat lemah sambungannya berupa angka.</p></div>
+      <div class="vis">
+        <div class="pf cy"><img src="../../../assets/photos/unsplash/KiH2-tdGQRY.jpg" alt="Dinding server dengan titik cahaya biru" style="object-position:50% 40%">
+          <div class="ov" style="background:linear-gradient(180deg,rgba(5,10,24,.25),rgba(5,10,24,.6))"></div>
+          <div class="glass netcard"><div class="lb"><span>MASUK</span><span>LAPISAN</span><span>JAWABAN</span></div><svg id="net" viewBox="0 0 560 250"></svg><small>Tiap garis punya angka: kuat atau lemahnya sambungan.</small></div>
+        </div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">07 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 8 · CARA BELAJAR -->
+<section class="slide lt">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Dia nggak diajarin tata bahasa satu-satu</div><h2>Tugasnya cuma satu: nebak kata berikutnya.</h2>
+        <p>Salah tebak, disetel lagi. Diulang terus.</p></div>
+      <div class="vis" style="flex-direction:column;align-items:stretch;justify-content:flex-start;gap:20px">
+        <div class="glass nxt">
+          <div class="q">“Aku lapar, mau makan <u></u>”</div>
+          <div class="bar"><b>nasi</b><div><i style="width:62%"></i></div><span>62%</span></div>
+          <div class="bar dim"><b>mie</b><div><i style="width:21%"></i></div><span>21%</span></div>
+          <div class="bar dim"><b>roti</b><div><i style="width:9%"></i></div><span>9%</span></div>
+          <div class="bar dim"><b>sate</b><div><i style="width:5%"></i></div><span>5%</span></div>
+          <div class="note2">Contoh ilustrasi. Angkanya buatan kami, bukan hasil asli.</div>
+        </div>
+        <div class="loop"><div class="st">Tebak kata</div><div class="ar">→</div><div class="st">Salah? Setel ulang</div><div class="ar">→</div><div class="st">Ulangi</div></div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">08 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 9 · HASILNYA -->
+<section class="slide dark lux lux9">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Hasilnya</div><h2>Dari latihan sesimpel itu, dia jadi bisa banyak hal.</h2>
+        <p>Itu sebabnya terasa kayak Jarvis.</p></div>
+      <div class="vis">
+        <svg id="hub" viewBox="0 0 840 520" width="840" height="520" fill="none" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible"></svg>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">09 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 10 · AHLI BELUM SEPAKAT -->
+<section class="slide lt">
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="split">
+      <div class="txt"><div class="lbl pill">Jadi, bisa jadi Ultron?</div><h2>Para ahli sendiri <span class="hl">belum sepakat.</span></h2>
+        <p>Makanya risetnya ada.</p></div>
+      <div class="vis" style="flex-direction:column;align-items:center;justify-content:center">
+        <svg viewBox="0 0 840 430" width="840" height="404" fill="none" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible">
+          <path d="M420 130V420" stroke="#0E1A33" stroke-width="8"/>
+          <rect x="350" y="412" width="140" height="16" rx="8" fill="#0E1A33"/>
+          <path d="M180 120H660" stroke="#0E1A33" stroke-width="9"/>
+          <path d="M180 120 60 222M180 120 300 222M660 120 540 222M660 120 780 222" stroke="#5B6B92" stroke-width="3"/>
+          <circle cx="420" cy="120" r="34" fill="url(#gOrb)" filter="url(#glow)"/>
+          <text x="420" y="133" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="36" fill="#0A1A55">?</text>
+          <rect x="10" y="222" width="340" height="198" rx="22" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
+          <rect x="34" y="244" width="56" height="56" rx="16" fill="#EAF0FF"/>
+          <svg x="44" y="254" width="36" height="36" viewBox="0 0 40 40" stroke="#1E5BF6" stroke-width="3"><use href="#i-tool"/></svg>
+          <text x="108" y="282" font-family="Poppins" font-weight="600" font-size="32" fill="#0E1A33">Kubu 1</text>
+          <text x="34" y="338" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">AI tetap alat.</text>
+          <text x="34" y="368" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">Kita yang pegang</text>
+          <text x="34" y="398" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">kendali.</text>
+          <rect x="490" y="222" width="340" height="198" rx="22" fill="#fff" stroke="#E5484D" stroke-opacity=".6" stroke-width="2"/>
+          <rect x="514" y="244" width="56" height="56" rx="16" fill="#FDECEC"/>
+          <svg x="524" y="254" width="36" height="36" viewBox="0 0 40 40" stroke="#E5484D" stroke-width="3"><path d="M20 6 36 34H4z"/><path d="M20 16v8M20 29v1"/></svg>
+          <text x="588" y="282" font-family="Poppins" font-weight="600" font-size="32" fill="#0E1A33">Kubu 2</text>
+          <text x="514" y="338" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">AI makin canggih,</text>
+          <text x="514" y="368" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">tujuannya bisa nggak</text>
+          <text x="514" y="398" font-family="Poppins" font-weight="400" font-size="25" fill="#4A5672">sejalan dengan kita.</text>
+        </svg>
+        <div class="glass rs"><div class="ic2"><svg viewBox="0 0 40 40"><use href="#i-shield"/></svg></div><div><b>Riset keselamatan AI</b><span>Tugasnya memastikan AI tetap mengikuti tujuan manusia.</span></div></div>
+      </div>
+    </div>
+    <footer class="ftr"><span class="n">10 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<!-- 11 · COBA SEKARANG -->
+<section class="slide dark lux lux11">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="split" style="justify-content:center;gap:40px">
+      <div class="txt"><div class="lbl pill" style="background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5);color:#fff">Coba sekarang</div><h2 style="text-shadow:0 0 50px rgba(255,255,255,.4)">Tanya AI-mu satu hal ini.</h2></div>
+      <div class="ai-thread">
+        <figure class="ai-message ai-prompt" style="border-radius:24px 24px 6px 24px;box-shadow:0 0 60px -10px rgba(255,255,255,.55)"><figcaption>Kamu</figcaption><blockquote>Jelasin cara kerja kamu, kayak ke anak SD.</blockquote></figure>
+        <figure class="ai-message ai-response" style="border-radius:24px 24px 24px 6px;border:none;background:rgba(255,255,255,.96)"><figcaption>AI-mu <span class="tag" style="background:#EAF0FF;color:#1E5BF6">Contoh jawaban</span></figcaption><blockquote style="font-size:28px">Bayangin aku udah baca jutaan halaman buku, lalu belajar nebak kata berikutnya. Dari situ aku bisa jawab pertanyaanmu.</blockquote></figure>
+      </div>
+      <div class="row" style="gap:14px;flex-wrap:wrap">
+        <span class="chip2"><img src="../../../assets/logo/platforms/chatgpt.svg" alt="" style="width:26px"> ChatGPT</span>
+        <span class="chip2"><img src="../../../assets/logo/platforms/claude-color.svg" alt="" style="width:26px"> Claude</span>
+        <span class="chip2"><img src="../../../assets/logo/platforms/gemini-color.svg" alt="" style="width:26px"> Gemini</span>
+      </div>
+      <span class="btn2" style="align-self:flex-start"><svg><use href="#i-save"/></svg>Simpan post ini buat nyontek</span>
+    </div>
+    <footer class="ftr"><span class="n">11 / 11</span><span>@danovadigitalcom</span></footer>
+  </div>
+</section>
+
+<script src="../../../assets/js/slides.js"></script>
+<script>
+function rnd(seed){var s=seed;return function(){s=(s*9301+49297)%233280;return s/233280;};}
+(function(){var g=document.getElementById('hudTicks');if(!g)return;var h='';
+  for(var i=0;i<72;i++){var a=i*5*Math.PI/180,r1=170,r2=(i%6==0)?184:177;
+    h+='<line x1="'+(200+r1*Math.cos(a)).toFixed(1)+'" y1="'+(200+r1*Math.sin(a)).toFixed(1)+'" x2="'+(200+r2*Math.cos(a)).toFixed(1)+'" y2="'+(200+r2*Math.sin(a)).toFixed(1)+'"/>';}
+  g.innerHTML=h;})();
+(function(){var g=document.getElementById('p1');if(!g)return;var r=rnd(7),h='';
+  for(var i=0;i<46;i++){var x=-40+r()*900,y=-6+r()*430,s=.8+r()*2.6,o=.25+r()*.65;
+    h+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+s.toFixed(1)+'" fill="#CFF6FF" opacity="'+o.toFixed(2)+'"/>';}
+  g.innerHTML=h;})();
+(function(){var s=document.getElementById('wave2');if(!s)return;var h='<g filter="url(#glowS)">',v=[10,22,38,18,52,30,14,46,26,60,34,16,50,24,12,40,28,56,20,44,16,32,10,48,22,36,14,54,26,18,42,12,30,50,20,38,10,24,46,16];
+  v.forEach(function(a,i){var x=8+i*21;h+='<rect x="'+x+'" y="'+(35-a/2)+'" width="8" height="'+a+'" rx="4" fill="'+(i%5==0?'#fff':(i%2?'#6FE7FF':'#3D7BFF'))+'"/>';});
+  s.innerHTML=h+'</g>';})();
+(function(){var s=document.getElementById('orbit');if(!s)return;
+  var P='../../../assets/logo/platforms/',cx=420,cy=226,RX=336,RY=186,lt=s.dataset.light==='1';
+  var L=[['ChatGPT','chatgpt.svg'],['Claude','claude-color.svg'],['Gemini','gemini-color.svg'],['Copilot','copilot-color.svg'],['Grok','grok.svg'],['DeepSeek','deepseek-color.svg'],['Perplexity','perplexity-color.svg'],['Meta AI','meta-color.svg'],['Antigravity','antigravity-color.svg'],['Cursor','cursor.svg']];
+  var g='<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+RX+'" ry="'+RY+'" stroke="'+(lt?'#C9D2E3':'#6FE7FF')+'" stroke-opacity="'+(lt?1:.4)+'" stroke-width="2" stroke-dasharray="3 9"'+(lt?'':' filter="url(#glowS)"')+'/>';
+  L.forEach(function(it,i){var a=(-90+i*36)*Math.PI/180,x=cx+RX*Math.cos(a),y=cy+RY*Math.sin(a);
+    g+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="'+(lt?'#E3E7EE':'#6FE7FF')+'" stroke-opacity="'+(lt?1:.22)+'" stroke-width="2"/>';});
+  g+=(lt?'<circle cx="'+cx+'" cy="'+cy+'" r="92" fill="#0A1230"/>':'<circle cx="'+cx+'" cy="'+cy+'" r="100" fill="#3D7BFF" opacity=".35" filter="url(#glowL)"/>')+'<use href="#hud" x="'+(cx-84)+'" y="'+(cy-84)+'" width="168" height="168"/>';
+  L.forEach(function(it,i){var a=(-90+i*36)*Math.PI/180,x=cx+RX*Math.cos(a),y=cy+RY*Math.sin(a);
+    g+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="40" fill="#fff" stroke="'+(lt?'#E3E7EE':'#9FEFFF')+'" stroke-width="'+(lt?2:3)+'"'+(lt?'':' filter="url(#glowS)"')+'/>'
+     +'<image href="'+P+it[1]+'" x="'+(x-22).toFixed(1)+'" y="'+(y-22).toFixed(1)+'" width="44" height="44"/>'
+     +'<text x="'+x.toFixed(1)+'" y="'+(y+64).toFixed(1)+'" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="21" fill="'+(lt?'#0E1A33':'#fff')+'">'+it[0]+'</text>';});
+  s.innerHTML=g;})();
+(function(){var s=document.getElementById('dots');if(!s)return;
+  var lt=s.dataset.light==='1',g=lt?'<g>':'<g filter="url(#glowS)">',n=0,cols=22,rows=4,dx=560/cols;
+  for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){if(n>=86)break;n++;
+    g+='<circle cx="'+(c*dx+dx/2).toFixed(1)+'" cy="'+(r*26+14)+'" r="9" fill="'+(lt?'#1E5BF6':'#6FE7FF')+'"/>';}
+  s.innerHTML=g+'</g>';})();
+(function(){var s=document.getElementById('net');if(!s)return;
+  var L=[3,5,5,2],X=[40,200,360,520],pts=[];
+  L.forEach(function(n,i){var col=[];for(var j=0;j<n;j++){col.push([X[i],125+(j-(n-1)/2)*42]);}pts.push(col);});
+  var g='',gs='';
+  for(var i=0;i<L.length-1;i++){pts[i].forEach(function(a,ai){pts[i+1].forEach(function(b,bi){
+    var strong=((ai*3+bi*5+i)%4==0),l='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'"';
+    if(strong)gs+=l+' stroke="#6FE7FF" stroke-width="3"/>';else g+=l+' stroke="#6FE7FF" stroke-opacity=".22" stroke-width="1.6"/>';});});}
+  var nd='<g filter="url(#glowS)">';
+  pts.forEach(function(col,i){col.forEach(function(p){
+    nd+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="11" fill="'+(i==L.length-1?'#fff':'#08122C')+'" stroke="#6FE7FF" stroke-width="3"/>';});});
+  s.innerHTML=g+'<g filter="url(#glowS)">'+gs+'</g>'+nd+'</g>';})();
+(function(){var s=document.getElementById('hub');if(!s)return;
+  var I={pen:'M4 20l4-1 10-10-3-3L5 16zM14 6l3 3',tr:'M3 6h10M8 4v2M5 6c1 4 4 7 7 8M11 6c-1 4-4 7-7 8M14 20l4-10 4 10M15.5 17h5',code:'M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14',book:'M3 5h8v14H3zM13 5h8v14h-8z',img:'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M9 9.5h.01',mus:'M9 18V6l10-2v12M9 18a3 3 0 1 1-3-3 3 3 0 0 1 3 3zM19 16a3 3 0 1 1-3-3 3 3 0 0 1 3 3z'};
+  var N=[['Nulis','caption dan surat','pen',0,0],['Nerjemahin','Indo ke Inggris','tr',0,1],['Ngoding','cari kode error','code',0,2],
+         ['Jelasin PR','soal yang rumit','book',1,0],['Bikin gambar','dari satu kalimat','img',1,1],['Bikin musik','lagu dari ide','mus',1,2]];
+  var cx=420,cy=260,ys=[70,260,450],g='<circle cx="'+cx+'" cy="'+cy+'" r="170" fill="#3D7BFF" opacity=".3" filter="url(#glowL)"/>';
+  N.forEach(function(n){var y=ys[n[4]],ex=n[3]?550:290;
+    g+='<path d="M'+cx+' '+cy+'L'+ex+' '+y+'" stroke="#6FE7FF" stroke-opacity=".55" stroke-width="3" filter="url(#glowS)"/>';});
+  g+='<use href="#hud" x="'+(cx-84)+'" y="'+(cy-84)+'" width="168" height="168"/>';
+  N.forEach(function(n){var x=n[3]?550:0,y=ys[n[4]];
+    g+='<rect x="'+x+'" y="'+(y-46)+'" width="290" height="92" rx="22" fill="#0B1838" fill-opacity=".92" stroke="#6FE7FF" stroke-opacity=".55" stroke-width="2"/>'
+     +'<rect x="'+(x+16)+'" y="'+(y-27)+'" width="54" height="54" rx="15" fill="rgba(111,231,255,.14)" stroke="#6FE7FF" stroke-opacity=".5"/>'
+     +'<g transform="translate('+(x+29)+','+(y-14)+') scale(1.1)" stroke="#9FEFFF" stroke-width="2.3" fill="none" filter="url(#glowS)"><path d="'+I[n[2]]+'"/></g>'
+     +'<text x="'+(x+84)+'" y="'+(y-4)+'" font-family="Poppins" font-weight="600" font-size="25" fill="#fff">'+n[0]+'</text>'
+     +'<text x="'+(x+84)+'" y="'+(y+24)+'" font-family="Poppins" font-weight="400" font-size="19" fill="#9FB4E0">'+n[1]+'</text>';});
+  s.innerHTML=g;})();
+</script>
+</body></html>

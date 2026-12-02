@@ -39,3 +39,12 @@ Bahasa ambigu diperbaiki di 01, 02, 03, 04, 06, 07, 08, 09.
 - 05: dua chat calon klien di atas foto studio; cap "Ada di PDF / Belum ada"; penutup link dengan pratinjau website.
 - 06: perbandingan ✓ / ! besar; checklist penutup slide biru.
 Helper baru: scripts/replace_slide.py (ganti satu slide utuh tanpa merusak tag).
+
+## Post 12 (2026-12-02): Jarvis atau Ultron
+| 12 | - | Carousel 11 | Sharing (edukasi AI) | Cover ilustrasi 2D original (penemu, hologram, setelan di rak) → kenalan Jarvis (ilustrasi HUD + chat) & Ultron (foto) → 10 logo AI mengorbit → panel terbelah Jarvis vs Ultron → otak manusia (86 titik) vs otak AI (jaringan saraf) → tebak kata (UI) → hub 6 kemampuan → timbangan ahli → ajakan prompt | Foto Unsplash gratis (robot merah, model otak, dinding server), ilustrasi original Jarvis HUD & kepala Ultron, logo AI dari @lobehub/icons | Kita pernah ngiri sama Tony Stark. | Siap posting (cek slide 3 Age of Ultron + angka 86 miliar) |
+Catatan: tidak memakai aset Marvel/Disney. Empat foto awal sempat berasal dari Unsplash+ (berbayar), sudah dibuang dan diganti foto lisensi gratis.
+Update post 12 (2026-12-02): versi SINEMATIK (v2) atas permintaan user. Slide ganjil gelap sinematik (1,3,5,7,9), slide genap berlatar terang sesuai palet Danova (2,4,6,8,10) dengan unsur bercahaya ditaruh di kartu navy, slide 11 biru. Glow dilonggarkan khusus post ini. Versi rapi sebelumnya: slides-v1-rapi.html dan png-v1/.
+Update post 12 (2026-12-02): aset film dari user dipasang: cover foto Tony Stark, slide 2 (antarmuka Jarvis + strip Friday/Edith/Vision), slide 3 (Ultron), slide 5 (panel foto Jarvis vs Ultron). Cadangan: slides-cover-ilustrasi.html, slides-sebelum-aset-baru.html, slides-v1-rapi.html.
+
+## Post 13 (2026-12-02): Website itu kayak restoran
+| 13 | - | Carousel 8 | Sharing + soft | Analogi restoran: dapur (isi) → upload (bawa bahan) → hosting (gedung sewaan) → domain (alamat) → deploy (buka pintu) → AI vs koki → gedung tutup + kotak | Ilustrasi SVG original, latar gelap/terang bergantian | Bikin website itu kayak bikin restoran. (K4) | Siap posting (cek 3 klaim di caption.txt) |

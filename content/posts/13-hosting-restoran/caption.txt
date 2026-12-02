@@ -1,0 +1,24 @@
+Website sudah di-upload tapi belum bisa dibuka? Bisa jadi restorannya belum buka pintu.
+
+Bikin website itu kayak bikin restoran. Menu dan foto masih di dapur. Upload itu bawa bahan ke gedung yang kamu sewa. Hosting itu gedungnya, domain itu alamatnya, dan deploy itu buka pintu sambil pasang papan nama.
+
+Banyak yang berhenti di tahap upload, lalu bingung kenapa websitenya belum muncul. Gedung dan alamat juga disewa, jadi ada tanggal habisnya. Kalau telat diperpanjang, restoranmu bisa tutup tanpa kamu sadari.
+
+Bikin draf website pakai AI memang bisa cepat. Isinya tetap perlu dicek, dan pemasangannya perlu orang yang paham. Kalau butuh jasa pembuatan website yang didampingi sampai benar-benar buka, di Danova kami biasa mengerjakannya.
+
+Kirim post ini ke teman yang websitenya belum bisa dibuka.
+
+#websiteumkm #hosting #domain #jasapembuatanwebsite #tipsbisnis
+
+---
+ALT TEXT: Delapan slide tentang proses website dengan analogi restoran. Cover: toko dengan kanopi oranye dan papan nama berbentuk jendela browser bertuliskan tokomu.id. Slide 2: dapur dengan rak toples dan papan menu. Slide 3: laptop, kotak paket berpindah ke gedung sewaan. Slide 4: gedung bercahaya, colokan listrik, dan label SEWA. Slide 5: tiang papan nama jalan tokomu.id dan panah menuju restoran. Slide 6: pintu restoran terbuka, tamu masuk, papan BUKA. Slide 7: perbandingan asisten AI yang membantu bikin draf dan koki yang mengecek rasa. Slide 8: gedung tutup dengan kotak menumpuk di depan pintu.
+
+KREDIT: semua ilustrasi dibuat sendiri (SVG). Tidak ada foto atau aset pihak lain.
+
+CATATAN UNTUK USER (jangan ikut diposting)
+- Tipe: Sharing dengan sentuhan soft selling di slide 8 dan caption. Keluhan: K4 (istilah teknis bikin takut). Urutan: sebelum ini post 11 (soft), jadi aman.
+- (cek) Slide 5: "alamat juga disewa, ada tanggal habisnya". Domain umumnya diperpanjang tiap tahun, tapi masa berlakunya bisa berbeda per penyedia.
+- (cek) Slide 4: "kalau sewanya habis atau listriknya mati, restoranmu tutup". Hosting yang habis masa aktifnya memang membuat website tidak bisa dibuka, tapi bisa ada masa tenggang tiap penyedia.
+- (cek) Slide 6: deploy dijelaskan sebagai "menyambungkan gedung dan alamat". Ini penyederhanaan. Deploy sebenarnya memasang file ke hosting dan menyambungkan domain.
+- Skrip humanize.py belum bisa dijalankan (Python belum terpasang). Pengecekan manual: tidak ada em dash, tidak ada kata jualan terlarang.
+- Nama "tokomu.id" dan harga menu di slide 2 hanya contoh.
