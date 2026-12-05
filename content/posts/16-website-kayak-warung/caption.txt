@@ -1,0 +1,21 @@
+Bingung bedanya domain, hosting, dan website? Bayangin aja warung. Semua bagiannya punya pasangan.
+
+Warungnya itu websitenya. Tanah sewaannya itu hosting, alamat jalannya itu domain, papan namanya itu bagian atas halaman, rak barangnya itu daftar produk, dan meja kasirnya itu tombol pesan. Warung baru bisa didatangi kalau papan "buka"-nya sudah dipasang, itu yang disebut deploy.
+
+Satu hal yang sering terlewat: tanah dan alamat itu disewa, jadi ada tanggal habisnya. Kalau terlambat diperpanjang, warungnya bisa tutup sementara. Di Danova kami biasa mendampingi klien sampai warungnya benar-benar buka dan mengingatkan jadwal perpanjangannya.
+
+Simpan post ini atau kirim ke teman yang baru merintis usaha.
+
+#websiteumkm #domain #hosting #jasapembuatanwebsite #tipsbisnis
+
+---
+ALT TEXT: Sembilan slide tentang website dengan analogi warung. Cover: ilustrasi warung berkanopi oranye. Slide 2: warung sama dengan website. Slide 3: tanah sewaan dengan papan SEWA sama dengan hosting. Slide 4: papan nama jalan tokomu.id sama dengan domain. Slide 5: papan nama warung dibandingkan bagian atas halaman website. Slide 6: rak barang dengan label harga sama dengan daftar produk. Slide 7: meja kasir dibandingkan HP dengan tombol pesan. Slide 8: warung dengan papan TUTUP lalu papan BUKA, sama dengan dipasang atau deploy. Slide 9: ringkasan dan ajakan kirim ke teman yang baru merintis usaha.
+
+KREDIT: semua ilustrasi dibuat sendiri (SVG). Tidak ada foto. Nama "tokomu.id", "Warung Bu Tini", dan harga hanya contoh.
+
+CATATAN UNTUK USER (jangan ikut diposting)
+- Tipe: Sharing dengan sentuhan soft di slide 9 dan caption. Keluhan: K4. Dibuat sebagai lanjutan post 13 (restoran) dengan analogi yang lebih akrab untuk orang tua.
+- (cek) Slide 4: "alamat disewa, biasanya per tahun". Masa berlaku bisa berbeda per penyedia dan jenis domain.
+- (cek) Slide 3: "kalau sewanya habis, warung harus tutup". Sebagian penyedia memberi masa tenggang sebelum website mati.
+- Analogi dicek akurat: warung berdiri di tanah sewaan, dan alamat juga bisa habis masa sewanya. Jangan ditulis seolah website itu milik sendiri tanpa biaya.
+- Skrip humanize.py belum bisa dijalankan (Python belum terpasang). Pengecekan manual: tidak ada em dash dan tidak ada kata jualan terlarang.

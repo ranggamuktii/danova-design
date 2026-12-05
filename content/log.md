@@ -48,3 +48,12 @@ Update post 12 (2026-12-02): aset film dari user dipasang: cover foto Tony Stark
 
 ## Post 13 (2026-12-02): Website itu kayak restoran
 | 13 | - | Carousel 8 | Sharing + soft | Analogi restoran: dapur (isi) → upload (bawa bahan) → hosting (gedung sewaan) → domain (alamat) → deploy (buka pintu) → AI vs koki → gedung tutup + kotak | Ilustrasi SVG original, latar gelap/terang bergantian | Bikin website itu kayak bikin restoran. (K4) | Siap posting (cek 3 klaim di caption.txt) |
+
+## Batch 14-20 (cabang design/14-20, 2026-12-05)
+| # | Tanggal | Format | Tipe | Komposisi | Gambar | Judul | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 | - | Reels 8 frame (1080x1920), ~33 dtk | Sharing (relate) | Notifikasi → chat berulang → pertanyaan lain → "itu bukan jualan, itu ngetik" → 4 jawaban → halaman toko → pembeli langsung pesan → ajakan | UI HTML (WA, chat, halaman), logo WA | Ibumu jualan lewat WA. Ngetik jawaban yang sama. (K12) | Siap (naskah di script.md) |
+| 16 | - | Carousel 9 | Sharing + soft | Analogi warung: warung=website, tanah sewa=hosting, alamat jalan=domain, papan nama, rak=produk, kasir=tombol pesan, papan BUKA=deploy | Ilustrasi SVG original | Website itu kayak warung. (K4) | Siap (cek 2 klaim di caption.txt) |
+| 17 | - | Carousel 9 | Soft | Kenapa ribut → tanya dulu → 3 bantuan (foto, catatan, Google) → cara ngomong → satu perubahan → bagian yang butuh ahli | Ilustrasi SVG + UI HTML | Bantu orang tua jualan, tanpa ribut. (K4) | Siap (cek 3 klaim) |
+| 19 | - | Carousel 9 | Soft (tanpa cerita klien) | Kamus 6 istilah dicoret → kata biasa: domain, hosting, SEO, responsive, admin, deploy | Ilustrasi SVG original | Kata teknis yang kami ganti. (K4) | Siap (cek 3 klaim) |
+Catatan: tanpa foto asli. Urutan jenis: 14 S, 16 S+soft, 17 Soft, 19 Soft. #15, #18, #20 belum dibuat; hard selling (#20) menunggu fakta soal layanan "cek website gratis" dan jumlah slot.

@@ -1,0 +1,19 @@
+Ibumu jualan lewat WA dan tiap hari ngetik jawaban yang sama? Coba hitung berapa kali dalam seminggu.
+
+Kebanyakan yang masuk ke chat itu empat hal: harga, jam buka, area antar, dan cara bayar. Jawabannya tidak berubah, tapi harus diketik ulang ke tiap orang.
+
+Tulis keempatnya sekali di satu halaman, misalnya halaman toko atau katalog WhatsApp Business, lalu kirim link-nya. Pembeli bisa baca dulu, jadi yang masuk ke chat lebih sering sudah berupa pesanan. Kalau Bapak atau Ibu butuh bantuan menyusun halamannya, kami di Danova biasa mengerjakannya.
+
+Kirim video ini ke ibumu, biar jarinya istirahat dari ngetik.
+
+#jualanonline #umkm #tipsjualan #websiteumkm
+
+---
+ALT TEXT: Reels 8 frame, 1080x1920. Frame 1: tumpukan notifikasi WhatsApp yang semuanya menanyakan harga. Frame 2: chat tiga pembeli menanyakan harga dengan jawaban sama persis. Frame 3: daftar pertanyaan lain (jam buka, kirim ke Bekasi, cara bayar, stok). Frame 4: teks besar "Itu bukan jualan. Itu ngetik." di latar biru. Frame 5: empat kotak jawaban (harga, jam buka, area antar, cara bayar). Frame 6: contoh halaman toko berisi keempat jawaban dan tombol pesan lewat WhatsApp. Frame 7: chat pembeli yang langsung memesan 10 bungkus. Frame 8: ajakan kirim ke ibu.
+
+KREDIT: ilustrasi dan UI dibuat sendiri. Tidak ada foto. Nama toko, harga, dan alamat web hanya contoh.
+
+CATATAN UNTUK USER (jangan ikut diposting)
+- Tipe: Sharing. Soft sentuhan hanya satu kalimat di caption ("kami di Danova biasa mengerjakannya"). Boleh dihapus kalau mau murni sharing.
+- Format Reels: frame sudah jadi sebagai PNG 1080x1920, naskah lisan dan durasi ada di script.md.
+- Skrip hookscore.py dan beats.py belum bisa dijalankan (Python belum terpasang). Durasi dihitung manual, sekitar 33 detik.

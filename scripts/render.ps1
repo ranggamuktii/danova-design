@@ -3,6 +3,7 @@
 param(
   [Parameter(Mandatory=$true)][string]$Html,
   [int]$Slides,
+  [int]$Height = 1350,
   [string]$Out = "output"
 )
 $edge = "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
@@ -19,7 +20,7 @@ for ($i = 1; $i -le $Slides; $i++) {
   $png = Join-Path $outAbs ("slide-{0:D2}.png" -f $i)
   $started = Get-Date
   & $edge --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 `
-    --window-size=1080,1350 --virtual-time-budget=4000 `
+    --window-size=1080,$Height --virtual-time-budget=4000 `
     --screenshot="$png" "file:///$file`?slide=$i" | Out-Null
   if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $png) -or (Get-Item -LiteralPath $png).LastWriteTime -lt $started) { throw "Failed to export $png" }
   Write-Output "OK  $png"

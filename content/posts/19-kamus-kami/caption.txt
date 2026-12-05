@@ -1,0 +1,22 @@
+Domain, hosting, SEO, deploy. Kalau kata-kata ini bikin kamu menunda bikin website, kamu nggak sendirian.
+
+Di Danova, kami mengganti kata teknis dengan kata sehari-hari. Domain jadi alamat website, hosting jadi tempat file website disimpan, SEO jadi cara supaya lebih mudah ditemukan di Google, responsive jadi enak dibuka di HP, admin jadi tempat kamu mengganti harga sendiri, dan deploy jadi dipasang supaya bisa dibuka orang.
+
+Kalau masih ada kata yang terasa asing, tanya saja. Kami jelaskan dulu sampai paham, baru kamu yang memutuskan. Itu cara kami bekerja sebagai jasa pembuatan website untuk yang baru mulai.
+
+Simpan post ini sebagai kamus pribadimu.
+
+#websiteumkm #jasapembuatanwebsite #domain #hosting #tipsbisnis
+
+---
+ALT TEXT: Sembilan slide kamus istilah website dalam bahasa sehari-hari. Cover: daftar empat istilah teknis yang dicoret merah (Domain, Hosting, SEO, Deploy) beserta kata penggantinya. Slide 2: perbandingan kalimat teknis dan kalimat biasa. Slide 3: domain sama dengan alamat website, dengan kolom alamat tokomu.id. Slide 4: hosting sama dengan tempat file disimpan, dengan tiga komputer menyala dan label SEWA. Slide 5: SEO sama dengan mudah ditemukan di Google, dengan contoh hasil pencarian. Slide 6: responsive sama dengan enak dibuka di HP, laptop dan HP menampilkan halaman yang sama. Slide 7: admin sama dengan tempat mengganti harga sendiri. Slide 8: deploy sama dengan dipasang supaya bisa dibuka, dari upload yang belum dibuka ke yang sudah dibuka. Slide 9: ajakan bertanya dan simpan.
+
+KREDIT: ilustrasi dibuat sendiri. Tidak ada foto. Nama "tokomu.id" dan harga hanya contoh.
+
+CATATAN UNTUK USER (jangan ikut diposting)
+- Tipe: Soft (cara kerja Danova). Keluhan: K4. TANPA cerita klien, sesuai pilihanmu.
+- (cek) Slide 2: "sering kali orang ragu bikin website karena kata-katanya". Ini pengamatan, bukan survei, dan sudah diberi catatan di slide.
+- (cek) Slide 5: SEO. Dijelaskan sebagai "merapikan halaman supaya Google paham isinya", dengan catatan "tidak ada yang bisa menjamin urutan pertama". Jangan diubah jadi janji hasil.
+- (cek) Slide 4 dan 3: hosting dan domain sama-sama disewa dan perlu diperpanjang. Masa berlakunya berbeda per penyedia.
+- Mirip dengan post 07 (proses tanpa istilah) dan 16 (warung). Bedanya, post ini berupa kamus enam istilah, post 16 berupa analogi, dan post 07 berupa tiga pertanyaan. Kalau terasa terlalu mirip, jadwalkan berjauhan.
+- Skrip humanize.py belum bisa dijalankan (Python belum terpasang). Pengecekan manual: tidak ada em dash dan tidak ada kata jualan terlarang.
