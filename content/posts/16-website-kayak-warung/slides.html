@@ -2,26 +2,28 @@
 <html lang="id"><head><meta charset="utf-8"><title>16 Website Itu Kayak Warung</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../assets/css/editorial.css">
-<!-- Post #16 · Sharing (+ sentuhan soft di slide 9) · Carousel 9 · K4 (istilah teknis bikin takut) · Target: pemilik usaha (milenial dan orang tua), Gen Z yang mengirim
-     KONSEP: "Website itu kayak warung." Tiap bagian warung = bagian website. Pola tetap tiap slide: [bagian warung] -> [bagian website].
-     Analogi dicek akurat: warung berdiri di tanah SEWA (hosting), alamat jalan juga bisa habis masa sewanya (domain). Ilustrasi original. -->
+<!-- Post #16 · Sharing (+ sentuhan soft di slide 9) · Carousel 9 · K4 · Target: pemilik usaha (milenial dan orang tua), Gen Z yang mengirim
+     V2 (variasi): PANORAMA BERSAMBUNG. Satu adegan jalan selebar 9 slide (9720 px) dipotong per slide. Langit berubah dari pagi ke senja,
+     jalan dan bangunan menyambung antar slide, jadi kalau digeser terasa "berjalan menyusuri warung".
+     Pola tetap: [bagian warung] = [bagian website]. Analogi dicek akurat: tanah dan alamat disewa. Ilustrasi original. -->
 <style>
-.art{display:block;width:100%;height:100%;min-height:0;overflow:visible}
-.map{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.map .a,.map .b{font:600 30px 'Poppins';padding:12px 24px;border-radius:999px}
-.map .a{background:#FFE9DF;color:#B4441A}
-.map .b{background:var(--tint);color:var(--blue)}
-.map .ar{font:600 34px 'Poppins';color:var(--muted)}
-.dark .map .a{background:rgba(255,107,53,.18);color:#FFC9B3}
-.dark .map .b{background:rgba(157,184,255,.18);color:#C9D8FF}
-.dark .map .ar{color:rgba(255,255,255,.7)}
-.note3{font:400 25px/1.4 'Poppins';color:var(--muted)}
-.dark .note3{color:rgba(255,255,255,.7)}
+.slide.pano{background:#EAF0FF}
+.pn{position:absolute;left:0;top:0;width:1080px;height:1350px;display:block;overflow:hidden}
+.pano .stage{z-index:2}
+.ovl{position:absolute;left:0;top:96px;width:840px;display:grid;gap:18px}
+.ovl h1{font-size:96px;line-height:1.02}
+.ovl h2{font-size:56px;line-height:1.1}
+.ovl p{font-size:28px;line-height:1.45;max-width:760px}
+.map{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.map .a,.map .b{font:600 28px 'Poppins';padding:11px 22px;border-radius:999px}
+.map .a{background:#FFE9DF;color:#B4441A;border:2px solid #FFC9AE}
+.map .b{background:#fff;color:var(--blue);border:2px solid #C9D8FF}
+.map .ar{font:700 32px 'Poppins';color:var(--ink)}
+.swipe{display:inline-flex;align-items:center;gap:14px;font:600 28px 'Poppins';color:var(--ink);background:#fff;border-radius:999px;padding:14px 26px;box-shadow:var(--sh);width:fit-content}
 </style>
 </head><body>
 
 <svg width="0" height="0" style="position:absolute"><defs>
-  <!-- warung: dipakai di beberapa slide. viewBox 0 0 400 320 -->
   <symbol id="warung" viewBox="0 0 400 320" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <rect x="40" y="118" width="320" height="182" fill="#EAF0FF" stroke="#0E1A33" stroke-width="5"/>
     <path d="M18 118 200 46 382 118z" fill="#1E5BF6" stroke="#0E1A33" stroke-width="5"/>
@@ -41,254 +43,179 @@
 </defs></svg>
 
 <!-- 1 · COVER -->
-<section class="slide dark ink">
-  <div class="stage"><div data-hdr="D"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Biar nggak bingung sama istilahnya</div><h1 class="cover-title" style="font-size:100px">Website itu <span class="mk">kayak warung.</span></h1></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 520" fill="none">
-          <rect x="0" y="0" width="840" height="520" rx="28" fill="#16264A"/>
-          <path d="M40 470H800" stroke="#26324D" stroke-width="3"/>
-          <rect x="120" y="40" width="600" height="440" rx="24" fill="#fff" opacity=".0"/>
-          <use href="#warung" x="170" y="40" width="500" height="400"/>
-          <path d="M120 470H720" stroke="#9DB8FF" stroke-width="4" stroke-linecap="round"/>
-          <text x="420" y="505" text-anchor="middle" font-family="Poppins" font-weight="500" font-size="24" fill="#9DB8FF">Tiap bagian warung punya pasangannya di website</text>
-        </svg>
-      </div>
-    </div>
+<section class="slide pano" data-i="0">
+  <svg class="pn"></svg>
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="ovl" style="top:104px"><div class="lbl pill">Biar nggak bingung sama istilahnya</div><h1>Website itu kayak <span class="mk">warung.</span></h1>
+      <p>Ikuti jalannya. Tiap bagian warung punya pasangannya di website.</p>
+      <span class="swipe">Geser untuk jalan-jalan <b>→</b></span></div>
     <footer class="ftr"><span class="n">01 / 09</span><span>Geser →</span></footer>
   </div>
 </section>
 
 <!-- 2 · WARUNG = WEBSITE -->
-<section class="slide paper">
+<section class="slide pano" data-i="1">
+  <svg class="pn"></svg>
   <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Mulai dari yang paling besar</div>
-        <div class="map"><span class="a">Warung</span><span class="ar">=</span><span class="b">Website</span></div>
-        <h2>Isinya barang yang kamu jual.</h2>
-        <p>Warung bisa dikunjungi kapan saja. Website juga, asal pintunya terbuka.</p></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
-          <use href="#warung" x="240" y="40" width="360" height="288"/>
-          <path d="M120 370H720" stroke="#0E1A33" stroke-width="4" stroke-linecap="round"/>
-          <text x="420" y="420" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="26" fill="#4A5672">warung, tempat pembeli datang dan memilih</text>
-        </svg>
-      </div>
-    </div>
+    <div class="ovl"><div class="map"><span class="a">Warung</span><span class="ar">=</span><span class="b">Website</span></div>
+      <h2>Isinya barang yang kamu jual.</h2>
+      <p>Warung bisa dikunjungi kapan saja. Website juga, asal pintunya terbuka.</p></div>
     <footer class="ftr"><span class="n">02 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 3 · TANAH SEWA = HOSTING -->
-<section class="slide">
+<!-- 3 · TANAH SEWAAN = HOSTING -->
+<section class="slide pano" data-i="2">
+  <svg class="pn"></svg>
   <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Warung perlu tempat berdiri</div>
-        <div class="map"><span class="a">Tanah sewaan</span><span class="ar">=</span><span class="b">Hosting</span></div>
-        <h2>Tanahnya disewa. Kalau sewanya habis, warung harus tutup.</h2></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#F5F6F8"/>
-          <!-- petak tanah -->
-          <path d="M70 330 L240 250 H640 L780 330 H70z" fill="#E7F0E0" stroke="#0E1A33" stroke-width="4"/>
-          <path d="M70 330 H780" stroke="#0E1A33" stroke-width="4"/>
-          <path d="M100 330V372M200 330V372M300 330V372M400 330V372M500 330V372M600 330V372M700 330V372" stroke="#C9D2E3" stroke-width="3"/>
-          <use href="#warung" x="260" y="30" width="320" height="256"/>
-          <!-- papan sewa -->
-          <path d="M690 250V196" stroke="#0E1A33" stroke-width="5"/>
-          <rect x="632" y="140" width="116" height="62" rx="10" fill="#FF6B35" stroke="#0E1A33" stroke-width="4"/>
-          <text x="690" y="182" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="28" fill="#fff">SEWA</text>
-          <text x="420" y="420" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="26" fill="#4A5672">komputer yang selalu menyala, tempat file website disimpan</text>
-        </svg>
-      </div>
-    </div>
+    <div class="ovl"><div class="map"><span class="a">Tanah sewaan</span><span class="ar">=</span><span class="b">Hosting</span></div>
+      <h2>Tanahnya disewa. Kalau sewanya habis, warung harus tutup.</h2>
+      <p>Hosting adalah komputer yang selalu menyala, tempat file website disimpan.</p></div>
     <footer class="ftr"><span class="n">03 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
 <!-- 4 · ALAMAT JALAN = DOMAIN -->
-<section class="slide paper">
+<section class="slide pano" data-i="3">
+  <svg class="pn"></svg>
   <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Pembeli datang karena tahu alamatnya</div>
-        <div class="map"><span class="a">Alamat jalan</span><span class="ar">=</span><span class="b">Domain</span></div>
-        <h2>Contohnya tokomu.id. Orang mengetik ini untuk sampai.</h2>
-        <p>Alamat ini juga disewa dan perlu diperpanjang, biasanya tiap tahun.</p></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
-          <path d="M40 396H800" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="196" y="140" width="22" height="256" fill="#C9D2E3" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="70" y="40" width="380" height="120" rx="18" fill="#fff" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="70" y="40" width="380" height="36" rx="18" fill="#1E5BF6"/>
-          <text x="260" y="66" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="20" letter-spacing="3" fill="#fff">ALAMAT</text>
-          <text x="260" y="128" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="50" fill="#0E1A33">tokomu.id</text>
-          <path d="M230 188H430L466 218 430 248H230z" fill="#1E5BF6" stroke="#0E1A33" stroke-width="4"/>
-          <text x="326" y="229" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="26" fill="#fff">menuju warung</text>
-          <use href="#warung" x="520" y="140" width="270" height="216"/>
-        </svg>
-      </div>
-    </div>
+    <div class="ovl"><div class="map"><span class="a">Alamat jalan</span><span class="ar">=</span><span class="b">Domain</span></div>
+      <h2>Pembeli datang karena tahu alamatnya.</h2>
+      <p>Contohnya tokomu.id. Alamat ini juga disewa dan perlu diperpanjang, biasanya tiap tahun.</p></div>
     <footer class="ftr"><span class="n">04 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 5 · PAPAN NAMA = NAMA DAN LOGO -->
-<section class="slide">
+<!-- 5 · PAPAN NAMA -->
+<section class="slide pano" data-i="4">
+  <svg class="pn"></svg>
   <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Yang pertama dilihat pembeli</div>
-        <div class="map"><span class="a">Papan nama</span><span class="ar">=</span><span class="b">Bagian atas halaman</span></div>
-        <h2>Papan nama bilang: ini warung apa.</h2>
-        <p>Di website, bagian atas halaman memuat nama usaha dan logo, supaya orang langsung paham.</p></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#F5F6F8"/>
-          <!-- papan di warung -->
-          <g transform="translate(40 40)">
-            <rect x="0" y="0" width="360" height="360" rx="22" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
-            <rect x="40" y="70" width="280" height="90" rx="14" fill="#fff" stroke="#0E1A33" stroke-width="5"/>
-            <text x="180" y="128" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="29" fill="#0E1A33">Warung Bu Tini</text>
-            <path d="M120 160V198M240 160V198" stroke="#0E1A33" stroke-width="5"/>
-            <rect x="40" y="198" width="280" height="110" fill="#EAF0FF" stroke="#0E1A33" stroke-width="5"/>
-            <text x="180" y="350" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="22" fill="#4A5672">di warung</text>
-          </g>
-          <path d="M416 230H440" stroke="#4A5672" stroke-width="6"/><path d="M430 214 446 230 430 246" stroke="#4A5672" stroke-width="6"/>
-          <!-- bagian atas halaman -->
-          <g transform="translate(450 40)">
-            <rect x="0" y="0" width="350" height="360" rx="22" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
-            <rect x="30" y="50" width="290" height="250" rx="16" fill="#fff" stroke="#0E1A33" stroke-width="5"/>
-            <rect x="30" y="50" width="290" height="70" rx="16" fill="#1E5BF6"/>
-            <circle cx="72" cy="85" r="18" fill="#fff"/>
-            <text x="104" y="95" font-family="Poppins" font-weight="700" font-size="26" fill="#fff">Warung Bu Tini</text>
-            <rect x="52" y="146" width="150" height="14" rx="7" fill="#9DB8FF"/><rect x="52" y="174" width="220" height="10" rx="5" fill="#DCE6FF"/><rect x="52" y="196" width="190" height="10" rx="5" fill="#DCE6FF"/>
-            <text x="175" y="350" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="22" fill="#4A5672">di website</text>
-          </g>
-        </svg>
-      </div>
-    </div>
+    <div class="ovl"><div class="map"><span class="a">Papan nama</span><span class="ar">=</span><span class="b">Bagian atas halaman</span></div>
+      <h2>Papan nama bilang: ini warung apa.</h2>
+      <p>Di website, bagian atas halaman memuat nama usaha dan logo.</p></div>
     <footer class="ftr"><span class="n">05 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 6 · RAK BARANG = DAFTAR PRODUK -->
-<section class="slide paper">
+<!-- 6 · RAK = DAFTAR PRODUK -->
+<section class="slide pano" data-i="5">
+  <svg class="pn"></svg>
   <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Barang ditata biar gampang dipilih</div>
-        <div class="map"><span class="a">Rak barang</span><span class="ar">=</span><span class="b">Daftar produk dan harga</span></div>
-        <h2>Pembeli milih sambil lihat harganya.</h2>
-        <p>Di website, setiap barang punya foto, nama, dan harga, dalam satu tempat yang rapi.</p></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
-          <rect x="70" y="110" width="700" height="14" rx="6" fill="#DCE6FF" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="70" y="260" width="700" height="14" rx="6" fill="#DCE6FF" stroke="#0E1A33" stroke-width="4"/>
-          <!-- barang atas -->
-          <rect x="110" y="46" width="70" height="64" rx="10" fill="#EAF0FF" stroke="#0E1A33" stroke-width="4"/><rect x="118" y="34" width="54" height="14" rx="6" fill="#1E5BF6" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="250" y="56" width="80" height="54" rx="8" fill="#FFD9C7" stroke="#0E1A33" stroke-width="4"/><path d="M250 76H330" stroke="#0E1A33" stroke-width="3"/>
-          <rect x="410" y="42" width="64" height="68" rx="10" fill="#fff" stroke="#0E1A33" stroke-width="4"/><rect x="418" y="30" width="48" height="14" rx="6" fill="#FF6B35" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="560" y="60" width="90" height="50" rx="8" fill="#EAF0FF" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="690" y="48" width="56" height="62" rx="10" fill="#FFD9C7" stroke="#0E1A33" stroke-width="4"/>
-          <!-- label harga -->
-          <g font-family="Poppins" font-weight="700" font-size="22" fill="#0E1A33">
-            <rect x="100" y="132" width="110" height="36" rx="8" fill="#fff" stroke="#0E1A33" stroke-width="3"/><text x="155" y="158" text-anchor="middle">Rp5.000</text>
-            <rect x="245" y="132" width="110" height="36" rx="8" fill="#fff" stroke="#0E1A33" stroke-width="3"/><text x="300" y="158" text-anchor="middle">Rp12.000</text>
-            <rect x="385" y="132" width="110" height="36" rx="8" fill="#fff" stroke="#0E1A33" stroke-width="3"/><text x="440" y="158" text-anchor="middle">Rp8.000</text>
-            <rect x="545" y="132" width="110" height="36" rx="8" fill="#fff" stroke="#0E1A33" stroke-width="3"/><text x="600" y="158" text-anchor="middle">Rp20.000</text>
-            <rect x="675" y="132" width="110" height="36" rx="8" fill="#fff" stroke="#0E1A33" stroke-width="3"/><text x="730" y="158" text-anchor="middle">Rp3.000</text>
-          </g>
-          <!-- barang bawah -->
-          <rect x="130" y="196" width="80" height="64" rx="10" fill="#fff" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="300" y="204" width="100" height="56" rx="8" fill="#EAF0FF" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="470" y="190" width="66" height="70" rx="10" fill="#FFD9C7" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="620" y="202" width="100" height="58" rx="8" fill="#fff" stroke="#0E1A33" stroke-width="4"/>
-          <text x="420" y="350" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="26" fill="#4A5672">rak di warung = halaman produk di website</text>
-          <text x="420" y="398" text-anchor="middle" font-family="Poppins" font-weight="400" font-size="22" fill="#6B7690">Contoh harga hanya ilustrasi.</text>
-        </svg>
-      </div>
-    </div>
+    <div class="ovl"><div class="map"><span class="a">Rak barang</span><span class="ar">=</span><span class="b">Daftar produk dan harga</span></div>
+      <h2>Pembeli milih sambil lihat harganya.</h2>
+      <p>Setiap barang punya foto, nama, dan harga, dalam satu tempat yang rapi.</p></div>
     <footer class="ftr"><span class="n">06 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 7 · MEJA KASIR = TOMBOL PESAN -->
-<section class="slide">
+<!-- 7 · KASIR = TOMBOL PESAN -->
+<section class="slide pano" data-i="6">
+  <svg class="pn"></svg>
   <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Pembeli sudah mau beli. Terus?</div>
-        <div class="map"><span class="a">Meja kasir</span><span class="ar">=</span><span class="b">Tombol pesan</span></div>
-        <h2>Pembeli harus tahu bayar dan pesan lewat mana.</h2>
-        <p>Di website, ini bisa berupa tombol WhatsApp dan keterangan cara bayar.</p></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#F5F6F8"/>
-          <!-- meja kasir -->
-          <rect x="60" y="250" width="330" height="130" rx="12" fill="#DCE6FF" stroke="#0E1A33" stroke-width="4"/>
-          <rect x="90" y="196" width="130" height="54" rx="8" fill="#fff" stroke="#0E1A33" stroke-width="4"/><path d="M110 218H200M110 234H170" stroke="#9DB8FF" stroke-width="5"/>
-          <rect x="250" y="214" width="110" height="36" rx="8" fill="#FFD9C7" stroke="#0E1A33" stroke-width="4"/>
-          <text x="225" y="422" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="22" fill="#4A5672">di warung</text>
-          <path d="M420 250H446" stroke="#4A5672" stroke-width="6"/><path d="M436 234 452 250 436 266" stroke="#4A5672" stroke-width="6"/>
-          <!-- HP dengan tombol -->
-          <rect x="500" y="40" width="250" height="360" rx="34" fill="#0E1A33"/>
-          <rect x="512" y="56" width="226" height="328" rx="26" fill="#fff"/>
-          <rect x="534" y="92" width="120" height="14" rx="7" fill="#1E5BF6"/><rect x="534" y="120" width="180" height="10" rx="5" fill="#DCE6FF"/><rect x="534" y="142" width="160" height="10" rx="5" fill="#DCE6FF"/>
-          <rect x="534" y="190" width="182" height="40" rx="10" fill="#EAF0FF"/><text x="625" y="217" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="19" fill="#1E5BF6">Transfer atau QRIS</text>
-          <rect x="534" y="290" width="182" height="62" rx="16" fill="#25D366"/><text x="625" y="330" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="24" fill="#fff">Pesan</text>
-          <text x="625" y="430" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="22" fill="#4A5672">di website</text>
-        </svg>
-      </div>
-    </div>
+    <div class="ovl"><div class="map"><span class="a">Meja kasir</span><span class="ar">=</span><span class="b">Tombol pesan</span></div>
+      <h2>Pembeli harus tahu bayar dan pesan lewat mana.</h2>
+      <p>Di website, ini bisa berupa tombol WhatsApp dan keterangan cara bayar.</p></div>
     <footer class="ftr"><span class="n">07 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- 8 · PAPAN BUKA = DIPASANG -->
-<section class="slide paper">
+<!-- 8 · BUKA = DEPLOY -->
+<section class="slide pano" data-i="7">
+  <svg class="pn"></svg>
   <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Semua sudah siap. Belum selesai.</div>
-        <div class="map"><span class="a">Papan "BUKA"</span><span class="ar">=</span><span class="b">Dipasang (deploy)</span></div>
-        <h2>Warung belum bisa didatangi kalau pintunya belum dibuka.</h2>
-        <p>Website juga begitu. Harus dipasang dulu, supaya bisa dibuka lewat alamatnya.</p></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
-          <g transform="translate(40 40)">
-            <rect x="0" y="0" width="360" height="380" rx="22" fill="#F5F6F8"/>
-            <use href="#warung" x="30" y="40" width="300" height="240"/>
-            <rect x="196" y="156" width="76" height="102" rx="4" fill="#1E5BF6" opacity="0"/>
-            <rect x="110" y="300" width="140" height="48" rx="10" fill="#E5484D" stroke="#0E1A33" stroke-width="4"/>
-            <text x="180" y="334" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="28" fill="#fff">TUTUP</text>
-            <text x="180" y="372" text-anchor="middle" font-family="Poppins" font-weight="500" font-size="20" fill="#4A5672"> </text>
-          </g>
-          <path d="M416 230H440" stroke="#4A5672" stroke-width="6"/><path d="M430 214 446 230 430 246" stroke="#4A5672" stroke-width="6"/>
-          <g transform="translate(450 40)">
-            <rect x="0" y="0" width="350" height="380" rx="22" fill="#F5F6F8"/>
-            <use href="#warung" x="25" y="40" width="300" height="240"/>
-            <rect x="110" y="300" width="140" height="48" rx="10" fill="#16A34A" stroke="#0E1A33" stroke-width="4"/>
-            <text x="180" y="334" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="28" fill="#fff">BUKA</text>
-          </g>
-        </svg>
-      </div>
-    </div>
+    <div class="ovl"><div class="map"><span class="a">Papan "BUKA"</span><span class="ar">=</span><span class="b">Dipasang (deploy)</span></div>
+      <h2>Warung belum bisa didatangi kalau pintunya belum dibuka.</h2>
+      <p>Website juga begitu. Harus dipasang dulu, supaya bisa dibuka lewat alamatnya.</p></div>
     <footer class="ftr"><span class="n">08 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
 <!-- 9 · PENUTUP + SENTUHAN DANOVA -->
-<section class="slide dark ink">
-  <div class="stage"><div data-hdr="D"></div>
-    <div class="split" style="justify-content:center;gap:40px">
-      <div class="txt"><div class="lbl pill">Jadi, ringkasnya</div><h2 style="font-size:60px">Punya warung itu gampang kalau semua bagiannya paham.</h2>
-        <p>Tanah sewaan, alamat, papan nama, rak, kasir, lalu pintunya dibuka. Kami bantu dari awal sampai pintunya terbuka, dan ingatkan kapan sewa tanah dan alamatnya habis.</p></div>
-      <span class="btn" style="align-self:flex-start;font-size:24px;padding:18px 30px"><svg><use href="#i-share"/></svg>Kirim ke teman yang baru merintis usaha</span>
-    </div>
+<section class="slide pano" data-i="8">
+  <svg class="pn"></svg>
+  <div class="stage"><div data-hdr="L"></div>
+    <div class="ovl"><div class="lbl pill">Jadi, ringkasnya</div><h2>Punya warung itu gampang kalau semua bagiannya paham.</h2>
+      <p>Tanah, alamat, papan nama, rak, kasir, lalu pintunya dibuka. Kami bantu dari awal sampai pintunya terbuka, dan ingatkan kapan sewa tanah dan alamatnya habis.</p>
+      <span class="btn blue" style="width:fit-content;font-size:24px;padding:18px 30px"><svg><use href="#i-share"/></svg>Kirim ke teman yang baru merintis usaha</span></div>
     <footer class="ftr"><span class="n">09 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
 <script src="../../../assets/js/slides.js"></script>
+<script>
+/* ===== ADEGAN PANORAMA (9720 x 1350). Koordinat global; tiap slide hanya memotong jendela 1080 px. ===== */
+(function(){
+  var W=9720,G=1040,N='#0E1A33',s='';
+  function R(x,y,w,h,f,st,sw,rx){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"'+(rx?' rx="'+rx+'"':'')+' fill="'+f+'"'+(st?' stroke="'+st+'" stroke-width="'+(sw||4)+'"':'')+'/>';}
+  function T(x,y,t,sz,fill,w,anc,ls){return '<text x="'+x+'" y="'+y+'" text-anchor="'+(anc||'middle')+'" font-family="Poppins" font-weight="'+(w||600)+'" font-size="'+sz+'" fill="'+fill+'"'+(ls?' letter-spacing="'+ls+'"':'')+'>'+t+'</text>';}
+  function K(x,y,w){return '<use href="#warung" x="'+x+'" y="'+y+'" width="'+w+'" height="'+(w*0.8)+'"/>';}
+  function tree(x,sc){sc=sc||1;return R(x-8*sc,G-90*sc,16*sc,90*sc,'#C9D2E3',N,3)+'<circle cx="'+x+'" cy="'+(G-120*sc)+'" r="'+(54*sc)+'" fill="#9DB8FF" stroke="'+N+'" stroke-width="4"/><circle cx="'+(x+22*sc)+'" cy="'+(G-96*sc)+'" r="'+(30*sc)+'" fill="#C9D8FF"/>';}
+  function lamp(x){return R(x-6,G-230,12,230,N)+'<path d="M'+x+' '+(G-230)+' h46" stroke="'+N+'" stroke-width="10" stroke-linecap="round"/>'+R(x+30,G-224,34,18,'#FFF3C9',N,4,6);}
+  function person(x,c){return '<circle cx="'+x+'" cy="'+(G-74)+'" r="16" fill="'+c+'"/><path d="M'+(x-18)+' '+G+'V'+(G-40)+'Q'+x+' '+(G-62)+' '+(x+18)+' '+(G-40)+'V'+G+'z" fill="'+c+'"/>';}
+  /* langit */
+  s+='<defs><linearGradient id="skyH" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="'+W+'" y2="0"><stop offset="0" stop-color="#CFE0FF"/><stop offset=".5" stop-color="#EAF0FF"/><stop offset=".84" stop-color="#FFE9DF"/><stop offset="1" stop-color="#FFC9AE"/></linearGradient>'
+    +'<linearGradient id="skyV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".8"/></linearGradient></defs>';
+  s+='<rect x="0" y="0" width="'+W+'" height="'+G+'" fill="url(#skyH)"/><rect x="0" y="480" width="'+W+'" height="'+(G-480)+'" fill="url(#skyV)"/>';
+  /* awan */
+  [[640,770,1],[1500,700,.8],[2900,620,1.1],[4300,690,.9],[5600,640,1],[7000,700,.8],[8200,640,1.1]].forEach(function(c){
+    s+='<g fill="#fff" opacity=".85"><ellipse cx="'+c[0]+'" cy="'+c[1]+'" rx="'+(110*c[2])+'" ry="'+(30*c[2])+'"/><ellipse cx="'+(c[0]+70*c[2])+'" cy="'+(c[1]-20*c[2])+'" rx="'+(70*c[2])+'" ry="'+(28*c[2])+'"/><ellipse cx="'+(c[0]-60*c[2])+'" cy="'+(c[1]-14*c[2])+'" rx="'+(60*c[2])+'" ry="'+(24*c[2])+'"/></g>';});
+  /* siluet kota jauh */
+  var seed=11,rn=function(){seed=(seed*9301+49297)%233280;return seed/233280;};
+  for(var x=0;x<W;x+=120){var h=60+rn()*150;s+='<rect x="'+x+'" y="'+(G-h)+'" width="'+(70+rn()*40)+'" height="'+h+'" fill="#B9C8EE" opacity=".35"/>';}
+  /* matahari terbenam */
+  s+='<circle cx="9490" cy="720" r="132" fill="#FF6B35" opacity=".92"/>';
+  /* tanah dan jalan */
+  s+=R(0,G,W,40,'#C9D2E3')+R(0,G+40,W,92,'#26324D')+'<path d="M0 '+(G+86)+'H'+W+'" stroke="#fff" stroke-width="6" stroke-dasharray="60 52" opacity=".85"/>'+R(0,G+132,W,218,'#EAF0FF');
+  /* pohon dan lampu jalan (penyambung antar slide) */
+  [150,900,3380,5260,6260,7440,8820,9560].forEach(function(x,i){s+=tree(x,i%2?.85:1);});
+  [380,1040,3300,4500,6400,7500,8780].forEach(function(x){s+=lamp(x);});
+  /* ===== S2: warung di atas petak tanah sewaan ===== */
+  s+=R(1190,G-22,1290,24,'#E7F0E0',N,4);
+  for(var f=1190;f<=2470;f+=100){s+='<path d="M'+f+' '+(G-22)+'V'+(G-84)+'" stroke="'+N+'" stroke-width="5"/>';}
+  s+='<path d="M1190 '+(G-70)+'H2470M1190 '+(G-44)+'H2470" stroke="'+N+'" stroke-width="4"/>';
+  s+=K(1330,575,620);
+  /* ===== S3: papan SEWA + ruang komputer ===== */
+  s+=R(2594,G-178,12,178,N)+R(2488,G-262,224,104,'#FF6B35',N,5,14)+T(2600,G-192,'SEWA',52,'#fff',700);
+  s+=R(2810,G-226,340,226,'#fff',N,5,14);
+  [0,1,2].forEach(function(i){var y=G-206+i*58;s+=R(2836,y,288,46,'#EAF0FF',N,4,8)+'<circle cx="2864" cy="'+(y+23)+'" r="9" fill="#16A34A"/>'+R(2890,y+15,190,16,'#9DB8FF',null,0,8);});
+  s+=T(2980,G-248,'komputer yang selalu menyala',26,'#4A5672',600);
+  /* ===== S4: papan nama jalan ===== */
+  s+=R(3778,640,24,G-640,'#C9D2E3',N,4);
+  s+=R(3550,550,480,140,'#fff',N,5,18)+'<path d="M3550 588V568Q3550 550 3568 550H4012Q4030 550 4030 568V588z" fill="#1E5BF6"/>'+T(3790,578,'ALAMAT',20,'#fff',600,'middle',3)+T(3790,660,'tokomu.id',58,N,700);
+  s+='<path d="M3580 726H3950L4000 768 3950 810H3580z" fill="#1E5BF6" stroke="'+N+'" stroke-width="5" stroke-linejoin="round"/>'+T(3780,779,'menuju warung',30,'#fff',600);
+  s+=K(4150,G-195-0,260);
+  /* ===== S5: warung besar + papan nama ===== */
+  s+=K(4510,515,700);
+  s+=R(4714,642,282,82,'#fff',N,5,12)+T(4855,693,'Warung Bu Tini',27,N,700);
+  s+='<ellipse cx="4855" cy="683" rx="190" ry="72" fill="none" stroke="#FF6B35" stroke-width="5" stroke-dasharray="14 10"/>';
+  /* ===== S6: potongan isi warung: rak ===== */
+  s+=R(5520,600,800,440,'#fff',N,6,20)+R(5520,985,800,55,'#DCE6FF',null,0,0);
+  [[780,'#FFD9C7'],[940,'#EAF0FF']].forEach(function(r,ri){
+    s+=R(5560,r[0],720,14,'#DCE6FF',N,4,6);
+    for(var i=0;i<5;i++){var x=5610+i*135,ih=48+(i*13+ri*7)%26;
+      s+=R(x,r[0]-ih,78,ih,(i%2?r[1]:'#fff'),N,4,10)+R(x+8,r[0]-ih-12,62,14,(i%2?'#1E5BF6':'#FF6B35'),N,4,6);
+      s+=R(x-17,r[0]+24,112,36,'#fff',N,3,8)+T(x+39,r[0]+50,'Rp'+[5,12,8,20,3][(i+ri*2)%5]+'.000',19,N,700);}
+  });
+  /* ===== S7: meja kasir + HP ===== */
+  s+=R(6620,G-200,440,200,'#DCE6FF',N,5,12)+R(6600,G-224,480,28,'#fff',N,5,8);
+  s+=R(6660,G-296,170,72,'#fff',N,4,10)+R(6682,G-276,120,12,'#9DB8FF',null,0,6)+R(6682,G-254,90,10,'#C9D8FF',null,0,5);
+  s+=R(6880,G-282,150,58,'#FFD9C7',N,4,10);
+  s+=R(7160,630,260,410,N,null,0,38)+R(7174,650,232,372,'#fff',null,0,28);
+  s+=R(7196,690,120,16,'#1E5BF6',null,0,8)+R(7196,720,180,10,'#C9D8FF',null,0,5)+R(7196,742,150,10,'#C9D8FF',null,0,5);
+  s+=R(7196,800,186,48,'#EAF0FF',null,0,12)+T(7289,832,'Transfer atau QRIS',20,'#1E5BF6',600);
+  s+=R(7196,926,186,64,'#25D366',null,0,18)+T(7289,968,'Pesan',28,'#fff',700);
+  /* ===== S8: warung dengan pintu terbuka + papan BUKA ===== */
+  s+=K(7860,575,620);
+  s+=R(8266,882,118,158,'#FFF3C9',N,5,4)+'<path d="M8266 882 8212 902V1052L8266 1040z" fill="#1E5BF6" stroke="'+N+'" stroke-width="5" stroke-linejoin="round"/>';
+  s+=R(8566,G-190,12,190,N)+R(8494,G-250,156,64,'#16A34A',N,5,12)+T(8572,G-206,'BUKA',34,'#fff',700);
+  s+='<g transform="rotate(-9 7720 '+(G-24)+')">'+R(7640,G-50,160,50,'#E5484D',N,4,8)+T(7720,G-14,'TUTUP',28,'#fff',700)+'</g>';
+  s+=person(8350,N)+person(8296,'#1E5BF6');
+  /* ===== S9: warung kecil menyala saat senja ===== */
+  s+=K(8960,755,380);
+  s+=R(9022,945,171,97,'#FFF3C9',null,0,6)+'<path d="M9107 945V1042" stroke="'+N+'" stroke-width="3"/>';
+  document.querySelectorAll('.pano').forEach(function(sec){
+    var i=+sec.dataset.i,sv=sec.querySelector('.pn');
+    sv.setAttribute('viewBox',(i*1080)+' 0 1080 1350');sv.setAttribute('width','1080');sv.setAttribute('height','1350');sv.innerHTML=s;});
+})();
+</script>
 </body></html>

@@ -9,11 +9,12 @@ Simpan post ini sebagai kamus pribadimu.
 #websiteumkm #jasapembuatanwebsite #domain #hosting #tipsbisnis
 
 ---
-ALT TEXT: Sembilan slide kamus istilah website dalam bahasa sehari-hari. Cover: daftar empat istilah teknis yang dicoret merah (Domain, Hosting, SEO, Deploy) beserta kata penggantinya. Slide 2: perbandingan kalimat teknis dan kalimat biasa. Slide 3: domain sama dengan alamat website, dengan kolom alamat tokomu.id. Slide 4: hosting sama dengan tempat file disimpan, dengan tiga komputer menyala dan label SEWA. Slide 5: SEO sama dengan mudah ditemukan di Google, dengan contoh hasil pencarian. Slide 6: responsive sama dengan enak dibuka di HP, laptop dan HP menampilkan halaman yang sama. Slide 7: admin sama dengan tempat mengganti harga sendiri. Slide 8: deploy sama dengan dipasang supaya bisa dibuka, dari upload yang belum dibuka ke yang sudah dibuka. Slide 9: ajakan bertanya dan simpan.
+ALT TEXT: Sembilan slide bergaya halaman kamus. Cover: enam istilah dicoret merah dengan kata penggantinya (domain, hosting, SEO, responsive, admin, deploy). Slide 2: kata pengantar dengan perbandingan kalimat teknis dan kalimat biasa. Slide 3 sampai 8: satu entri kamus per istilah dengan kata kepala besar, jenis kata, definisi, contoh, catatan, dan tab indeks di tepi kanan, di atas latar biru, persik, navy, dan biru muda bergantian. Slide 9: ajakan bertanya dan menyimpan.
 
 KREDIT: ilustrasi dibuat sendiri. Tidak ada foto. Nama "tokomu.id" dan harga hanya contoh.
 
 CATATAN UNTUK USER (jangan ikut diposting)
+- Versi 2 (variasi desain): halaman kamus bertipografi besar. Versi 1 ada di riwayat commit cb296d5.
 - Tipe: Soft (cara kerja Danova). Keluhan: K4. TANPA cerita klien, sesuai pilihanmu.
 - (cek) Slide 2: "sering kali orang ragu bikin website karena kata-katanya". Ini pengamatan, bukan survei, dan sudah diberi catatan di slide.
 - (cek) Slide 5: SEO. Dijelaskan sebagai "merapikan halaman supaya Google paham isinya", dengan catatan "tidak ada yang bisa menjamin urutan pertama". Jangan diubah jadi janji hasil.

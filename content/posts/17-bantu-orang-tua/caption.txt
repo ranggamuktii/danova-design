@@ -9,11 +9,12 @@ Kirim post ini ke teman yang lagi bantu orang tuanya jualan.
 #umkm #jualanonline #tipsjualan #websiteumkm
 
 ---
-ALT TEXT: Sembilan slide tentang cara membantu orang tua jualan online tanpa ribut. Cover: dua bubble obrolan anak dan ibu tentang pertanyaan pembeli. Slide 2: perbandingan kalimat yang biasa diucapkan dan yang biasa terdengar. Slide 3: obrolan WhatsApp menanyakan apa yang paling sering ditanya pembeli. Slide 4: ilustrasi foto produk dengan cahaya jendela dari samping. Slide 5: contoh catatan harga, jam buka, area antar, dan cara bayar. Slide 6: ilustrasi pencarian nama toko di Google. Slide 7: empat kalimat, dua yang dihindari dan dua yang dicoba. Slide 8: tiga langkah bertahap. Slide 9: ajakan kirim ke teman.
+ALT TEXT: Komik pendek 9 slide dengan dua tokoh, anak berhoodie biru dan ibu berbaju oranye. Cover: anak mengusulkan mencoba pelan-pelan. Bab 1: anak bilang harus online, ibu kesal, lalu terdengar seperti caranya salah. Bab 2: anak bertanya apa yang paling sering ditanya pembeli. Bab 3: foto produk dekat jendela. Bab 4: satu catatan harga yang dikirim ke pembeli. Bab 5: mencari nama toko di Google. Bab 6: empat panel kalimat yang dihindari dan yang dicoba. Bab 7: tiga perubahan bertahap tiap minggu. Bab 8: ibu bertanya soal halaman sendiri dan anak menyebut Danova.
 
 KREDIT: ilustrasi dan UI dibuat sendiri. Tidak ada foto. Nama toko dan isinya hanya contoh.
 
 CATATAN UNTUK USER (jangan ikut diposting)
+- Versi 2 (variasi desain): komik pendek dengan dua tokoh. Versi 1 ada di riwayat commit cb296d5.
 - Tipe: Soft (ada sentuhan jasa di slide 9 dan caption). Keluhan: K4. Isi berasal dari praktik umum, BUKAN cerita klien.
 - (cek) Slide 2: "biasanya karena kita langsung bilang 'harusnya begini'". Ini pengamatan umum, bukan hasil survei, dan sudah diberi catatan di slide.
 - (cek) Slide 4: cahaya jendela membantu foto produk. Ini praktik umum fotografi produk sederhana.

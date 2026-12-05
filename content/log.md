@@ -57,3 +57,11 @@ Update post 12 (2026-12-02): aset film dari user dipasang: cover foto Tony Stark
 | 17 | - | Carousel 9 | Soft | Kenapa ribut → tanya dulu → 3 bantuan (foto, catatan, Google) → cara ngomong → satu perubahan → bagian yang butuh ahli | Ilustrasi SVG + UI HTML | Bantu orang tua jualan, tanpa ribut. (K4) | Siap (cek 3 klaim) |
 | 19 | - | Carousel 9 | Soft (tanpa cerita klien) | Kamus 6 istilah dicoret → kata biasa: domain, hosting, SEO, responsive, admin, deploy | Ilustrasi SVG original | Kata teknis yang kami ganti. (K4) | Siap (cek 3 klaim) |
 Catatan: tanpa foto asli. Urutan jenis: 14 S, 16 S+soft, 17 Soft, 19 Soft. #15, #18, #20 belum dibuat; hard selling (#20) menunggu fakta soal layanan "cek website gratis" dan jumlah slot.
+
+### Variasi desain batch 14, 16, 17, 19 (V2, cabang design/14-20)
+Atas masukan "desainnya terlalu mirip", keempat post dirombak medium dan komposisinya (isi/copy tetap):
+- 14: layar WhatsApp mode gelap penuh + subtitle gaya Reels (tanpa kartu/judul di atas).
+- 16: panorama bersambung 9 slide (satu adegan jalan, langit pagi ke senja).
+- 17: komik pendek dengan dua tokoh (anak dan ibu), panel dan balon ucapan.
+- 19: halaman kamus (tipografi besar, blok warna penuh, tab indeks di tepi).
+V1 ada di commit cb296d5.

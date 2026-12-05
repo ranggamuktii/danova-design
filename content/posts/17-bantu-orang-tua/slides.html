@@ -3,213 +3,145 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../assets/css/editorial.css">
 <!-- Post #17 · SOFT (+ sentuhan jasa di slide 9) · Carousel 9 · K4 · Target: Gen Z yang membantu orang tua penjual
-     KONSEP: "Bantu pelan-pelan, bukan ganti semuanya." Dengar dulu -> tiga bantuan kecil -> cara bicara -> yang butuh ahli.
-     Tidak ada foto. Ilustrasi dan UI original. Isi diambil dari praktik umum, bukan cerita klien. -->
+     V2 (variasi): KOMIK PENDEK. Dua tokoh (anak dan ibu, digambar sendiri), panel berbingkai, balon ucapan, kotak narator.
+     Tiap slide = satu "bab" komik. Isi dari praktik umum, bukan cerita klien. Tidak ada foto. -->
 <style>
-.art{display:block;width:100%;height:100%;min-height:0;overflow:visible}
-.say{display:grid;gap:18px;width:100%}
-.say .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.say .bub2{padding:26px 28px;border-radius:24px;font:500 29px/1.4 'Poppins';display:grid;gap:10px;align-content:start}
-.say .no{background:#FDECEC;color:#7A1B1F}
-.say .ok{background:#E7F6EC;color:#0B5A29}
-.say b{font:700 20px 'Poppins';letter-spacing:.08em}
-.say .no b{color:#B42318} .say .ok b{color:#0F7A36}
-.steps3{display:grid;gap:16px;width:100%}
-.steps3 .card{display:grid;grid-template-columns:72px 1fr;gap:22px;align-items:center;padding:26px 30px}
-.steps3 .n{font:700 54px/1 'Poppins';color:var(--blue)}
-.steps3 h3{font-size:31px;color:var(--ink)} .steps3 p{font-size:24px;line-height:1.4}
-.tinyn{font:400 24px/1.4 'Poppins';color:var(--muted)}
+.slide.cmx{background:#F5F6F8}
+.cmx svg.cm{position:absolute;left:0;top:84px;overflow:visible}
+.cmx.dark{background:#0E1A33}
+.ttl9{position:absolute;left:0;right:0;top:92px}
+.ttl9 h1{font-size:76px;line-height:1.05;color:#fff}
 </style>
 </head><body>
+<svg id="defs" width="0" height="0" style="position:absolute"></svg>
 
-<!-- 1 · COVER -->
-<section class="slide dark ink">
+<section class="slide cmx dark" data-c="0">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Buat kamu yang orang tuanya jualan</div><h1 class="cover-title" style="font-size:96px">Bantu orang tua jualan, <span class="mk">tanpa ribut.</span></h1></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#16264A"/>
-          <!-- dua bubble obrolan -->
-          <rect x="70" y="60" width="430" height="120" rx="30" fill="#fff"/><path d="M110 180 90 218 150 180z" fill="#fff"/>
-          <text x="104" y="112" font-family="Poppins" font-weight="500" font-size="30" fill="#0E1A33">Bu, pembeli paling sering</text>
-          <text x="104" y="152" font-family="Poppins" font-weight="500" font-size="30" fill="#0E1A33">nanya apa?</text>
-          <rect x="340" y="240" width="430" height="120" rx="30" fill="#1E5BF6"/><path d="M730 360 750 398 690 360z" fill="#1E5BF6"/>
-          <text x="374" y="292" font-family="Poppins" font-weight="500" font-size="30" fill="#fff">Harga sama jam buka,</text>
-          <text x="374" y="332" font-family="Poppins" font-weight="500" font-size="30" fill="#fff">Nak. Tiap hari.</text>
-        </svg>
-      </div>
-    </div>
+    <div class="ttl9"><div class="lbl pill" style="margin-bottom:20px">Komik pendek · 8 bab</div><h1>Bantu orang tua jualan, <span class="mk">tanpa ribut.</span></h1></div>
+    <svg class="cm" id="c0" viewBox="0 0 840 620" width="840" height="620" style="top:370px"></svg>
     <footer class="ftr"><span class="n">01 / 09</span><span>Geser →</span></footer>
   </div>
 </section>
-
-<!-- 2 · KENAPA RIBUT -->
-<section class="slide paper">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Kenapa sering ribut</div><h2>Biasanya karena kita langsung bilang "harusnya begini".</h2>
-        <p>Orang tua sudah bertahun-tahun jualan dengan caranya. Kalimat itu terdengar seperti caranya salah.</p></div>
-      <div class="vis" style="align-items:center">
-        <div class="say">
-          <div class="bub2 no" style="border-radius:24px 24px 24px 6px"><b>YANG BIASA KITA UCAPKAN</b>"Zaman sekarang tuh harus online, Bu."</div>
-          <div class="bub2 ok" style="border-radius:24px 24px 6px 24px;margin-left:60px"><b>YANG BIASA DIDENGAR</b>"Cara Ibu selama ini dianggap salah."</div>
-        </div>
-      </div>
-      <p class="tinyn">Ini pola umum, bukan hasil survei.</p>
-    </div>
-    <footer class="ftr"><span class="n">02 / 09</span><span>@danovadigitalcom</span></footer>
-  </div>
-</section>
-
-<!-- 3 · MULAI DENGAN BERTANYA -->
-<section class="slide">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Langkah pertama</div><h2>Tanya dulu. Jangan langsung kasih saran.</h2>
-        <p>Pertanyaan paling berguna: pembeli biasanya nanya apa? Itu bahan semua perbaikan.</p></div>
-      <div class="vis" style="align-items:center">
-        <div class="hp" style="width:660px;height:100%"><div class="scr" style="--f:23px">
-          <div class="bar"><div class="ava">Ibu</div><div class="who"><b>Ibu</b><span>online</span></div></div>
-          <div class="msgs" style="gap:12px;padding:16px 20px">
-            <div class="m me">Bu, pembeli paling sering nanya apa?<small>19.40</small></div>
-            <div class="m">Harga, sama bisa kirim ke mana. Hampir tiap hari.<small>19.42</small></div>
-            <div class="m me">Oke, kita mulai dari situ ya Bu 🙏<small>19.43</small></div>
-          </div>
-        </div></div>
-      </div>
-    </div>
-    <footer class="ftr"><span class="n">03 / 09</span><span>@danovadigitalcom</span></footer>
-  </div>
-</section>
-
-<!-- 4 · BANTUAN 1: FOTO -->
-<section class="slide paper">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Bantuan 1 · Foto produk</div><h2>Foto dekat jendela, siang hari.</h2>
-        <p>Cahaya matahari yang masuk dari samping membuat produk terlihat lebih jelas, tanpa alat tambahan.</p></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
-          <!-- jendela dengan cahaya -->
-          <rect x="60" y="50" width="200" height="280" rx="12" fill="#FFF3C9" stroke="#0E1A33" stroke-width="5"/>
-          <path d="M160 50V330M60 190H260" stroke="#0E1A33" stroke-width="5"/>
-          <circle cx="160" cy="88" r="0"/>
-          <path d="M270 120 470 210M270 190 470 240M270 260 470 270" stroke="#FFD54A" stroke-width="5" stroke-dasharray="3 12"/>
-          <!-- meja + produk -->
-          <rect x="300" y="300" width="470" height="34" rx="8" fill="#DCE6FF" stroke="#0E1A33" stroke-width="4"/>
-          <path d="M340 334V400M730 334V400" stroke="#0E1A33" stroke-width="6"/>
-          <rect x="460" y="226" width="130" height="74" rx="12" fill="#FFD9C7" stroke="#0E1A33" stroke-width="4"/>
-          <path d="M460 252H590" stroke="#0E1A33" stroke-width="3"/>
-          <text x="525" y="283" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="22" fill="#0E1A33">keripik</text>
-          <!-- HP -->
-          <rect x="650" y="150" width="90" height="150" rx="14" fill="#0E1A33"/><rect x="658" y="162" width="74" height="122" rx="8" fill="#EAF0FF"/>
-          <text x="420" y="428" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="24" fill="#4A5672">cahaya dari samping, bukan lampu menyorot dari atas</text>
-        </svg>
-      </div>
-    </div>
-    <footer class="ftr"><span class="n">04 / 09</span><span>@danovadigitalcom</span></footer>
-  </div>
-</section>
-
-<!-- 5 · BANTUAN 2: SATU CATATAN -->
-<section class="slide">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Bantuan 2 · Satu catatan</div><h2>Tulis harga dan jam buka sekali saja.</h2>
-        <p>Simpan di satu catatan, lalu kirim sebagai gambar atau link. Tidak perlu diketik ulang tiap ada yang nanya.</p></div>
-      <div class="vis" style="align-items:center">
-        <div class="card" style="width:100%;padding:34px 36px;display:grid;gap:12px">
-          <div style="font:700 36px 'Poppins';color:var(--ink)">Keripik Bu Tini</div>
-          <div style="display:flex;justify-content:space-between;font:500 30px 'Poppins';padding:14px 0;border-top:1px solid var(--line)"><span>Harga</span><b style="color:var(--blue)">Rp15.000 / bungkus</b></div>
-          <div style="display:flex;justify-content:space-between;font:500 30px 'Poppins';padding:14px 0;border-top:1px solid var(--line)"><span>Jam buka</span><b style="color:var(--blue)">08.00-17.00</b></div>
-          <div style="display:flex;justify-content:space-between;font:500 30px 'Poppins';padding:14px 0;border-top:1px solid var(--line)"><span>Area antar</span><b style="color:var(--blue)">Bekasi</b></div>
-          <div style="display:flex;justify-content:space-between;font:500 30px 'Poppins';padding:14px 0;border-top:1px solid var(--line)"><span>Bayar</span><b style="color:var(--blue)">Transfer atau QRIS</b></div>
-        </div>
-      </div>
-      <p class="tinyn">Nama toko dan isi hanya contoh.</p>
-    </div>
-    <footer class="ftr"><span class="n">05 / 09</span><span>@danovadigitalcom</span></footer>
-  </div>
-</section>
-
-<!-- 6 · BANTUAN 3: CARI DI GOOGLE -->
-<section class="slide paper">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Bantuan 3 · Cari namanya</div><h2>Ketik nama tokonya di Google dan Maps.</h2>
-        <p>Lihat apa yang muncul, seperti pembeli yang baru tahu nama tokonya. Hasilnya jadi bahan obrolan, bukan bahan menyalahkan.</p></div>
-      <div class="vis" style="align-items:center">
-        <svg class="art" viewBox="0 0 840 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="0" y="0" width="840" height="460" rx="28" fill="#fff" stroke="#E3E7EE" stroke-width="2"/>
-          <rect x="70" y="60" width="700" height="80" rx="40" fill="#fff" stroke="#0E1A33" stroke-width="4"/>
-          <circle cx="126" cy="100" r="16" stroke="#4A5672" stroke-width="5"/><path d="M138 112 152 126" stroke="#4A5672" stroke-width="5"/>
-          <text x="180" y="112" font-family="Poppins" font-weight="500" font-size="32" fill="#0E1A33">Keripik Bu Tini Bekasi</text>
-          <!-- hasil -->
-          <rect x="70" y="180" width="700" height="62" rx="14" fill="#F5F6F8"/><rect x="96" y="198" width="260" height="14" rx="7" fill="#1E5BF6"/><rect x="96" y="220" width="420" height="10" rx="5" fill="#C9D2E3"/>
-          <rect x="70" y="262" width="700" height="62" rx="14" fill="#F5F6F8"/><rect x="96" y="280" width="200" height="14" rx="7" fill="#1E5BF6"/><rect x="96" y="302" width="360" height="10" rx="5" fill="#C9D2E3"/>
-          <rect x="70" y="344" width="700" height="62" rx="14" fill="#F5F6F8"/><rect x="96" y="362" width="300" height="14" rx="7" fill="#1E5BF6"/><rect x="96" y="384" width="440" height="10" rx="5" fill="#C9D2E3"/>
-          <circle cx="720" cy="212" r="22" fill="#FF6B35"/><path d="M720 202V222M710 212H730" stroke="#fff" stroke-width="4"/>
-        </svg>
-      </div>
-      <p class="tinyn">Tampilan hasil pencarian hanya ilustrasi.</p>
-    </div>
-    <footer class="ftr"><span class="n">06 / 09</span><span>@danovadigitalcom</span></footer>
-  </div>
-</section>
-
-<!-- 7 · CARA NGOMONG -->
-<section class="slide">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Cara ngomongnya</div><h2>Ganti "harusnya" dengan "gimana kalau".</h2></div>
-      <div class="vis" style="align-items:center">
-        <div class="say">
-          <div class="row">
-            <div class="bub2 no"><b>HINDARI</b>"Harusnya Ibu pakai website."</div>
-            <div class="bub2 ok"><b>COBA</b>"Bu, gimana kalau kita tulis harga sekali aja?"</div>
-          </div>
-          <div class="row">
-            <div class="bub2 no"><b>HINDARI</b>"Ibu ketinggalan zaman."</div>
-            <div class="bub2 ok"><b>COBA</b>"Pembeli sekarang suka cek dulu di HP, Bu."</div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <footer class="ftr"><span class="n">07 / 09</span><span>@danovadigitalcom</span></footer>
-  </div>
-</section>
-
-<!-- 8 · SATU PERUBAHAN KECIL -->
-<section class="slide paper">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill">Pelan-pelan</div><h2>Satu perubahan dulu. Lihat hasilnya.</h2>
-        <p>Kalau satu perubahan berhasil, orang tua yang minta perubahan berikutnya sendiri.</p></div>
-      <div class="vis" style="align-items:center">
-        <div class="steps3">
-          <div class="card"><div class="n">1</div><div><h3>Satu catatan harga</h3><p>Minggu ini saja. Lihat apakah yang nanya berkurang.</p></div></div>
-          <div class="card"><div class="n">2</div><div><h3>Foto yang lebih jelas</h3><p>Minggu depan. Pakai cahaya jendela.</p></div></div>
-          <div class="card"><div class="n">3</div><div><h3>Satu halaman sendiri</h3><p>Setelah dua hal itu jalan, baru pikirkan website.</p></div></div>
-        </div>
-      </div>
-    </div>
-    <footer class="ftr"><span class="n">08 / 09</span><span>@danovadigitalcom</span></footer>
-  </div>
-</section>
-
-<!-- 9 · PENUTUP + SENTUHAN DANOVA -->
-<section class="slide dark ink">
+<section class="slide cmx" data-c="1"><div class="stage"><div data-hdr="L"></div><svg class="cm" id="c1" viewBox="0 0 840 960" width="840" height="960"></svg><footer class="ftr"><span class="n">02 / 09</span><span>@danovadigitalcom</span></footer></div></section>
+<section class="slide cmx" data-c="2"><div class="stage"><div data-hdr="L"></div><svg class="cm" id="c2" viewBox="0 0 840 960" width="840" height="960"></svg><footer class="ftr"><span class="n">03 / 09</span><span>@danovadigitalcom</span></footer></div></section>
+<section class="slide cmx" data-c="3"><div class="stage"><div data-hdr="L"></div><svg class="cm" id="c3" viewBox="0 0 840 960" width="840" height="960"></svg><footer class="ftr"><span class="n">04 / 09</span><span>@danovadigitalcom</span></footer></div></section>
+<section class="slide cmx" data-c="4"><div class="stage"><div data-hdr="L"></div><svg class="cm" id="c4" viewBox="0 0 840 960" width="840" height="960"></svg><footer class="ftr"><span class="n">05 / 09</span><span>@danovadigitalcom</span></footer></div></section>
+<section class="slide cmx" data-c="5"><div class="stage"><div data-hdr="L"></div><svg class="cm" id="c5" viewBox="0 0 840 960" width="840" height="960"></svg><footer class="ftr"><span class="n">06 / 09</span><span>@danovadigitalcom</span></footer></div></section>
+<section class="slide cmx" data-c="6"><div class="stage"><div data-hdr="L"></div><svg class="cm" id="c6" viewBox="0 0 840 960" width="840" height="960"></svg><footer class="ftr"><span class="n">07 / 09</span><span>@danovadigitalcom</span></footer></div></section>
+<section class="slide cmx" data-c="7"><div class="stage"><div data-hdr="L"></div><svg class="cm" id="c7" viewBox="0 0 840 960" width="840" height="960"></svg><footer class="ftr"><span class="n">08 / 09</span><span>@danovadigitalcom</span></footer></div></section>
+<section class="slide cmx dark" data-c="8">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="split" style="justify-content:center;gap:40px">
-      <div class="txt"><div class="lbl pill">Bagian yang butuh orang paham</div><h2 style="font-size:60px">Halaman sendiri dengan alamat sendiri itu bagian kami.</h2>
-        <p>Kalau Bapak atau Ibu sudah siap ke tahap itu, kami bantu pelan-pelan, dengan bahasa yang gampang. Kamu cukup menemani.</p></div>
-      <span class="btn" style="align-self:flex-start;font-size:24px;padding:18px 30px"><svg><use href="#i-share"/></svg>Kirim ke teman yang lagi bantu orang tuanya</span>
-    </div>
+    <svg class="cm" id="c8" viewBox="0 0 840 760" width="840" height="760"></svg>
+    <span class="btn" style="position:absolute;left:0;top:872px;font-size:24px;padding:18px 30px"><svg><use href="#i-share"/></svg>Kirim ke teman yang lagi bantu orang tuanya</span>
     <footer class="ftr"><span class="n">09 / 09</span><span>@danovadigitalcom</span></footer>
   </div>
 </section>
 
 <script src="../../../assets/js/slides.js"></script>
+<script>
+var N='#0E1A33',BL='#1E5BF6',OR='#FF6B35';
+/* ---------- tokoh: anak (hoodie biru) dan ibu (baju oranye, rambut disanggul) ---------- */
+function face(m,brow){
+  var mo={smile:'<path d="M80 126Q100 146 120 126" fill="none" stroke="'+N+'" stroke-width="5" stroke-linecap="round"/>',
+    flat:'<path d="M84 130H116" stroke="'+N+'" stroke-width="5" stroke-linecap="round"/>',
+    frown:'<path d="M82 138Q100 120 118 138" fill="none" stroke="'+N+'" stroke-width="5" stroke-linecap="round"/>',
+    wavy:'<path d="M80 130Q90 122 100 130T120 130" fill="none" stroke="'+N+'" stroke-width="5" stroke-linecap="round"/>',
+    open:'<path d="M86 122Q100 150 114 122z" fill="#fff" stroke="'+N+'" stroke-width="5" stroke-linejoin="round"/>'}[m];
+  var br=brow==='frown'?'<path d="M62 82 88 90M138 82 112 90" stroke="'+N+'" stroke-width="5" stroke-linecap="round"/>':
+         brow==='up'?'<path d="M64 82Q76 74 88 82M112 82Q124 74 136 82" fill="none" stroke="'+N+'" stroke-width="4" stroke-linecap="round"/>':'';
+  return '<circle cx="76" cy="102" r="6.5" fill="'+N+'"/><circle cx="124" cy="102" r="6.5" fill="'+N+'"/>'+br+mo;
+}
+function sym(id,top,skin,hair,bun,m,brow){
+  var h=bun?'<circle cx="100" cy="24" r="26" fill="'+hair+'" stroke="'+N+'" stroke-width="4"/><path d="M36 102Q32 30 100 32Q168 30 164 102Q148 62 100 64Q52 62 36 102z" fill="'+hair+'" stroke="'+N+'" stroke-width="4" stroke-linejoin="round"/>':
+            '<path d="M38 96Q38 28 100 30Q162 28 162 96Q142 66 100 68Q58 66 38 96z" fill="'+hair+'" stroke="'+N+'" stroke-width="4" stroke-linejoin="round"/>';
+  return '<symbol id="'+id+'" viewBox="0 0 200 250"><path d="M16 250Q16 170 100 160Q184 170 184 250z" fill="'+top+'" stroke="'+N+'" stroke-width="5" stroke-linejoin="round"/>'
+    +'<rect x="84" y="138" width="32" height="30" fill="'+skin+'" stroke="'+N+'" stroke-width="4"/><circle cx="100" cy="98" r="62" fill="'+skin+'" stroke="'+N+'" stroke-width="5"/>'+h+face(m,brow)+'</symbol>';
+}
+var A='#FFD9B8',I='#E8B48A',D='';
+[['anakS','smile'],['anakF','flat'],['anakW','wavy'],['anakR','frown','frown'],['anakO','open']].forEach(function(c){D+=sym(c[0],BL,A,N,false,c[1],c[2]);});
+[['ibuS','smile'],['ibuF','flat'],['ibuC','frown','frown'],['ibuO','open'],['ibuW','wavy']].forEach(function(c){D+=sym(c[0],OR,I,'#3B2A24',true,c[1],c[2]);});
+document.getElementById('defs').innerHTML='<defs>'+D+'</defs>';
+/* ---------- helper gambar ---------- */
+function R(x,y,w,h,f,s,sw,rx){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+(rx||0)+'" fill="'+f+'"'+(s?' stroke="'+s+'" stroke-width="'+(sw||4)+'"':'')+'/>';}
+function T(x,y,t,sz,f,w,a){return '<text x="'+x+'" y="'+y+'" text-anchor="'+(a||'start')+'" font-family="Poppins" font-weight="'+(w||500)+'" font-size="'+sz+'" fill="'+f+'">'+t+'</text>';}
+function C(id,x,y,w){return '<use href="#'+id+'" x="'+x+'" y="'+y+'" width="'+w+'" height="'+(w*1.25)+'"/>';}
+function P(x,y,w,h,bg){return R(x,y,w,h,bg,N,5,18);}
+function B(x,y,w,lines,tx,ty,fs){fs=fs||30;var lh=fs*1.32,h=lines.length*lh+28,s='';
+  ty=Math.max(ty,y+h+36);var tipx=Math.max(x+36,Math.min(tx,x+w-36)),bx=Math.max(x+28,Math.min(tipx-18,x+w-68));
+  s+='<polygon points="'+bx+','+(y+h-3)+' '+(bx+38)+','+(y+h-3)+' '+tipx+','+ty+'" fill="#fff" stroke="'+N+'" stroke-width="4" stroke-linejoin="round"/>';
+  s+=R(x,y,w,h,'#fff',N,4,20)+R(bx+4,y+h-8,30,10,'#fff');
+  lines.forEach(function(l,i){s+=T(x+22,y+14+(i+1)*lh-6,l,fs,N,500);});return s;}
+function TT(t){return R(0,0,840,72,N,null,0,16)+T(26,47,t,28,'#fff',600);}
+function NR(y,h,lines,note){var s=R(0,y,840,h,'#FFE9DF',N,5,18),y0=note?50:Math.round((h-lines.length*44)/2+34);
+  lines.forEach(function(l,i){s+=T(28,y+y0+i*44,l,34,N,600);});if(note)s+=T(28,y+h-24,note,22,'#6B7690',400);return s;}
+function set(id,s){document.getElementById(id).innerHTML=s;}
+/* ---------- BAB 0: COVER ---------- */
+set('c0',P(0,0,840,620,'#EAF0FF')+C('anakS',20,300,260)+C('ibuF',560,300,260)+B(150,30,380,['Bu, gimana kalau kita','coba pelan-pelan?'],150,330)+B(360,190,330,['...Coba ya, Nak.'],660,340));
+/* ---------- BAB 1: KENAPA RIBUT ---------- */
+set('c1',TT('BAB 1 · Kenapa sering ribut')
+  +P(0,88,840,330,'#EAF0FF')+C('anakS',16,176,190)+C('ibuC',634,176,190)
+  +B(200,102,360,['Bu, zaman sekarang','tuh harus online!'],130,210)+B(330,244,330,['Ibu udah puluhan','tahun gini, Nak.'],690,290)
+  +P(0,436,840,330,'#FFE9DF')+C('anakW',16,524,190)+C('ibuC',634,524,190)
+  +B(220,452,340,['Lho, kok Ibu','malah kesel?'],130,560)
+  +NR(784,176,['Niatnya baik. Tapi terdengar seperti:','"caramu selama ini salah."'],'Ini pola umum, bukan hasil survei.'));
+/* ---------- BAB 2: TANYA DULU ---------- */
+set('c2',TT('BAB 2 · Tanya dulu')
+  +P(0,88,840,330,'#EAF0FF')+C('anakS',16,176,190)+C('ibuF',634,176,190)
+  +B(210,106,400,['Bu, pembeli paling sering','nanya apa?'],120,200)
+  +P(0,436,840,330,'#E7F6EC')+C('anakS',16,524,190)+C('ibuS',634,524,190)
+  +B(150,452,500,['Harga sama bisa kirim ke mana.','Hampir tiap hari, Nak.'],690,550)
+  +NR(784,176,['Tanya dulu, jangan langsung kasih saran.','Jawabannya jadi bahan semua perbaikan.']));
+/* ---------- BAB 3: FOTO ---------- */
+set('c3',TT('BAB 3 · Bantuan 1: foto produk')
+  +P(0,88,840,330,'#EAF0FF')
+  +R(560,120,220,210,'#FFF3C9',N,5,10)+'<path d="M670 120V330M560 225H780" stroke="'+N+'" stroke-width="5"/>'
+  +'<path d="M540 200 380 250M540 250 380 280M540 300 380 310" stroke="#FFD54A" stroke-width="5" stroke-dasharray="3 12"/>'
+  +R(300,340,480,26,'#DCE6FF',N,4,6)+R(430,290,120,50,'#FFD9C7',N,4,10)+T(490,324,'keripik',22,N,700,'middle')
+  +C('anakS',16,176,190)+R(180,290,56,92,N,null,0,10)+R(186,298,44,70,'#EAF0FF',null,0,6)
+  +B(210,102,330,['Coba difoto dekat','jendela, Bu.'],100,200)
+  +P(0,436,840,330,'#E7F6EC')+C('ibuO',634,524,190)
+  +R(80,470,260,250,'#fff',N,5,16)+R(106,494,208,150,'#FFF3C9',null,0,8)+R(190,544,50,50,'#FFD9C7',N,3,8)+R(106,664,120,14,'#9DB8FF',null,0,7)+R(106,688,170,10,'#C9D8FF',null,0,5)
+  +B(370,452,340,['Kok jadi lebih','jelas ya?'],700,540)
+  +NR(784,176,['Foto dekat jendela, siang hari.','Cahaya dari samping, tanpa alat tambahan.']));
+/* ---------- BAB 4: SATU CATATAN ---------- */
+set('c4',TT('BAB 4 · Bantuan 2: satu catatan')
+  +P(0,88,840,330,'#EAF0FF')+C('anakS',16,176,190)
+  +R(520,112,290,290,'#fff',N,5,14)+T(540,152,'Keripik Bu Tini',26,N,700)+'<path d="M540 168H790" stroke="#E3E7EE" stroke-width="3"/>'
+  +T(540,204,'Harga  Rp15.000',24,N,500)+T(540,244,'Buka  08.00-17.00',24,N,500)+T(540,284,'Antar  Bekasi',24,N,500)+T(540,324,'Bayar  Transfer/QRIS',24,N,500)
+  +B(200,104,310,['Tulis sekali aja, Bu:','harga, jam buka,','area antar, bayar.'],110,210)
+  +P(0,436,840,330,'#E7F6EC')+C('ibuS',634,524,190)
+  +R(70,470,300,150,'#DCF8C6',N,4,18)+T(90,516,'Info lengkap ada di',24,N,500)+T(90,552,'sini ya kak 🙏',24,N,500)
+  +R(140,636,230,82,'#fff',N,4,18)+T(160,686,'Oke Bu, makasih!',24,N,500)
+  +B(400,452,230,['Nggak ngetik','lagi!'],690,530)
+  +NR(784,176,['Tulis sekali, lalu kirim sebagai','gambar atau link.'],'Nama toko dan isi hanya contoh.'));
+/* ---------- BAB 5: CARI NAMANYA ---------- */
+set('c5',TT('BAB 5 · Bantuan 3: cari namanya')
+  +P(0,88,840,330,'#EAF0FF')+C('anakS',16,176,190)
+  +R(400,150,380,200,'#fff',N,5,14)+R(420,170,340,52,'#fff',N,4,26)+'<circle cx="448" cy="196" r="10" fill="none" stroke="#4A5672" stroke-width="4"/>'+T(470,205,'Keripik Bu Tini Bekasi',20,N,500)
+  +R(420,240,340,26,'#EAF0FF',null,0,6)+R(420,274,340,26,'#EAF0FF',null,0,6)+R(420,308,340,26,'#EAF0FF',null,0,6)
+  +B(210,104,300,['Coba kita cari nama','tokonya, Bu.'],100,200)
+  +P(0,436,840,330,'#E7F6EC')+C('ibuO',634,524,190)
+  +B(150,452,440,['Oh, jadi begini yang','dilihat pembeli ya.'],660,540)
+  +NR(784,176,['Cari nama tokonya di Google dan Maps.','Hasilnya jadi bahan obrolan, bukan menyalahkan.'],'Tampilan pencarian hanya ilustrasi.'));
+/* ---------- BAB 6: CARA NGOMONG (2x2) ---------- */
+function mini(x,y,bg,lbl,ok,ch,lines){var s=P(x,y,415,330,bg);s+=R(x+14,y+14,lbl.length*16+36,36,ok?'#16A34A':'#E5484D',null,0,18)+T(x+32,y+40,lbl,20,'#fff',700);
+  s+=C(ch,x+20,y+330-160,128)+B(x+146,y+60,262,lines,x+84,y+330-168,23);return s;}
+set('c6',TT('BAB 6 · Cara ngomongnya')
+  +mini(0,88,'#FDECEC','HINDARI',false,'anakR',['"Harusnya Ibu','pakai website."'])+mini(425,88,'#E7F6EC','COBA',true,'anakS',['"Bu, gimana','kalau kita tulis','harga sekali aja?"'])
+  +mini(0,436,'#FDECEC','HINDARI',false,'anakR',['"Ibu ketinggalan','zaman."'])+mini(425,436,'#E7F6EC','COBA',true,'anakS',['"Pembeli sekarang','suka cek dulu','di HP, Bu."'])
+  +NR(784,176,['Ganti "harusnya" dengan','"gimana kalau".']));
+/* ---------- BAB 7: PELAN-PELAN ---------- */
+function strip(y,n,t1,t2,ch,bg){return P(0,y,840,215,bg)+T(36,y+130,n,110,BL,700)+T(150,y+86,t1,34,N,600)+T(150,y+130,t2,28,'#4A5672',500)+C(ch,670,y+44,150);}
+set('c7',TT('BAB 7 · Pelan-pelan')
+  +strip(88,'1','Minggu 1: satu catatan harga','Lihat apakah yang nanya berkurang.','ibuF','#EAF0FF')
+  +strip(318,'2','Minggu 2: foto lebih jelas','Pakai cahaya jendela.','ibuS','#E7F6EC')
+  +strip(548,'3','Minggu 3: satu halaman sendiri','Setelah dua hal tadi jalan.','ibuO','#FFF3C9')
+  +NR(784,176,['Satu perubahan dulu. Kalau berhasil,','orang tua yang minta berikutnya.']));
+/* ---------- BAB 8: PENUTUP ---------- */
+set('c8',TT('BAB 8 · Bagian yang butuh orang paham')
+  +P(0,88,840,520,'#EAF0FF')+C('anakS',24,300,260)+C('ibuO',556,300,260)
+  +B(150,110,520,['Nak, yang halaman sendiri','itu gimana?'],640,310)
+  +B(30,224,480,['Itu bagian Danova, Bu.','Mereka jelasin pelan-pelan.'],120,330)
+  +R(0,626,840,124,'#FFE9DF',N,5,18)+T(28,680,'Halaman sendiri dengan alamat sendiri',32,N,600)+T(28,722,'itu bagian kami.',32,N,600));
+</script>
 </body></html>

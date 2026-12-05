@@ -9,11 +9,12 @@ Kirim video ini ke ibumu, biar jarinya istirahat dari ngetik.
 #jualanonline #umkm #tipsjualan #websiteumkm
 
 ---
-ALT TEXT: Reels 8 frame, 1080x1920. Frame 1: tumpukan notifikasi WhatsApp yang semuanya menanyakan harga. Frame 2: chat tiga pembeli menanyakan harga dengan jawaban sama persis. Frame 3: daftar pertanyaan lain (jam buka, kirim ke Bekasi, cara bayar, stok). Frame 4: teks besar "Itu bukan jualan. Itu ngetik." di latar biru. Frame 5: empat kotak jawaban (harga, jam buka, area antar, cara bayar). Frame 6: contoh halaman toko berisi keempat jawaban dan tombol pesan lewat WhatsApp. Frame 7: chat pembeli yang langsung memesan 10 bungkus. Frame 8: ajakan kirim ke ibu.
+ALT TEXT: Reels 8 frame, 1080x1920, tampilan layar WhatsApp mode gelap dengan subtitle di bawah. Frame 1: daftar chat berisi tujuh pembeli, enam di antaranya menanyakan harga, semua dengan lencana belum dibaca. Frame 2: percakapan tiga pembeli menanyakan harga dengan jawaban sama persis. Frame 3: empat pertanyaan lain dan kolom ketik terisi jawaban. Frame 4: gelembung tiga titik tanda sedang mengetik. Frame 5: pesan catatan berisi empat jawaban (harga, jam buka, area antar, cara bayar). Frame 6: pratinjau link halaman toko dalam chat. Frame 7: pembeli langsung memesan 10 bungkus. Frame 8: layar teruskan pesan dengan Ibu terpilih.
 
 KREDIT: ilustrasi dan UI dibuat sendiri. Tidak ada foto. Nama toko, harga, dan alamat web hanya contoh.
 
 CATATAN UNTUK USER (jangan ikut diposting)
+- Versi 2 (variasi desain): layar WhatsApp mode gelap penuh dengan subtitle gaya Reels. Versi 1 ada di riwayat commit cb296d5.
 - Tipe: Sharing. Soft sentuhan hanya satu kalimat di caption ("kami di Danova biasa mengerjakannya"). Boleh dihapus kalau mau murni sharing.
 - Format Reels: frame sudah jadi sebagai PNG 1080x1920, naskah lisan dan durasi ada di script.md.
 - Skrip hookscore.py dan beats.py belum bisa dijalankan (Python belum terpasang). Durasi dihitung manual, sekitar 33 detik.

@@ -9,11 +9,12 @@ Simpan post ini atau kirim ke teman yang baru merintis usaha.
 #websiteumkm #domain #hosting #jasapembuatanwebsite #tipsbisnis
 
 ---
-ALT TEXT: Sembilan slide tentang website dengan analogi warung. Cover: ilustrasi warung berkanopi oranye. Slide 2: warung sama dengan website. Slide 3: tanah sewaan dengan papan SEWA sama dengan hosting. Slide 4: papan nama jalan tokomu.id sama dengan domain. Slide 5: papan nama warung dibandingkan bagian atas halaman website. Slide 6: rak barang dengan label harga sama dengan daftar produk. Slide 7: meja kasir dibandingkan HP dengan tombol pesan. Slide 8: warung dengan papan TUTUP lalu papan BUKA, sama dengan dipasang atau deploy. Slide 9: ringkasan dan ajakan kirim ke teman yang baru merintis usaha.
+ALT TEXT: Sembilan slide panorama bersambung. Satu adegan jalan dengan warung yang menyambung antar slide, langit berubah dari pagi ke senja. Cover: jalan kosong dengan lampu dan pohon. Slide 2: warung berkanopi oranye (warung sama dengan website). Slide 3: papan SEWA dan ruang komputer menyala (tanah sewaan sama dengan hosting). Slide 4: papan nama jalan tokomu.id (alamat sama dengan domain). Slide 5: papan nama warung disorot (bagian atas halaman). Slide 6: potongan isi warung dengan rak dan label harga (daftar produk). Slide 7: meja kasir dan HP dengan tombol Pesan. Slide 8: warung berpintu terbuka dengan papan BUKA dan papan TUTUP di tanah (dipasang atau deploy). Slide 9: warung menyala saat senja dan ajakan kirim ke teman.
 
 KREDIT: semua ilustrasi dibuat sendiri (SVG). Tidak ada foto. Nama "tokomu.id", "Warung Bu Tini", dan harga hanya contoh.
 
 CATATAN UNTUK USER (jangan ikut diposting)
+- Versi 2 (variasi desain): panorama bersambung antar slide. Versi 1 ada di riwayat commit cb296d5.
 - Tipe: Sharing dengan sentuhan soft di slide 9 dan caption. Keluhan: K4. Dibuat sebagai lanjutan post 13 (restoran) dengan analogi yang lebih akrab untuk orang tua.
 - (cek) Slide 4: "alamat disewa, biasanya per tahun". Masa berlaku bisa berbeda per penyedia dan jenis domain.
 - (cek) Slide 3: "kalau sewanya habis, warung harus tutup". Sebagian penyedia memberi masa tenggang sebelum website mati.

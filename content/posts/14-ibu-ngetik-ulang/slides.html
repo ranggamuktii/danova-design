@@ -2,186 +2,202 @@
 <html lang="id"><head><meta charset="utf-8"><title>14 Ibumu Ngetik Ulang</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../assets/css/editorial.css">
-<!-- Post #14 · Sharing (relate, humor halus) · REELS 1080x1920, 8 frame · K12 (pertanyaan yang sama tiap hari) · Target: Gen Z yang kirim ke orang tua penjual
-     KONSEP: "Ibumu ngetik, bukan jualan." Chat berulang -> itu-itu aja jawabannya -> tulis sekali di satu halaman -> kirim ke ibumu.
-     Naskah lisan + durasi ada di script.md. Nama toko dan harga hanya contoh. Tanpa foto, UI dibuat HTML. -->
+<!-- Post #14 · Sharing (relate, humor halus) · REELS 1080x1920, 8 frame · K12 · Target: Gen Z yang kirim ke orang tua penjual
+     V2 (variasi): LAYAR WHATSAPP MODE GELAP TAMPIL PENUH + SUBTITLE GAYA REELS. Tidak ada kartu/pill/judul di atas.
+     Yang bercerita adalah UI-nya (daftar chat, thread, indikator mengetik, pratinjau link, layar teruskan). Nama toko dan isi hanya contoh. -->
 <style>
-.slide.reel .split{gap:48px}
-.stackn{display:grid;gap:18px;width:100%}
-.stackn .notif{padding:26px 28px;border-radius:28px}
-.stackn .notif img{width:58px;height:58px}
-.stackn .notif .hd{font-size:28px} .stackn .notif .hd span{font-size:22px}
-.stackn .notif p{font-size:32px;margin-top:4px}
-.hp.big{width:760px}
-.hp.big .m{font-size:32px;max-width:88%}
-.hp.big .bar b{font-size:30px}
-.x3{position:absolute;right:0;top:-6px;font:700 40px 'Poppins';color:var(--red);background:#fff;border:4px solid var(--red);border-radius:16px;padding:6px 22px;transform:rotate(6deg)}
-.qs{display:grid;gap:20px;width:100%}
-.qs .card{padding:28px 32px;display:flex;align-items:center;gap:24px}
-.qs .card .q{font:500 38px/1.3 'Poppins';color:var(--ink)}
-.qs .card small{margin-left:auto;font:500 24px 'Poppins';color:var(--muted);text-align:right;white-space:nowrap}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
-.tiles .card{padding:34px 30px;display:grid;gap:10px;align-content:start}
-.tiles .k{font:700 46px/1 'Poppins';letter-spacing:-.02em}
-.tiles .v{font:500 30px/1.35 'Poppins';color:var(--ink)}
-.mega2{font:700 168px/.98 'Poppins';letter-spacing:-.05em;color:#fff}
-.pg{width:100%;overflow:hidden}
-.pg .hd{padding:22px 28px;background:var(--soft);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;font:500 26px 'Poppins';color:var(--muted)}
-.pg .hd i{width:14px;height:14px;border-radius:50%;background:#D5DAE3}
-.pg .bd{padding:34px 34px 38px;display:grid;gap:18px}
-.pg h3{font-size:44px;color:var(--ink)}
-.pg .row2{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-top:1px solid var(--line);font:500 32px 'Poppins';color:var(--ink)}
-.pg .row2 b{font-weight:600;color:var(--blue)}
-.pg .wa{margin-top:8px;display:flex;align-items:center;justify-content:center;gap:12px;background:#25D366;color:#fff;font:600 32px 'Poppins';border-radius:18px;padding:22px}
-.wa-ic{width:34px;height:34px}
-.tinynote{font:400 24px/1.4 'Poppins';color:var(--muted)}
-.dark .tinynote{color:rgba(255,255,255,.7)}
+.slide.reel{background:radial-gradient(900px 700px at 50% 30%,#0E1F2A,#050A12 70%)}
+.wa{position:absolute;left:0;top:96px;width:840px;height:1130px;border-radius:46px;overflow:hidden;background:#0B141A;box-shadow:0 24px 50px -20px rgba(0,0,0,.8);border:2px solid #1F2C34;display:flex;flex-direction:column}
+.wa .top{height:124px;background:#202C33;display:flex;align-items:center;gap:20px;padding:0 28px;flex:none}
+.wa .av{width:72px;height:72px;border-radius:50%;background:#6B7C85;display:grid;place-items:center;font:600 30px 'Poppins';color:#fff;flex:none}
+.wa .nm{font:600 34px/1.1 'Poppins';color:#E9EDEF} .wa .st{font:400 24px 'Poppins';color:#8696A0}
+.wa .ttl{font:600 40px 'Poppins';color:#E9EDEF}
+.wa .body{padding:26px 22px;display:flex;flex-direction:column;gap:16px;flex:1;min-height:0;overflow:hidden}
+.msg{max-width:80%;padding:18px 22px 12px;border-radius:20px;font:400 34px/1.35 'Poppins';color:#E9EDEF;background:#202C33;align-self:flex-start}
+.msg.me{align-self:flex-end;background:#005C4B}
+.msg small{display:block;text-align:right;font:400 20px 'Poppins';color:#8696A0;margin-top:2px}
+.msg .tk{color:#53BDEB}
+.inp{height:104px;background:#202C33;display:flex;align-items:center;gap:16px;padding:0 20px;flex:none}
+.inp .bx{flex:1;height:64px;border-radius:32px;background:#2A3942;display:flex;align-items:center;padding:0 26px;font:400 30px 'Poppins';color:#8696A0}
+.inp .bx.on{color:#E9EDEF}
+.inp .sd{width:64px;height:64px;border-radius:50%;background:#00A884;display:grid;place-items:center}
+.inp .sd svg{width:30px;height:30px;fill:#fff}
+.row{display:flex;align-items:center;gap:22px;padding:20px 24px;border-bottom:1px solid #1F2C34}
+.row .t{flex:1;min-width:0} .row b{display:block;font:600 33px 'Poppins';color:#E9EDEF}
+.row span{display:block;font:400 28px 'Poppins';color:#8696A0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .tm{text-align:right;flex:none} .row .tm i{display:inline-grid;place-items:center;min-width:42px;height:42px;border-radius:21px;background:#00A884;color:#0B141A;font:700 24px 'Poppins';font-style:normal;margin-top:6px}
+.row .tm em{display:block;font:400 22px 'Poppins';color:#00A884;font-style:normal}
+.cap{position:absolute;left:0;right:0;top:1290px;font:700 62px/1.16 'Poppins';letter-spacing:-.02em;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.cap .hl{color:#25D366}
+.dots{display:inline-flex;gap:12px;align-items:center;height:44px}
+.dots i{width:18px;height:18px;border-radius:50%;background:#8696A0;display:block}
+.lp{background:#1F2C34;border-radius:16px;overflow:hidden;align-self:flex-end;max-width:84%}
+.lp .im{height:150px;background:linear-gradient(135deg,#1E5BF6,#9DB8FF);display:grid;place-items:center;font:700 42px 'Poppins';color:#fff}
+.lp .tx{padding:14px 18px 12px}
+.lp .tx b{display:block;font:600 30px 'Poppins';color:#E9EDEF} .lp .tx span{display:block;font:400 24px/1.35 'Poppins';color:#8696A0}
+.lp .ln{padding:12px 18px;background:#005C4B;font:400 28px 'Poppins';color:#9EE5C9}
+.nt{max-width:92%;font-size:32px}
+.nt b{color:#25D366;font-weight:600;display:inline;font-size:inherit;text-transform:none;letter-spacing:0;margin:0}
+.fwd .row{padding:22px 26px}
+.chk{width:46px;height:46px;border-radius:50%;border:3px solid #8696A0;background:transparent;display:grid;place-items:center;flex:none}
+.chk.on{background:#00A884;border-color:#00A884}
+.chk svg{width:26px;height:26px;stroke:#0B141A;stroke-width:4;fill:none}
+.fab{position:absolute;right:28px;bottom:28px;width:104px;height:104px;border-radius:50%;background:#00A884;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.fab svg{width:48px;height:48px;fill:#fff}
+.bar-sel{background:#202C33;padding:22px 28px;display:flex;gap:16px;align-items:center;font:500 30px 'Poppins';color:#E9EDEF}
 </style>
 </head><body>
 
-<!-- F1 · HOOK (0:00-0:03) -->
-<section class="slide reel dark ink">
+<!-- F1 · HOOK: daftar chat (0:00-0:03) -->
+<section class="slide reel dark">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill" style="font-size:28px">Buat kamu yang orang tuanya jualan</div>
-        <h1 style="font-size:126px;line-height:1.04">Ibumu jualan lewat WA.</h1>
-        <p style="font-size:40px;line-height:1.4">Ngetik jawaban yang sama. Tiap hari.</p></div>
-      <div class="vis" style="align-items:center">
-        <div class="stackn">
-          <div class="notif" style="transform:rotate(-2deg)"><img src="../../../assets/logo/platforms/whatsapp.svg" alt=""><div class="bd"><div class="hd">Pembeli 1 <span>08.12</span></div><p>Harganya berapa, Bu?</p></div></div>
-          <div class="notif" style="transform:rotate(1.5deg);margin-left:30px"><img src="../../../assets/logo/platforms/whatsapp.svg" alt=""><div class="bd"><div class="hd">Pembeli 2 <span>10.40</span></div><p>Berapa harganya ya?</p></div></div>
-          <div class="notif" style="transform:rotate(-1deg)"><img src="../../../assets/logo/platforms/whatsapp.svg" alt=""><div class="bd"><div class="hd">Pembeli 3 <span>13.05</span></div><p>Harga satu bungkus berapa?</p></div></div>
-          <div class="notif" style="transform:rotate(2deg);margin-left:24px"><img src="../../../assets/logo/platforms/whatsapp.svg" alt=""><div class="bd"><div class="hd">Pembeli 4 <span>16.22</span></div><p>Kak, harganya berapa?</p></div></div>
-        </div>
+    <div class="wa">
+      <div class="top"><div class="ttl">Chat</div></div>
+      <div class="body" style="padding:0;gap:0">
+        <div class="row"><div class="av">1</div><div class="t"><b>Pembeli 1</b><span>Harganya berapa, Bu?</span></div><div class="tm"><em>08.12</em><i>1</i></div></div>
+        <div class="row"><div class="av">2</div><div class="t"><b>Pembeli 2</b><span>Berapa harganya ya?</span></div><div class="tm"><em>10.40</em><i>1</i></div></div>
+        <div class="row"><div class="av">3</div><div class="t"><b>Pembeli 3</b><span>Harga satu bungkus berapa?</span></div><div class="tm"><em>13.05</em><i>1</i></div></div>
+        <div class="row"><div class="av">4</div><div class="t"><b>Pembeli 4</b><span>Kak, harganya berapa?</span></div><div class="tm"><em>16.22</em><i>1</i></div></div>
+        <div class="row"><div class="av">5</div><div class="t"><b>Pembeli 5</b><span>Buka jam berapa ya?</span></div><div class="tm"><em>17.48</em><i>1</i></div></div>
+        <div class="row"><div class="av">6</div><div class="t"><b>Pembeli 6</b><span>Bisa kirim ke Bekasi?</span></div><div class="tm"><em>19.30</em><i>1</i></div></div>
+        <div class="row"><div class="av">7</div><div class="t"><b>Pembeli 7</b><span>Besok masih ada?</span></div><div class="tm"><em>21.02</em><i>1</i></div></div>
       </div>
     </div>
+    <div class="cap">Ibumu jualan lewat <span class="hl">WA.</span> Ngetik jawaban yang sama. Tiap hari.</div>
     <footer class="ftr"><span class="n">1 / 8</span><span>Reels · @danovadigitalcom</span></footer>
   </div>
 </section>
 
 <!-- F2 · JAWABAN SAMA (0:03-0:08) -->
-<section class="slide reel paper">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill" style="font-size:28px">Pagi, siang, sore</div><h2 style="font-size:84px;line-height:1.08">Pertanyaannya sama. Jawabannya juga sama.</h2></div>
-      <div class="vis" style="position:relative">
-        <div class="hp big"><div class="scr">
-          <div class="bar"><div class="ava">B</div><div class="who"><b>Pembeli</b><span>online</span></div></div>
-          <div class="msgs" style="gap:16px">
-            <div class="m">Harganya berapa, Bu?<small>08.12</small></div>
-            <div class="m me">Rp15.000 per bungkus ya kak<small>08.14</small></div>
-            <div class="m">Berapa harganya ya?<small>10.40</small></div>
-            <div class="m me">Rp15.000 per bungkus ya kak<small>10.42</small></div>
-            <div class="m">Harga satu bungkus berapa?<small>13.05</small></div>
-            <div class="m me">Rp15.000 per bungkus ya kak<small>13.07</small></div>
-          </div>
-        </div></div>
-        <div class="x3">3 kali</div>
+<section class="slide reel dark">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="wa">
+      <div class="top"><div class="av">P</div><div><div class="nm">Pembeli</div><div class="st">online</div></div></div>
+      <div class="body">
+        <div class="msg">Harganya berapa, Bu?<small>08.12</small></div>
+        <div class="msg me">Rp15.000 per bungkus ya kak<small>08.14 <span class="tk">✓✓</span></small></div>
+        <div class="msg">Berapa harganya ya?<small>10.40</small></div>
+        <div class="msg me">Rp15.000 per bungkus ya kak<small>10.42 <span class="tk">✓✓</span></small></div>
+        <div class="msg">Harga satu bungkus berapa?<small>13.05</small></div>
+        <div class="msg me">Rp15.000 per bungkus ya kak<small>13.07 <span class="tk">✓✓</span></small></div>
       </div>
+      <div class="inp"><div class="bx">Ketik pesan</div></div>
     </div>
+    <div class="cap">Pagi, siang, sore. Pertanyaannya <span class="hl">sama.</span> Jawabannya juga.</div>
     <footer class="ftr"><span class="n">2 / 8</span><span>Reels · @danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- F3 · BELUM TERMASUK YANG LAIN (0:08-0:13) -->
-<section class="slide reel">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill" style="font-size:28px">Belum termasuk yang ini</div><h2 style="font-size:84px;line-height:1.08">Pertanyaan lain juga datang tiap hari.</h2></div>
-      <div class="vis" style="align-items:center">
-        <div class="qs">
-          <div class="card"><div class="q">Buka jam berapa?</div><small>kemarin juga</small></div>
-          <div class="card"><div class="q">Bisa kirim ke Bekasi?</div><small>kemarin juga</small></div>
-          <div class="card"><div class="q">Bayarnya lewat apa?</div><small>kemarin juga</small></div>
-          <div class="card"><div class="q">Besok masih ada?</div><small>kemarin juga</small></div>
-        </div>
+<!-- F3 · BELUM TERMASUK (0:08-0:13) -->
+<section class="slide reel dark">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="wa">
+      <div class="top"><div class="av">P</div><div><div class="nm">Pembeli</div><div class="st">online</div></div></div>
+      <div class="body" style="justify-content:flex-end">
+        <div class="msg">Buka jam berapa?<small>kemarin</small></div>
+        <div class="msg">Bisa kirim ke Bekasi?<small>kemarin</small></div>
+        <div class="msg">Bayarnya lewat apa?<small>kemarin</small></div>
+        <div class="msg">Besok masih ada?<small>kemarin</small></div>
+        <div class="msg me">Buka jam 8 sampai 5 ya kak, bisa kirim ke Bekasi<small>08.41 <span class="tk">✓✓</span></small></div>
       </div>
+      <div class="inp"><div class="bx on">Bayarnya bisa transfer atau QRIS ya kak|</div><div class="sd"><svg viewBox="0 0 24 24"><path d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg></div></div>
     </div>
+    <div class="cap">Belum termasuk yang nanya <span class="hl">hal lain.</span></div>
     <footer class="ftr"><span class="n">3 / 8</span><span>Reels · @danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- F4 · PUKULAN (0:13-0:16) -->
-<section class="slide reel blue">
+<!-- F4 · PUKULAN: MENGETIK (0:13-0:16) -->
+<section class="slide reel dark">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="split" style="justify-content:center;gap:34px">
-      <div class="mega2">Itu bukan jualan.</div>
-      <div class="mega2" style="color:#fff;opacity:.92">Itu <span class="mk" style="color:#fff">ngetik.</span></div>
+    <div class="wa">
+      <div class="top"><div class="av">P</div><div><div class="nm">Pembeli</div><div class="st" style="color:#00A884">mengetik…</div></div></div>
+      <div class="body" style="justify-content:center;align-items:center">
+        <div class="msg" style="padding:34px 44px"><span class="dots" style="height:60px;gap:18px"><i style="width:30px;height:30px"></i><i style="width:30px;height:30px;background:#B6C2C8"></i><i style="width:30px;height:30px"></i></span></div>
+        <div style="font:600 36px 'Poppins';color:#8696A0;margin-top:20px">dan Ibu mengetik lagi.</div>
+      </div>
+      <div class="inp"><div class="bx on">Rp15.000 per bungkus ya kak|</div><div class="sd"><svg viewBox="0 0 24 24"><path d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg></div></div>
     </div>
+    <div class="cap">Itu bukan jualan. Itu <span class="hl">ngetik.</span></div>
     <footer class="ftr"><span class="n">4 / 8</span><span>Reels · @danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- F5 · ITU-ITU AJA (0:16-0:21) -->
-<section class="slide reel paper">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill" style="font-size:28px">Coba dikumpulkan</div><h2 style="font-size:84px;line-height:1.08">Jawabannya cuma empat, dan itu-itu aja.</h2></div>
-      <div class="vis" style="align-items:center">
-        <div class="tiles">
-          <div class="card"><div class="k" style="color:var(--blue)">Harga</div><div class="v">Rp15.000 per bungkus</div></div>
-          <div class="card"><div class="k" style="color:#FF6B35">Jam buka</div><div class="v">Setiap hari<br>08.00-17.00</div></div>
-          <div class="card"><div class="k" style="color:var(--green)">Area antar</div><div class="v">Bekasi dan sekitarnya</div></div>
-          <div class="card"><div class="k" style="color:var(--ink)">Cara bayar</div><div class="v">Transfer atau QRIS</div></div>
+<!-- F5 · EMPAT JAWABAN (0:16-0:21) -->
+<section class="slide reel dark">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="wa">
+      <div class="top"><div class="av" style="background:#00A884">Ibu</div><div><div class="nm">Catatan pribadi</div><div class="st">Pesan untuk diri sendiri</div></div></div>
+      <div class="body" style="justify-content:center">
+        <div class="msg me nt" style="padding:26px 28px 16px;line-height:1.7">
+          <b>Harga:</b> Rp15.000 per bungkus<br>
+          <b>Jam buka:</b> setiap hari, 08.00-17.00<br>
+          <b>Area antar:</b> Bekasi dan sekitarnya<br>
+          <b>Bayar:</b> transfer atau QRIS
+          <small>09.00 <span class="tk">✓✓</span></small>
         </div>
+        <div style="align-self:flex-end;font:400 26px 'Poppins';color:#8696A0;margin-right:10px">Isi di atas hanya contoh.</div>
       </div>
-      <p class="tinynote">Isi di atas hanya contoh.</p>
+      <div class="inp"><div class="bx">Ketik pesan</div></div>
     </div>
+    <div class="cap">Jawabannya <span class="hl">cuma empat,</span> itu-itu aja.</div>
     <footer class="ftr"><span class="n">5 / 8</span><span>Reels · @danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- F6 · TULIS SEKALI (0:21-0:26) -->
-<section class="slide reel">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill" style="font-size:28px">Jalan keluarnya</div><h2 style="font-size:84px;line-height:1.08">Tulis sekali di satu halaman, lalu kirim.</h2></div>
-      <div class="vis" style="align-items:center">
-        <div class="browser pg card">
-          <div class="hd"><i></i><i></i><i></i><span style="margin-left:10px">keripikbutini.com/info</span></div>
-          <div class="bd">
-            <h3>Keripik Bu Tini</h3>
-            <div class="row2"><span>Harga</span><b>Rp15.000 / bungkus</b></div>
-            <div class="row2"><span>Jam buka</span><b>08.00-17.00</b></div>
-            <div class="row2"><span>Area antar</span><b>Bekasi dan sekitarnya</b></div>
-            <div class="row2"><span>Bayar</span><b>Transfer atau QRIS</b></div>
-            <div class="wa"><img class="wa-ic" src="../../../assets/logo/platforms/whatsapp.svg" alt="" style="background:#fff;border-radius:50%;padding:3px">Pesan lewat WhatsApp</div>
-          </div>
+<!-- F6 · KIRIM LINK (0:21-0:26) -->
+<section class="slide reel dark">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="wa">
+      <div class="top"><div class="av">P</div><div><div class="nm">Pembeli</div><div class="st">online</div></div></div>
+      <div class="body">
+        <div class="msg">Harganya berapa, Bu?<small>10.40</small></div>
+        <div class="lp">
+          <div class="im">Keripik Bu Tini</div>
+          <div class="tx"><b>Info harga, jam buka, area antar</b><span>Semua jawabannya ada di sini.</span><span style="margin-top:4px">keripikbutini.com</span></div>
+          <div class="ln">keripikbutini.com/info</div>
         </div>
+        <div class="msg me" style="margin-top:-4px">Ini infonya ya kak, ada di link tadi 🙏<small>10.41 <span class="tk">✓✓</span></small></div>
+        <div class="msg">Oke Bu, makasih infonya<small>10.43</small></div>
       </div>
-      <p class="tinynote">Nama toko dan alamat web hanya contoh.</p>
+      <div class="inp"><div class="bx">Ketik pesan</div></div>
     </div>
+    <div class="cap">Tulis sekali. <span class="hl">Kirim link-nya.</span></div>
     <footer class="ftr"><span class="n">6 / 8</span><span>Reels · @danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- F7 · HASILNYA (0:26-0:29) -->
-<section class="slide reel paper">
-  <div class="stage"><div data-hdr="L"></div>
-    <div class="split">
-      <div class="txt"><div class="lbl pill" style="font-size:28px">Setelah itu</div><h2 style="font-size:84px;line-height:1.08">Pembeli baca dulu. Yang chat tinggal yang mau pesan.</h2></div>
-      <div class="vis">
-        <div class="hp big"><div class="scr">
-          <div class="bar"><div class="ava">B</div><div class="who"><b>Pembeli</b><span>online</span></div></div>
-          <div class="msgs" style="gap:18px">
-            <div class="m">Bu, pesan 10 bungkus ya. Sudah transfer.<small>09.31</small></div>
-            <div class="m me">Siap kak, dicatat 🙏<small>09.33</small></div>
-          </div>
-        </div></div>
+<!-- F7 · HASIL (0:26-0:29) -->
+<section class="slide reel dark">
+  <div class="stage"><div data-hdr="D"></div>
+    <div class="wa">
+      <div class="top"><div class="av">P</div><div><div class="nm">Pembeli</div><div class="st">online</div></div></div>
+      <div class="body" style="justify-content:center">
+        <div class="msg">Bu, pesan 10 bungkus ya. Sudah transfer.<small>09.31</small></div>
+        <div class="msg me">Siap kak, dicatat 🙏<small>09.33 <span class="tk">✓✓</span></small></div>
       </div>
+      <div class="inp"><div class="bx">Ketik pesan</div></div>
     </div>
+    <div class="cap">Yang chat tinggal yang <span class="hl">mau pesan.</span></div>
     <footer class="ftr"><span class="n">7 / 8</span><span>Reels · @danovadigitalcom</span></footer>
   </div>
 </section>
 
-<!-- F8 · AJAKAN + LOOP (0:29-0:33) -->
-<section class="slide reel dark ink">
+<!-- F8 · AJAKAN: LAYAR TERUSKAN (0:29-0:33) -->
+<section class="slide reel dark">
   <div class="stage"><div data-hdr="D"></div>
-    <div class="split" style="justify-content:center;gap:48px">
-      <div class="txt"><h1 style="font-size:132px;line-height:1.04">Kirim ke <span class="hl">ibumu.</span></h1>
-        <p style="font-size:44px;line-height:1.4">Biar jarinya istirahat dari ngetik.</p></div>
-      <span class="btn" style="align-self:flex-start;font-size:34px;padding:28px 46px"><svg style="width:34px;height:34px"><use href="#i-share"/></svg>Kirim ke ibumu</span>
+    <div class="wa fwd">
+      <div class="top"><div class="ttl" style="font-size:36px">Teruskan ke…</div></div>
+      <div class="body" style="padding:0;gap:0">
+        <div class="row"><div class="chk"></div><div class="av">A</div><div class="t"><b>Ayah</b><span>Hai, saya menggunakan WhatsApp</span></div></div>
+        <div class="row" style="background:#1B2A31"><div class="chk on"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="av" style="background:#00A884">Ibu</div><div class="t"><b>Ibu</b><span>Sibuk ngetik, jangan diganggu</span></div></div>
+        <div class="row"><div class="chk"></div><div class="av">K</div><div class="t"><b>Kakak</b><span>Hai, saya menggunakan WhatsApp</span></div></div>
+        <div class="row"><div class="chk"></div><div class="av">T</div><div class="t"><b>Tante Rini</b><span>Hai, saya menggunakan WhatsApp</span></div></div>
+      </div>
+      <div class="bar-sel"><span>1 dipilih</span></div>
+      <div class="fab"><svg viewBox="0 0 24 24"><path d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg></div>
     </div>
+    <div class="cap">Kirim ke <span class="hl">ibumu.</span> Biar jarinya istirahat dari ngetik.</div>
     <footer class="ftr"><span class="n">8 / 8</span><span>Reels · @danovadigitalcom</span></footer>
   </div>
 </section>
